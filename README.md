@@ -55,4 +55,4 @@ The colors are a guess. The model can't know whether a jacket was red or blue, a
 - [DDColor](https://github.com/piddnad/DDColor) by Kang et al., ICCV 2023, Apache-2.0
 - [mberkay0/image-colorization](https://github.com/mberkay0/image-colorization), the inspiration for the original project
 - Example photos by Ansel Adams, Marjory Collins, Detroit Publishing Co. and Harris & Ewing, all in the public domain
-- [Schibsted Grotesk](https://github.com/schibsted/schibsted-grotesk), SIL Open Font License
+- [Plus Jakarta Sans](https://github.com/tokotype/PlusJakartaSans), SIL Open Font License

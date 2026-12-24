@@ -1,9 +1,9 @@
 /* Every UI color is a neutral grey on purpose: the photo is the only color on the page,
    and a tinted surround would change how its colors look. */
 @font-face {
-  font-family: "Schibsted Grotesk";
+  font-family: "Plus Jakarta Sans";
   src: url(font.woff2) format("woff2");
-  font-weight: 400 900;
+  font-weight: 200 800;
   font-display: swap;
 }
 
@@ -22,7 +22,7 @@
 body {
   background: var(--bg);
   color: var(--text);
-  font: 400 1rem/1.5 "Schibsted Grotesk", system-ui, sans-serif;
+  font: 400 1rem/1.5 "Plus Jakarta Sans", system-ui, sans-serif;
 }
 
 main {
