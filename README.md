@@ -22,7 +22,7 @@ Then open http://localhost:8000. The first photo downloads the model (56 MB), an
 ## How it works
 
 1. The photo is split into lightness and color (CIE Lab). Only the lightness goes to the model, at 512×512.
-2. [DDColor-tiny](https://github.com/piddnad/DDColor) predicts the two color channels.
+2. A [DDColor-tiny](https://github.com/piddnad/DDColor) model, fine-tuned for this project, predicts the two color channels. The page strengthens them by 20%.
 3. The predicted color is scaled up and laid over the photo's own full-resolution lightness, so no detail is lost.
 
 `web/model.onnx` stores its weights as 8-bit integers but calculates in 32-bit floats. That keeps the download small and works on GPUs without 16-bit shader support.
@@ -31,22 +31,26 @@ Then open http://localhost:8000. The first photo downloads the model (56 MB), an
 
 This started as a deep learning course project: a ResNet-18 U-Net trained on 4,300 landscapes. Its results came out sepia. It was trained with an L1 loss, and when a leaf could be green, yellow or red, the safest answer under L1 is the brown in between. It had also never seen anything but landscapes.
 
-| | ResNet-18 U-Net | DDColor-tiny |
-|---|---|---|
-| **Landscapes:** colorfulness compared with the real photos | 49% | 82% |
-| Pixels with a clearly wrong color | 13.2% | 10.9% |
-| PSNR | 22.6 dB | 23.3 dB |
-| **Everyday photos:** colorfulness compared with the real photos | 49% | 95% |
-| Pixels with a clearly wrong color | 15.8% | 10.6% |
-| PSNR | 21.5 dB | 22.7 dB |
+| | Original U-Net | DDColor-tiny | Unsepia |
+|---|---|---|---|
+| **Landscapes:** colorfulness compared with the real photos | 53% | 85% | **89%** |
+| Pixels with a clearly wrong color | 9.7% | 8.0% | **6.7%** |
+| PSNR | 23.1 dB | 23.5 dB | **23.9 dB** |
+| **Everyday photos:** colorfulness compared with the real photos | 52% | 94% | **96%** |
+| Pixels with a clearly wrong color | 18.1% | 11.0% | **10.1%** |
+| PSNR | 21.8 dB | 23.3 dB | **23.5 dB** |
 
-Scored on 40 random photos from the original project's landscape dataset and 40 from COCO val2017. The U-Net has an advantage on the landscapes, because it was trained on most of that dataset. The original app, notebook and weights are kept under the [`v1` tag](https://github.com/bavarianprayoga/unsepia/tree/v1).
+Scored on 95 photos from the original project's landscape dataset and 95 from COCO val2017. Neither set was used for the fine-tuning. The U-Net has an advantage on the landscapes, because it was trained on most of that dataset. On everyday photos the lead over DDColor is small enough that part of it could be chance.
+
+The original app, notebook and weights are kept under the [`v1` tag](https://github.com/bavarianprayoga/unsepia/tree/v1).
 
 ## Fine-tuning
 
-Landscapes are where DDColor has the most room to improve: seas come out muted, green forests turn teal, and the colors are 18% weaker than in the real photos. `training/finetune.py` turns it into a landscape specialist. It trains on 90,000 landscapes from [LHQ](https://github.com/universome/alis), plus 40,000 everyday photos so the model doesn't forget the rest.
+Plain DDColor makes typical mistakes on landscapes: green forests turn teal, distant mountains turn green and skies pick up purple tints. `training/finetune.py` trains it further on 90,000 landscapes from [LHQ](https://github.com/universome/alis), plus 40,000 everyday photos from COCO so it doesn't forget the rest. It uses the photos' true colors, with perceptual and adversarial losses to avoid the sepia problem. The 10,000 steps took about 3 hours on a free Colab T4.
 
-Open `training/colab.ipynb` in Google Colab with a T4 GPU and run the cells. It scores landscapes and everyday photos separately before and during training, then exports a new `model.onnx` for the site. The site still uses the original DDColor weights.
+The fine-tuned model is more accurate but paler: 72% colorfulness on landscapes. Pale colors alone can improve these scores, so plain DDColor was also faded to the same level. The fine-tuned model still had fewer wrong pixels (6.6% against 7.6%). Strengthening its colors by 20% brings the vividness back and keeps it ahead.
+
+To repeat it, open `training/colab.ipynb` in Google Colab with a T4 GPU and run the cells. The saved copy shows the scores and pictures from this run.
 
 ## Limits
 
