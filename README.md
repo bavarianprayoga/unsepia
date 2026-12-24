@@ -38,7 +38,7 @@ This started as a deep learning course project: a ResNet-18 U-Net trained on 4,3
 | Colorfulness compared with the real photo, 4 landscapes | 69% | 127% |
 | PSNR, same landscapes | 23.1 dB | 23.5 dB |
 
-This is a small test: the first 12 images of COCO val2017 and 4 landscapes from the original project. The original app is still in `app/`, its notebook in `src/` and its weights in `outputs/`.
+This is a small test: the first 12 images of COCO val2017 and 4 landscapes from the original project. The original app, notebook and weights are kept under the [`v1` tag](https://github.com/bavarianprayoga/unsepia/tree/v1).
 
 ## Fine-tuning
 
