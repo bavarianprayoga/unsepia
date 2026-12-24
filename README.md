@@ -1,83 +1,56 @@
-# **Landscape Colorizer**
-A deep learning-based image colorization tool capable to colorize grayscale landscape images. Utilizing a ResNet-18 U-Net architecture, the model uses transfer learning to understand the image structure (trees, sky, mountains) and applies a regression approach to predict the a and b chrominance channels in the CIE Lab color space
+# Unsepia
 
-![Output example](/outputs/plots/example_comparison.jpeg)
+Turns black and white photos into color ones, entirely in your browser. There is no server, and your photo never leaves your device.
 
-Special thanks to mberkay0 for the idea
+| Before | After |
+|---|---|
+| ![The Tetons and the Snake River in black and white](web/samples/tetons.jpg) | ![The same photo, colorized](web/samples/tetons-color.jpg) |
+| ![The Flatiron Building in black and white](web/samples/flatiron.jpg) | ![The same photo, colorized](web/samples/flatiron-color.jpg) |
 
-https://github.com/mberkay0/image-colorization
+## Run it
 
-## **Theory & Methodology**
+The site is plain HTML, CSS and JavaScript in `web/`, with no build step:
 
-### 1. CIE Lab Color Space 
-Unlike the standard RGB color space, where color information is entangled with brightness across all three channels, this project utilizes CIE Lab:
+```
+python3 -m http.server -d web
+```
 
-- L (Lightness): Carries all luminosity and detail information (0-100).
+Then open http://localhost:8000. The first photo downloads the model (56 MB), and the browser keeps it after that. A photo takes about 15 to 20 seconds on a single CPU core. Browsers with WebGPU use the graphics card instead.
 
-- a & b (Color): Carry the Green-Red and Blue-Yellow color opponents.
+## How it works
 
-The model is not tasked with generating the entire image from scratch. By feeding the grayscale image as the L-channel input, the model only needs to predict the missing a and b channels. This significantly simplifies the learning objective compared to predicting RGB values directly.
+1. The photo is split into lightness and color (CIE Lab). Only the lightness goes to the model, at 512×512.
+2. [DDColor-tiny](https://github.com/piddnad/DDColor) predicts the two color channels.
+3. The predicted color is scaled up and laid over the photo's own full-resolution lightness, so no detail is lost.
 
-### 2. Encoder-Decoder Architecture (U-Net)
-The core architecture is a U-Net variant, characterized by a contracting path (Encoder) and an expansive path (Decoder).
+`web/model.onnx` stores its weights as 8-bit integers but calculates in 32-bit floats. That keeps the download small and works on GPUs without 16-bit shader support.
 
-Encoder (ResNet-18 Backbone): Instead of training a feature extractor from scratch, we utilize a pre-trained ResNet-18 (weights from ImageNet). We truncate the classification head to extract deep latent representations.
+## Why it was rebuilt
 
-Decoder (Upsampling): A mirrored upsampling + Conv2d that restores the image to 512×512 resolution.
+This started as a deep learning course project: a ResNet-18 U-Net trained on 4,300 landscapes. Its results came out sepia. It was trained with an L1 loss, and when a leaf could be green, yellow or red, the safest answer under L1 is the brown in between. It had also never seen anything but landscapes.
 
-### 3. Skip Connections
-A critical component of the U-Net design is the use of Skip Connections.
+| | ResNet-18 U-Net | DDColor-tiny |
+|---|---|---|
+| Colorfulness compared with the real photo, 12 everyday photos | 52% | 81% |
+| PSNR, same photos | 21.6 dB | 23.4 dB |
+| Colorfulness compared with the real photo, 4 landscapes | 69% | 127% |
+| PSNR, same landscapes | 23.1 dB | 23.5 dB |
 
-The Problem: As images pass through the encoder (pooling layers), spatial information is compressed and lost. A standard decoder struggles to recover sharp edges (high-frequency details) from this compressed state.
+This is a small test: the first 12 images of COCO val2017 and 4 landscapes from the original project. The original app is still in `app/`, its notebook in `src/` and its weights in `outputs/`.
 
-The Solution: Concatenate feature maps from early ResNet layers directly to their corresponding layers in the Decoder. This injects high-resolution spatial information back into the generation process, ensuring that colors stay inside the lines of objects.
+## Fine-tuning
 
-## Dataset
-The model was fine-tuned on the Landscape Pictures dataset, comprising approximately 4,300 high-resolution images of nature scenes (Forests, Mountains, Deserts, Oceans).
+DDColor sometimes invents colors, such as a red sea in a blurry photo. It was trained on targets boosted by 20% with a loss that rewards vivid output. `training/finetune.py` continues training without either, on everyday photos and landscapes.
 
-https://www.kaggle.com/datasets/arnaud58/landscape-pictures
+Open `training/colab.ipynb` in Google Colab with a T4 GPU and run the cells. It scores the model before and after, then exports a new `model.onnx` for the site.
 
-- landscapes (900 pictures)
-- landscapes mountain (900 pictures)
-- landscapes desert (100 pictures)
-- landscapes sea (500 pictures)
-- landscapes beach (500 pictures)
-- landscapes island (500 pictures)
-- landscapes japan (900 pictures)
+## Limits
 
-Preprocessing: 
-- Images were resized to 512×512.
+The colors are a guess. The model can't know whether a jacket was red or blue, and blurry or nearly empty photos go wrong most often.
 
-Augmentations: 
-- Random horizontal & vertical flips
-- Random 15 degrees rotation
-- Added color jitter
-- Random resize crop
+## Credits
 
-The dataset is not grouped into classes and only contains images so there's not much EDA or preprocessing to do apart from resizing the image to 512x512
-
-## **Installation & Usage**
-
-### Prerequisites
-- Python 3.8+ (We used Python 3.13.9)
-
-### Setup
-- Clone the repo:
-
-```git clone https://github.com/bavarianprayoga/landscapecolorizer```
-
-- Install dependencies:
-
-```pip install -r requirements.txt```
-
-### Running the App 
-Make sure you're on the root folder (not inside landscapecolorizer/app) then run:
-
-```streamlit run app/app.py```
-
-## **Limitations & Known Issues**
-
-### Context Dependency:
-The model has a strong dependency on global context cues, specifically the presence of a sky. When an image contains a clear sky (blue top / green bottom), colorization is vibrant and accurate. In zoomed-in images or scenes without a visible sky (e.g., dense forest close-ups), the model often reverts to desaturated "sepia" tones. This suggests the model relies on the sky as a positional anchor to trigger its "landscape" color palette.
-
-![Output example](/outputs/plots/example_comparison_weakness.jpeg)
+- [DDColor](https://github.com/piddnad/DDColor) by Kang et al., ICCV 2023, Apache-2.0
+- [mberkay0/image-colorization](https://github.com/mberkay0/image-colorization), the inspiration for the original project
+- Example photos by Ansel Adams, Marjory Collins, Detroit Publishing Co. and Harris & Ewing, all in the public domain
+- [Schibsted Grotesk](https://github.com/schibsted/schibsted-grotesk), SIL Open Font License

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unsepia: color for black and white photos</title>
+<meta name="description" content="Turn a black and white photo into a color one. It runs in your browser, so the photo never leaves your device.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M0 0h8v16H0z' fill='%23888'/><path d='M8 0h8v16H8z' fill='%232f6fdb'/></svg>">
+<link rel="preload" href="font.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Unsepia</h1>
+    <p>Color for black and white photos.</p>
+  </header>
+
+  <section class="viewer" id="viewer" aria-label="Photo">
+    <div class="stage" id="stage">
+      <canvas id="before"></canvas>
+      <canvas id="grey"></canvas>
+      <canvas id="color"></canvas>
+      <input type="range" id="split" min="0" max="100" value="100" step="0.1" aria-label="Compare before and after">
+      <div class="handle" aria-hidden="true"></div>
+    </div>
+    <div class="status">
+      <p id="status" role="status"></p>
+      <progress id="progress" max="1" aria-label="Model download" hidden></progress>
+    </div>
+  </section>
+
+  <section class="controls" aria-label="Controls">
+    <div class="buttons">
+      <button type="button" class="primary" id="choose">Choose a photo</button>
+      <button type="button" id="save">Save photo</button>
+      <input type="file" id="file" accept="image/*" hidden>
+    </div>
+
+    <label class="strength">
+      <span>Color strength</span>
+      <output id="strength-value">100%</output>
+      <input type="range" id="strength" min="0" max="100" value="100">
+    </label>
+
+    <div class="samples" id="samples" role="group" aria-label="Example photos"></div>
+  </section>
+
+  <footer>
+    <p><strong>The colors are a guess.</strong></p>
+    <p>Built on <a href="https://github.com/piddnad/DDColor">DDColor</a>. <a href="https://github.com/bavarianprayoga/unsepia">Source on GitHub</a>.</p>
+  </footer>
+</main>
+</body>
+</html>
