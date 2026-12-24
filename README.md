@@ -33,18 +33,20 @@ This started as a deep learning course project: a ResNet-18 U-Net trained on 4,3
 
 | | ResNet-18 U-Net | DDColor-tiny |
 |---|---|---|
-| Colorfulness compared with the real photo, 12 everyday photos | 52% | 81% |
-| PSNR, same photos | 21.6 dB | 23.4 dB |
-| Colorfulness compared with the real photo, 4 landscapes | 69% | 127% |
-| PSNR, same landscapes | 23.1 dB | 23.5 dB |
+| **Landscapes:** colorfulness compared with the real photos | 49% | 82% |
+| Pixels with a clearly wrong color | 13.2% | 10.9% |
+| PSNR | 22.6 dB | 23.3 dB |
+| **Everyday photos:** colorfulness compared with the real photos | 49% | 95% |
+| Pixels with a clearly wrong color | 15.8% | 10.6% |
+| PSNR | 21.5 dB | 22.7 dB |
 
-This is a small test: the first 12 images of COCO val2017 and 4 landscapes from the original project. The original app, notebook and weights are kept under the [`v1` tag](https://github.com/bavarianprayoga/unsepia/tree/v1).
+Scored on 40 random photos from the original project's landscape dataset and 40 from COCO val2017. The U-Net has an advantage on the landscapes, because it was trained on most of that dataset. The original app, notebook and weights are kept under the [`v1` tag](https://github.com/bavarianprayoga/unsepia/tree/v1).
 
 ## Fine-tuning
 
-DDColor sometimes invents colors, such as a red sea in a blurry photo. It was trained on targets boosted by 20% with a loss that rewards vivid output. `training/finetune.py` continues training without either, on everyday photos and landscapes.
+Landscapes are where DDColor has the most room to improve: seas come out muted, green forests turn teal, and the colors are 18% weaker than in the real photos. `training/finetune.py` turns it into a landscape specialist. It trains on 90,000 landscapes from [LHQ](https://github.com/universome/alis), plus 40,000 everyday photos so the model doesn't forget the rest.
 
-Open `training/colab.ipynb` in Google Colab with a T4 GPU and run the cells. It scores the model before and after, then exports a new `model.onnx` for the site.
+Open `training/colab.ipynb` in Google Colab with a T4 GPU and run the cells. It scores landscapes and everyday photos separately before and during training, then exports a new `model.onnx` for the site. The site still uses the original DDColor weights.
 
 ## Limits
 

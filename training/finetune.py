@@ -1,7 +1,8 @@
-"""Fine-tune DDColor-tiny so it invents fewer wrong colors.
+"""Fine-tune DDColor-tiny into a landscape specialist that still handles everyday photos.
 
-DDColor was trained with targets boosted 20% and a loss that rewards vivid output. That is where its red seas and
-purple snow come from. This run drops both and keeps the losses that prevent sepia: perceptual and adversarial.
+Plain DDColor makes landscapes 18% less colorful than the real photos and gets about 11% of their pixels clearly wrong
+(40 test photos). It learned from ImageNet with targets boosted 20% and a loss that rewards vivid output. This run uses
+the true colors of real landscapes instead, with the losses that prevent sepia: perceptual and adversarial.
 
 Needs the DDColor repo on PYTHONPATH. See colab.ipynb for the full recipe.
 """
@@ -66,7 +67,9 @@ class Photos(Dataset):
 
     def __getitem__(self, i):
         while True:
-            crop = self.crop(Image.open(self.paths[i]).convert("RGB"))
+            photo = Image.open(self.paths[i])
+            photo.draft("RGB", (512, 512))  # decode big JPEGs at reduced size: Colab has only 2 CPU cores
+            crop = self.crop(photo.convert("RGB"))
             if rgb_to_lab(crop[None] / 255)[:, 1:].norm(dim=1).mean() > MIN_CHROMA:
                 return crop
             i = random.randrange(len(self))
@@ -150,7 +153,7 @@ def evaluate(model, folder, limit, sheet=None):
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--data", nargs="+", required=True, help="folders of training photos")
-    p.add_argument("--val", required=True, help="folder of held-out photos")
+    p.add_argument("--val", nargs="+", type=Path, required=True, help="folders of held-out photos, each scored on its own")
     p.add_argument("--weights", required=True, help="DDColor-tiny pytorch_model.bin")
     p.add_argument("--out", type=Path, required=True, help="checkpoints and results; rerun with the same folder to resume")
     p.add_argument("--steps", type=int, default=10000)
@@ -174,6 +177,12 @@ def main():
     saved = {"G": G, "ema": ema, "D": D, "opt_g": opt_g, "opt_d": opt_d, "scale_g": scale_g, "scale_d": scale_d}
 
     metrics_file, last = args.out / "metrics.json", args.out / "last.pt"
+
+    def score(step):
+        metrics[str(step)] = {v.name: evaluate(ema, v, args.val_photos, args.out / f"{v.name}-{step}.png") for v in args.val}
+        metrics_file.write_text(json.dumps(metrics, indent=2))
+        print(f"scores at step {step}:", json.dumps(metrics[str(step)], indent=2), flush=True)
+
     if last.exists():
         ckpt = torch.load(last, map_location=DEVICE, weights_only=True)
         for name, part in saved.items():
@@ -181,9 +190,8 @@ def main():
         step, metrics = ckpt["step"], json.loads(metrics_file.read_text())
         print(f"resuming from step {step}")
     else:
-        step, metrics = 0, {"before": evaluate(ema, args.val, args.val_photos, args.out / "before.png")}
-        metrics_file.write_text(json.dumps(metrics, indent=2))
-        print("before:", metrics["before"])
+        step, metrics = 0, {}
+        score(0)
 
     photos = Photos(args.data, args.size)
     print(f"{len(photos)} training photos on {DEVICE}")
@@ -243,11 +251,8 @@ def main():
             tmp = last.with_suffix(".tmp")  # a disconnect mid-write must not destroy the previous checkpoint
             torch.save({"step": step, **{name: part.state_dict() for name, part in saved.items()}}, tmp)
             tmp.replace(last)
-
-    torch.save(ema.state_dict(), args.out / "finetuned.pt")
-    metrics["after"] = evaluate(ema, args.val, args.val_photos, args.out / "after.png")
-    metrics_file.write_text(json.dumps(metrics, indent=2))
-    print("after:", metrics["after"])
+            torch.save(ema.state_dict(), args.out / "finetuned.pt")  # usable even if the session ends early
+            score(step)
 
 
 if __name__ == "__main__":
