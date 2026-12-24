@@ -4,6 +4,9 @@ Plain DDColor makes landscapes 18% less colorful than the real photos and gets a
 (40 test photos). It learned from ImageNet with targets boosted 20% and a loss that rewards vivid output. This run uses
 the true colors of real landscapes instead, with the losses that prevent sepia: perceptual and adversarial.
 
+--worn ages part of the training photos, so that faded, blurry and grainy scans get proper colors too. Without it the
+model washes badly worn photos in orange or green.
+
 Needs the DDColor repo on PYTHONPATH. See colab.ipynb for the full recipe.
 """
 import argparse
@@ -75,6 +78,26 @@ class Photos(Dataset):
             i = random.randrange(len(self))
 
 
+def blur(x, sigma):  # Gaussian, with its own sigma for every photo in the batch
+    kernel = torch.exp(-torch.arange(-4, 5, device=x.device) ** 2 / (2 * sigma.view(-1, 1) ** 2))
+    kernel = (kernel / kernel.sum(1, keepdim=True)).view(-1, 1, 1, 9)
+    x = F.pad(x.transpose(0, 1), (4, 4, 4, 4), mode="reflect")
+    return F.conv2d(F.conv2d(x, kernel, groups=len(kernel)), kernel.transpose(2, 3), groups=len(kernel)).transpose(0, 1)
+
+
+def wear(grey, rng=None):
+    """Age grey photos like old prints and scans: soft focus, grain, stains and fading, each by a random amount."""
+    n, _, h, w = grey.shape
+    amount = lambda low, high: low + (high - low) * torch.rand(n, 1, 1, 1, device=grey.device, generator=rng)
+    noise = lambda *size: torch.randn(n, 1, *size, device=grey.device, generator=rng)
+    grain = blur(noise(h, w), amount(0.4, 1.0))
+    x = blur(grey[:, :1], amount(0.2, 1.5)) ** torch.exp(amount(-0.4, 0.4))
+    x = x + amount(0, 0.07) * grain / grain.std(dim=(2, 3), keepdim=True)
+    x = x + amount(0, 0.06) * F.interpolate(noise(4, 4), size=(h, w), mode="bicubic")
+    black, white = amount(0, 0.25), amount(0.7, 1)
+    return (black + (white - black) * x).clamp(0, 1).expand(-1, 3, -1, -1)
+
+
 # --- model and losses ---
 
 
@@ -117,8 +140,9 @@ def colorfulness(rgb):  # Hasler & Suesstrunk 2003, on 0-255 values
 
 
 @torch.no_grad()
-def evaluate(model, folder, limit, sheet=None):
+def evaluate(model, folder, limit, sheet=None, worn=False):
     model.eval()
+    rng = torch.Generator(DEVICE).manual_seed(0)  # the same wear every time
     paths = sorted(p for p in Path(folder).rglob("*") if p.suffix.lower() in {".jpg", ".jpeg", ".png"})
     random.Random(0).shuffle(paths)
     rows, tiles = [], []
@@ -127,8 +151,9 @@ def evaluate(model, folder, limit, sheet=None):
         lab = rgb_to_lab(real)
         if lab[:, 1:].norm(dim=1).mean() <= MIN_CHROMA:
             continue
+        grey = wear(grey_rgb(lab[:, :1]), rng) if worn else grey_rgb(lab[:, :1])
         with torch.autocast(**AMP):
-            ab = model(grey_rgb(lab[:, :1]))
+            ab = model(grey)
         fake = lab_to_rgb(torch.cat([lab[:, :1], ab.float()], 1))
         rows.append({
             "psnr": -10 * torch.log10(F.mse_loss(fake, real)).item(),
@@ -137,7 +162,8 @@ def evaluate(model, folder, limit, sheet=None):
             "wrong_color": ((ab - lab[:, 1:]).norm(dim=1) > 30).float().mean().item(),  # pixels with a clearly different color
         })
         if len(tiles) < 8:
-            tiles.append(torch.cat([grey_rgb(lab[:, :1])[0], fake[0], real[0]], 2).cpu())
+            shown = lab_to_rgb(torch.cat([rgb_to_lab(grey)[:, :1], ab.float()], 1))
+            tiles.append(torch.cat([grey[0], shown[0], real[0]], 2).cpu())
         if len(rows) == limit:
             break
     if sheet:
@@ -154,8 +180,9 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--data", nargs="+", required=True, help="folders of training photos")
     p.add_argument("--val", nargs="+", type=Path, required=True, help="folders of held-out photos, each scored on its own")
-    p.add_argument("--weights", required=True, help="DDColor-tiny pytorch_model.bin")
+    p.add_argument("--weights", required=True, help="DDColor-tiny pytorch_model.bin, or a finetuned.pt to continue from")
     p.add_argument("--out", type=Path, required=True, help="checkpoints and results; rerun with the same folder to resume")
+    p.add_argument("--worn", type=float, default=0, help="share of training photos to age, 0 to 1")
     p.add_argument("--steps", type=int, default=10000)
     p.add_argument("--batch", type=int, default=12)
     p.add_argument("--size", type=int, default=256)
@@ -179,7 +206,8 @@ def main():
     metrics_file, last = args.out / "metrics.json", args.out / "last.pt"
 
     def score(step):
-        metrics[str(step)] = {v.name: evaluate(ema, v, args.val_photos, args.out / f"{v.name}-{step}.png") for v in args.val}
+        metrics[str(step)] = {v.name + tag: evaluate(ema, v, args.val_photos, args.out / f"{v.name}{tag}-{step}.png", worn=bool(tag))
+                              for v in args.val for tag in ("", "-worn")}
         metrics_file.write_text(json.dumps(metrics, indent=2))
         print(f"scores at step {step}:", json.dumps(metrics[str(step)], indent=2), flush=True)
 
@@ -210,11 +238,13 @@ def main():
         lab = rgb_to_lab(real)
         L, ab = lab[:, :1], lab[:, 1:]
         train_g = step >= args.warmup
+        grey = grey_rgb(L)
+        grey = torch.where(torch.rand(len(L), 1, 1, 1, device=DEVICE) < args.worn, wear(grey), grey)
 
         G.train(train_g)
         with torch.set_grad_enabled(train_g):
             with torch.autocast(**AMP):
-                fake_ab = G(grey_rgb(L)).float()
+                fake_ab = G(grey).float()
             fake = lab_to_rgb(torch.cat([L, fake_ab], 1))
 
         if train_g:
