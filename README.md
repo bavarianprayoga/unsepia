@@ -40,7 +40,7 @@ This started as a deep learning course project: a ResNet-18 U-Net trained on 4,3
 | Pixels with a clearly wrong color | 18.1% | 11.0% | **10.1%** |
 | PSNR | 21.8 dB | 23.3 dB | **23.5 dB** |
 
-Scored on 95 photos from the original project's landscape dataset and 95 from COCO val2017. Neither set was used for the fine-tuning. The U-Net has an advantage on the landscapes, because it was trained on most of that dataset. On everyday photos the lead over DDColor is small enough that part of it could be chance.
+Scored on 95 photos from the original project's landscape dataset and 95 from COCO val2017. Neither dataset was used for the fine-tuning, but LHQ wasn't checked for copies of the same landscapes. The U-Net has an advantage on the landscapes, because it was trained on most of that dataset. On everyday photos the lead over DDColor is small enough that part of it could be chance.
 
 The original app, notebook and weights are kept under the [`v1` tag](https://github.com/bavarianprayoga/unsepia/tree/v1).
 
