@@ -52,7 +52,7 @@ Old scans are rarely clean, and plain DDColor washes badly worn ones in orange o
 
 The fine-tuned model is more accurate but paler: 78% colorfulness on landscapes. Strengthening its colors by 10% brings it level with plain DDColor and keeps it ahead.
 
-To repeat it, open `training/kaggle.ipynb` on Kaggle with two T4 GPUs and choose Save & Run All. It takes about 3 hours and trains two versions, with 30% and 60% worn photos. The site uses the 30% one, which did better on clean photos. `training/colab.ipynb` holds the earlier version for Google Colab, with the scores and pictures from its run.
+To repeat it, open `training/kaggle.ipynb` on Kaggle with two T4 GPUs and choose Save & Run All. It takes about 3 hours and trains two versions, with 30% and 60% worn photos. The site uses the 30% one, which did better on clean photos. The saved copy shows the scores and pictures from this run, for the same 573 test photos. `training/colab.ipynb` holds the earlier version for Google Colab, with the scores and pictures from its run.
 
 ## Limits
 
