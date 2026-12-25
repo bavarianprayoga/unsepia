@@ -1,571 +1,1141 @@
-set,photo,model,colorfulness,colorfulness_real,wrong_color,psnr
-landscapes,00000000.jpg,Original U-Net,14.88,47.74,0.2374,19.37
-landscapes,00000000.jpg,DDColor-tiny,47.9,47.74,0.1288,21.62
-landscapes,00000000.jpg,Unsepia,38.01,47.74,0.0814,21.89
-landscapes,00000002_(6).jpg,Original U-Net,43.21,60.23,0.1179,22.06
-landscapes,00000002_(6).jpg,DDColor-tiny,29.83,60.23,0.1847,20.63
-landscapes,00000002_(6).jpg,Unsepia,40.52,60.23,0.1167,22.89
-landscapes,00000014_(7).jpg,Original U-Net,23.49,45.78,0.0339,23.06
-landscapes,00000014_(7).jpg,DDColor-tiny,43.68,45.78,0.0085,25.48
-landscapes,00000014_(7).jpg,Unsepia,48.87,45.78,0.0274,25.47
-landscapes,00000017_(2).jpg,Original U-Net,15.48,26.28,0.0077,25.25
-landscapes,00000017_(2).jpg,DDColor-tiny,20.52,26.28,0.0121,22.93
-landscapes,00000017_(2).jpg,Unsepia,18.41,26.28,0.0117,23.7
-landscapes,00000022_(4).jpg,Original U-Net,32.2,62.62,0.138,21.45
-landscapes,00000022_(4).jpg,DDColor-tiny,48.93,62.62,0.2977,18.84
-landscapes,00000022_(4).jpg,Unsepia,42.79,62.62,0.1842,20.34
-landscapes,00000027_(4).jpg,Original U-Net,11.81,114.35,0.5231,14.3
-landscapes,00000027_(4).jpg,DDColor-tiny,40.56,114.35,0.2806,16.27
-landscapes,00000027_(4).jpg,Unsepia,23.49,114.35,0.4508,15.16
-landscapes,00000040_(6).jpg,Original U-Net,19.02,43.21,0.1781,20.92
-landscapes,00000040_(6).jpg,DDColor-tiny,32.54,43.21,0.1145,22.35
-landscapes,00000040_(6).jpg,Unsepia,25.82,43.21,0.1198,22.23
-landscapes,00000046_(6).jpg,Original U-Net,12.97,62.7,0.0374,19.08
-landscapes,00000046_(6).jpg,DDColor-tiny,48.86,62.7,0.069,22.43
-landscapes,00000046_(6).jpg,Unsepia,42.26,62.7,0.0324,23.52
-landscapes,00000048_(5).jpg,Original U-Net,27.89,65.89,0.0845,18.97
-landscapes,00000048_(5).jpg,DDColor-tiny,29.81,65.89,0.2203,18.07
-landscapes,00000048_(5).jpg,Unsepia,30.42,65.89,0.2261,18.02
-landscapes,00000051_(2).jpg,Original U-Net,53.8,93.59,0.0627,21.8
-landscapes,00000051_(2).jpg,DDColor-tiny,88.77,93.59,0.0942,21.99
-landscapes,00000051_(2).jpg,Unsepia,75.28,93.59,0.0712,23.24
-landscapes,00000056_(4).jpg,Original U-Net,9.42,22.97,0.0021,27.28
-landscapes,00000056_(4).jpg,DDColor-tiny,19.94,22.97,0.0006,28.4
-landscapes,00000056_(4).jpg,Unsepia,18.16,22.97,0.0005,29.99
-landscapes,00000060_(3).jpg,Original U-Net,29.51,66.08,0.1416,21.35
-landscapes,00000060_(3).jpg,DDColor-tiny,50.62,66.08,0.0799,23.25
-landscapes,00000060_(3).jpg,Unsepia,55.73,66.08,0.1186,23.17
-landscapes,00000076_(4).jpg,Original U-Net,30.4,44.42,0.0407,24.94
-landscapes,00000076_(4).jpg,DDColor-tiny,53.62,44.42,0.0465,23.43
-landscapes,00000076_(4).jpg,Unsepia,49.7,44.42,0.0288,24.26
-landscapes,00000078_(6).jpg,Original U-Net,24.74,86.5,0.3732,17.85
-landscapes,00000078_(6).jpg,DDColor-tiny,33.22,86.5,0.3587,17.23
-landscapes,00000078_(6).jpg,Unsepia,47.92,86.5,0.2681,18.67
-landscapes,00000087_(6).jpg,Original U-Net,23.52,38.63,0.0283,25.09
-landscapes,00000087_(6).jpg,DDColor-tiny,37.43,38.63,0.0731,21.54
-landscapes,00000087_(6).jpg,Unsepia,32.75,38.63,0.0376,24.24
-landscapes,00000093.jpg,Original U-Net,44.58,53.83,0.098,20.82
-landscapes,00000093.jpg,DDColor-tiny,43.85,53.83,0.0003,24.99
-landscapes,00000093.jpg,Unsepia,62.78,53.83,0.0086,23.26
-landscapes,00000101_(3).jpg,Original U-Net,14.42,45.12,0.0005,24.42
-landscapes,00000101_(3).jpg,DDColor-tiny,51.84,45.12,0.0296,22.22
-landscapes,00000101_(3).jpg,Unsepia,42.77,45.12,0.0109,29.63
-landscapes,00000102_(5).jpg,Original U-Net,14.35,11.19,0.0,27.68
-landscapes,00000102_(5).jpg,DDColor-tiny,43.13,11.19,0.0099,23.66
-landscapes,00000102_(5).jpg,Unsepia,38.89,11.19,0.0018,24.51
-landscapes,00000113_(4).jpg,Original U-Net,16.62,40.12,0.183,20.44
-landscapes,00000113_(4).jpg,DDColor-tiny,46.45,40.12,0.001,26.82
-landscapes,00000113_(4).jpg,Unsepia,47.82,40.12,0.0001,28.94
-landscapes,00000115_(7).jpg,Original U-Net,14.89,40.13,0.0048,24.08
-landscapes,00000115_(7).jpg,DDColor-tiny,31.4,40.13,0.0009,27.94
-landscapes,00000115_(7).jpg,Unsepia,28.33,40.13,0.0004,27.21
-landscapes,00000120_(2).jpg,Original U-Net,30.59,86.31,0.0267,18.01
-landscapes,00000120_(2).jpg,DDColor-tiny,39.16,86.31,0.0045,19.25
-landscapes,00000120_(2).jpg,Unsepia,58.59,86.31,0.005,20.49
-landscapes,00000126_(3).jpg,Original U-Net,18.48,53.87,0.0232,21.36
-landscapes,00000126_(3).jpg,DDColor-tiny,29.17,53.87,0.0021,24.03
-landscapes,00000126_(3).jpg,Unsepia,29.22,53.87,0.0007,23.46
-landscapes,00000128_(2).jpg,Original U-Net,22.62,32.48,0.001,26.09
-landscapes,00000128_(2).jpg,DDColor-tiny,25.17,32.48,0.0016,28.59
-landscapes,00000128_(2).jpg,Unsepia,36.77,32.48,0.0107,24.0
-landscapes,00000139_(2).jpg,Original U-Net,22.91,51.68,0.0515,23.76
-landscapes,00000139_(2).jpg,DDColor-tiny,57.48,51.68,0.0222,24.53
-landscapes,00000139_(2).jpg,Unsepia,45.19,51.68,0.0277,26.11
-landscapes,00000147_(5).jpg,Original U-Net,26.25,32.58,0.0278,23.6
-landscapes,00000147_(5).jpg,DDColor-tiny,39.96,32.58,0.0166,25.43
-landscapes,00000147_(5).jpg,Unsepia,37.36,32.58,0.0098,28.01
-landscapes,00000150_(2).jpg,Original U-Net,23.59,42.2,0.0027,26.37
-landscapes,00000150_(2).jpg,DDColor-tiny,37.22,42.2,0.0159,23.89
-landscapes,00000150_(2).jpg,Unsepia,47.12,42.2,0.2601,19.17
-landscapes,00000160_(2).jpg,Original U-Net,22.7,68.73,0.2227,18.33
-landscapes,00000160_(2).jpg,DDColor-tiny,31.15,68.73,0.2106,18.3
-landscapes,00000160_(2).jpg,Unsepia,32.33,68.73,0.057,19.75
-landscapes,00000168.jpg,Original U-Net,30.05,38.06,0.0128,24.85
-landscapes,00000168.jpg,DDColor-tiny,35.45,38.06,0.0049,26.32
-landscapes,00000168.jpg,Unsepia,38.01,38.06,0.0118,26.59
-landscapes,00000172_(3).jpg,Original U-Net,13.34,18.03,0.0006,27.18
-landscapes,00000172_(3).jpg,DDColor-tiny,34.65,18.03,0.0169,25.32
-landscapes,00000172_(3).jpg,Unsepia,30.38,18.03,0.0178,26.24
-landscapes,00000180_(3).jpg,Original U-Net,29.91,47.37,0.0257,26.05
-landscapes,00000180_(3).jpg,DDColor-tiny,29.31,47.37,0.0508,23.46
-landscapes,00000180_(3).jpg,Unsepia,32.38,47.37,0.0518,23.34
-landscapes,00000189_(5).jpg,Original U-Net,18.25,62.02,0.1401,19.93
-landscapes,00000189_(5).jpg,DDColor-tiny,36.0,62.02,0.1126,21.76
-landscapes,00000189_(5).jpg,Unsepia,32.34,62.02,0.1111,20.63
-landscapes,00000194_(2).jpg,Original U-Net,14.55,25.23,0.0002,27.93
-landscapes,00000194_(2).jpg,DDColor-tiny,24.37,25.23,0.0196,26.24
-landscapes,00000194_(2).jpg,Unsepia,24.57,25.23,0.0161,27.29
-landscapes,00000200_(6).jpg,Original U-Net,31.98,64.23,0.0071,21.57
-landscapes,00000200_(6).jpg,DDColor-tiny,29.28,64.23,0.0281,21.15
-landscapes,00000200_(6).jpg,Unsepia,42.2,64.23,0.0001,25.21
-landscapes,00000206.jpg,Original U-Net,10.67,18.41,0.0,33.61
-landscapes,00000206.jpg,DDColor-tiny,27.55,18.41,0.0013,29.08
-landscapes,00000206.jpg,Unsepia,24.83,18.41,0.0006,29.1
-landscapes,00000213_(5).jpg,Original U-Net,16.44,53.77,0.0238,21.16
-landscapes,00000213_(5).jpg,DDColor-tiny,43.4,53.77,0.0004,28.01
-landscapes,00000213_(5).jpg,Unsepia,40.94,53.77,0.0009,28.98
-landscapes,00000221_(2).jpg,Original U-Net,38.45,57.0,0.1289,19.06
-landscapes,00000221_(2).jpg,DDColor-tiny,42.92,57.0,0.0071,25.11
-landscapes,00000221_(2).jpg,Unsepia,61.85,57.0,0.0182,24.36
-landscapes,00000233_(4).jpg,Original U-Net,52.9,41.39,0.0,23.45
-landscapes,00000233_(4).jpg,DDColor-tiny,41.38,41.39,0.0,27.84
-landscapes,00000233_(4).jpg,Unsepia,30.81,41.39,0.0,25.71
-landscapes,00000238_(6).jpg,Original U-Net,55.38,46.0,0.0004,27.34
-landscapes,00000238_(6).jpg,DDColor-tiny,48.68,46.0,0.0094,27.91
-landscapes,00000238_(6).jpg,Unsepia,55.08,46.0,0.0006,28.38
-landscapes,00000251_(2).jpg,Original U-Net,39.12,48.84,0.0004,25.29
-landscapes,00000251_(2).jpg,DDColor-tiny,45.59,48.84,0.1131,22.58
-landscapes,00000251_(2).jpg,Unsepia,52.61,48.84,0.0254,24.75
-landscapes,00000261_(3).jpg,Original U-Net,22.85,55.72,0.0226,22.75
-landscapes,00000261_(3).jpg,DDColor-tiny,45.97,55.72,0.0011,26.46
-landscapes,00000261_(3).jpg,Unsepia,52.92,55.72,0.001,26.33
-landscapes,00000268.jpg,Original U-Net,42.05,61.45,0.1146,22.28
-landscapes,00000268.jpg,DDColor-tiny,49.75,61.45,0.0158,27.23
-landscapes,00000268.jpg,Unsepia,60.46,61.45,0.0357,25.55
-landscapes,00000274.jpg,Original U-Net,31.85,61.81,0.0718,22.0
-landscapes,00000274.jpg,DDColor-tiny,48.37,61.81,0.0363,22.99
-landscapes,00000274.jpg,Unsepia,48.84,61.81,0.0519,22.05
-landscapes,00000284.jpg,Original U-Net,20.14,70.88,0.1703,19.88
-landscapes,00000284.jpg,DDColor-tiny,64.73,70.88,0.1526,21.37
-landscapes,00000284.jpg,Unsepia,71.9,70.88,0.0508,23.84
-landscapes,00000291_(3).jpg,Original U-Net,19.96,48.98,0.12,22.87
-landscapes,00000291_(3).jpg,DDColor-tiny,38.76,48.98,0.1727,20.98
-landscapes,00000291_(3).jpg,Unsepia,15.59,48.98,0.1493,21.65
-landscapes,00000294_(6).jpg,Original U-Net,24.86,55.9,0.2352,19.61
-landscapes,00000294_(6).jpg,DDColor-tiny,43.27,55.9,0.1643,21.55
-landscapes,00000294_(6).jpg,Unsepia,50.9,55.9,0.0968,22.89
-landscapes,00000317_(2).jpg,Original U-Net,46.75,88.18,0.0004,21.66
-landscapes,00000317_(2).jpg,DDColor-tiny,56.85,88.18,0.0793,19.54
-landscapes,00000317_(2).jpg,Unsepia,88.23,88.18,0.2256,17.31
-landscapes,00000320_(6).jpg,Original U-Net,17.49,37.28,0.0445,25.59
-landscapes,00000320_(6).jpg,DDColor-tiny,32.42,37.28,0.0131,25.73
-landscapes,00000320_(6).jpg,Unsepia,25.6,37.28,0.0233,25.34
-landscapes,00000332_(3).jpg,Original U-Net,62.25,60.37,0.0489,26.36
-landscapes,00000332_(3).jpg,DDColor-tiny,49.04,60.37,0.0004,29.14
-landscapes,00000332_(3).jpg,Unsepia,72.25,60.37,0.0014,27.96
-landscapes,00000340_(4).jpg,Original U-Net,15.1,39.25,0.0091,23.52
-landscapes,00000340_(4).jpg,DDColor-tiny,24.46,39.25,0.0027,25.76
-landscapes,00000340_(4).jpg,Unsepia,33.04,39.25,0.002,28.8
-landscapes,00000344_(6).jpg,Original U-Net,12.41,17.53,0.0,34.61
-landscapes,00000344_(6).jpg,DDColor-tiny,19.42,17.53,0.0,32.43
-landscapes,00000344_(6).jpg,Unsepia,22.26,17.53,0.0,33.56
-landscapes,00000345_(4).jpg,Original U-Net,7.28,55.71,0.0175,20.26
-landscapes,00000345_(4).jpg,DDColor-tiny,58.61,55.71,0.0324,19.56
-landscapes,00000345_(4).jpg,Unsepia,64.43,55.71,0.0188,20.13
-landscapes,00000360_(3).jpg,Original U-Net,14.59,35.26,0.223,21.09
-landscapes,00000360_(3).jpg,DDColor-tiny,29.46,35.26,0.1045,21.22
-landscapes,00000360_(3).jpg,Unsepia,21.98,35.26,0.0792,22.45
-landscapes,00000372_(4).jpg,Original U-Net,23.42,79.25,0.5667,14.63
-landscapes,00000372_(4).jpg,DDColor-tiny,49.0,79.25,0.4482,15.86
-landscapes,00000372_(4).jpg,Unsepia,47.74,79.25,0.3754,18.2
-landscapes,00000383.jpg,Original U-Net,19.86,77.46,0.2166,19.07
-landscapes,00000383.jpg,DDColor-tiny,53.32,77.46,0.1866,20.53
-landscapes,00000383.jpg,Unsepia,47.63,77.46,0.1432,21.4
-landscapes,00000386_(5).jpg,Original U-Net,9.97,25.79,0.0047,23.33
-landscapes,00000386_(5).jpg,DDColor-tiny,23.82,25.79,0.0679,21.7
-landscapes,00000386_(5).jpg,Unsepia,34.49,25.79,0.0012,25.22
-landscapes,00000399.jpg,Original U-Net,26.21,46.0,0.0547,23.97
-landscapes,00000399.jpg,DDColor-tiny,37.34,46.0,0.0194,26.5
-landscapes,00000399.jpg,Unsepia,43.56,46.0,0.0182,26.6
-landscapes,00000403_(3).jpg,Original U-Net,22.54,38.45,0.0234,26.7
-landscapes,00000403_(3).jpg,DDColor-tiny,27.54,38.45,0.035,23.87
-landscapes,00000403_(3).jpg,Unsepia,29.01,38.45,0.065,23.19
-landscapes,00000405_(4).jpg,Original U-Net,13.45,37.72,0.126,21.67
-landscapes,00000405_(4).jpg,DDColor-tiny,51.38,37.72,0.0886,20.63
-landscapes,00000405_(4).jpg,Unsepia,41.64,37.72,0.044,23.03
-landscapes,00000417.jpg,Original U-Net,19.14,13.08,0.0,30.22
-landscapes,00000417.jpg,DDColor-tiny,60.82,13.08,0.2099,19.74
-landscapes,00000417.jpg,Unsepia,38.25,13.08,0.0239,24.56
-landscapes,00000424_(3).jpg,Original U-Net,36.36,81.86,0.4256,18.53
-landscapes,00000424_(3).jpg,DDColor-tiny,49.75,81.86,0.1744,20.03
-landscapes,00000424_(3).jpg,Unsepia,53.78,81.86,0.1758,20.97
-landscapes,00000433.jpg,Original U-Net,31.01,37.12,0.0042,25.93
-landscapes,00000433.jpg,DDColor-tiny,13.85,37.12,0.0057,24.65
-landscapes,00000433.jpg,Unsepia,21.44,37.12,0.0103,24.9
-landscapes,00000442_(5).jpg,Original U-Net,59.34,37.3,0.0524,21.61
-landscapes,00000442_(5).jpg,DDColor-tiny,54.28,37.3,0.1003,21.0
-landscapes,00000442_(5).jpg,Unsepia,48.22,37.3,0.0177,24.89
-landscapes,00000453_(4).jpg,Original U-Net,25.8,34.7,0.0265,24.69
-landscapes,00000453_(4).jpg,DDColor-tiny,41.87,34.7,0.0027,27.36
-landscapes,00000453_(4).jpg,Unsepia,33.41,34.7,0.004,29.16
-landscapes,00000455.jpg,Original U-Net,37.57,52.37,0.0993,22.19
-landscapes,00000455.jpg,DDColor-tiny,76.18,52.37,0.0605,22.87
-landscapes,00000455.jpg,Unsepia,66.14,52.37,0.0684,22.17
-landscapes,00000458.jpg,Original U-Net,37.71,53.73,0.0047,27.77
-landscapes,00000458.jpg,DDColor-tiny,77.13,53.73,0.0574,23.12
-landscapes,00000458.jpg,Unsepia,63.92,53.73,0.0641,24.96
-landscapes,00000461_(4).jpg,Original U-Net,18.66,38.76,0.0574,23.6
-landscapes,00000461_(4).jpg,DDColor-tiny,52.14,38.76,0.1774,20.51
-landscapes,00000461_(4).jpg,Unsepia,32.64,38.76,0.0664,23.68
-landscapes,00000471_(5).jpg,Original U-Net,27.22,47.67,0.0153,25.31
-landscapes,00000471_(5).jpg,DDColor-tiny,42.77,47.67,0.0092,26.21
-landscapes,00000471_(5).jpg,Unsepia,50.25,47.67,0.0041,26.7
-landscapes,00000485_(5).jpg,Original U-Net,21.46,37.81,0.0126,26.78
-landscapes,00000485_(5).jpg,DDColor-tiny,39.99,37.81,0.0183,22.86
-landscapes,00000485_(5).jpg,Unsepia,40.89,37.81,0.007,24.62
-landscapes,00000494_(2).jpg,Original U-Net,31.28,33.19,0.0697,24.21
-landscapes,00000494_(2).jpg,DDColor-tiny,41.79,33.19,0.0152,26.09
-landscapes,00000494_(2).jpg,Unsepia,43.19,33.19,0.0168,25.75
-landscapes,00000497_(2).jpg,Original U-Net,15.65,39.23,0.0539,24.33
-landscapes,00000497_(2).jpg,DDColor-tiny,40.26,39.23,0.0336,24.14
-landscapes,00000497_(2).jpg,Unsepia,49.0,39.23,0.0336,23.33
-landscapes,00000510_(3).jpg,Original U-Net,10.3,13.72,0.0017,29.48
-landscapes,00000510_(3).jpg,DDColor-tiny,26.91,13.72,0.0134,26.66
-landscapes,00000510_(3).jpg,Unsepia,22.4,13.72,0.0033,27.51
-landscapes,00000519.jpg,Original U-Net,38.25,35.47,0.0011,29.49
-landscapes,00000519.jpg,DDColor-tiny,31.82,35.47,0.0069,27.39
-landscapes,00000519.jpg,Unsepia,35.55,35.47,0.0044,28.7
-landscapes,00000539_(3).jpg,Original U-Net,21.65,41.61,0.0457,24.77
-landscapes,00000539_(3).jpg,DDColor-tiny,35.33,41.61,0.0062,25.24
-landscapes,00000539_(3).jpg,Unsepia,36.83,41.61,0.0045,25.51
-landscapes,00000545_(3).jpg,Original U-Net,37.42,81.55,0.1489,19.65
-landscapes,00000545_(3).jpg,DDColor-tiny,56.96,81.55,0.0635,22.32
-landscapes,00000545_(3).jpg,Unsepia,58.07,81.55,0.0445,23.53
-landscapes,00000555_(4).jpg,Original U-Net,27.79,30.69,0.0634,24.14
-landscapes,00000555_(4).jpg,DDColor-tiny,26.27,30.69,0.0381,25.94
-landscapes,00000555_(4).jpg,Unsepia,29.43,30.69,0.0433,25.83
-landscapes,00000567.jpg,Original U-Net,21.72,43.98,0.0471,24.42
-landscapes,00000567.jpg,DDColor-tiny,29.47,43.98,0.06,23.39
-landscapes,00000567.jpg,Unsepia,32.87,43.98,0.0543,24.54
-landscapes,00000573_(2).jpg,Original U-Net,31.71,44.45,0.4933,16.79
-landscapes,00000573_(2).jpg,DDColor-tiny,50.99,44.45,0.5222,17.19
-landscapes,00000573_(2).jpg,Unsepia,50.98,44.45,0.3397,20.2
-landscapes,00000593_(2).jpg,Original U-Net,8.54,12.65,0.0,32.98
-landscapes,00000593_(2).jpg,DDColor-tiny,26.76,12.65,0.006,24.32
-landscapes,00000593_(2).jpg,Unsepia,23.84,12.65,0.0,28.75
-landscapes,00000621_(2).jpg,Original U-Net,14.42,54.59,0.112,20.82
-landscapes,00000621_(2).jpg,DDColor-tiny,39.16,54.59,0.111,20.96
-landscapes,00000621_(2).jpg,Unsepia,40.44,54.59,0.1709,19.58
-landscapes,00000644_(3).jpg,Original U-Net,35.53,39.74,0.0242,26.69
-landscapes,00000644_(3).jpg,DDColor-tiny,53.27,39.74,0.0132,25.99
-landscapes,00000644_(3).jpg,Unsepia,50.04,39.74,0.016,25.78
-landscapes,00000667_(2).jpg,Original U-Net,23.5,55.86,0.1194,20.52
-landscapes,00000667_(2).jpg,DDColor-tiny,40.07,55.86,0.1799,19.19
-landscapes,00000667_(2).jpg,Unsepia,40.71,55.86,0.1441,19.71
-landscapes,00000675_(3).jpg,Original U-Net,29.36,59.78,0.1931,20.71
-landscapes,00000675_(3).jpg,DDColor-tiny,63.96,59.78,0.1663,21.09
-landscapes,00000675_(3).jpg,Unsepia,73.18,59.78,0.0496,22.62
-landscapes,00000683_(2).jpg,Original U-Net,26.75,67.54,0.0796,21.01
-landscapes,00000683_(2).jpg,DDColor-tiny,53.88,67.54,0.1438,19.29
-landscapes,00000683_(2).jpg,Unsepia,51.31,67.54,0.1199,19.74
-landscapes,00000710.jpg,Original U-Net,25.3,44.22,0.0001,26.25
-landscapes,00000710.jpg,DDColor-tiny,35.93,44.22,0.0053,26.29
-landscapes,00000710.jpg,Unsepia,39.39,44.22,0.0024,27.74
-landscapes,00000735.jpg,Original U-Net,25.82,38.61,0.0662,23.88
-landscapes,00000735.jpg,DDColor-tiny,38.51,38.61,0.0286,23.98
-landscapes,00000735.jpg,Unsepia,45.77,38.61,0.0257,24.4
-landscapes,00000748_(3).jpg,Original U-Net,16.33,41.56,0.0283,23.47
-landscapes,00000748_(3).jpg,DDColor-tiny,32.01,41.56,0.0332,24.76
-landscapes,00000748_(3).jpg,Unsepia,37.86,41.56,0.0109,26.82
-landscapes,00000760_(3).jpg,Original U-Net,7.99,27.89,0.0681,25.0
-landscapes,00000760_(3).jpg,DDColor-tiny,25.26,27.89,0.038,26.02
-landscapes,00000760_(3).jpg,Unsepia,13.0,27.89,0.0383,26.16
-landscapes,00000765.jpg,Original U-Net,37.82,47.9,0.0001,28.79
-landscapes,00000765.jpg,DDColor-tiny,44.92,47.9,0.0027,28.72
-landscapes,00000765.jpg,Unsepia,45.87,47.9,0.0021,29.18
-landscapes,00000773_(2).jpg,Original U-Net,23.77,19.47,0.115,21.24
-landscapes,00000773_(2).jpg,DDColor-tiny,20.37,19.47,0.0052,22.2
-landscapes,00000773_(2).jpg,Unsepia,19.88,19.47,0.003,22.35
-landscapes,00000787_(3).jpg,Original U-Net,38.75,51.96,0.6414,16.5
-landscapes,00000787_(3).jpg,DDColor-tiny,51.64,51.96,0.552,17.38
-landscapes,00000787_(3).jpg,Unsepia,34.49,51.96,0.5909,16.81
-landscapes,00000804_(3).jpg,Original U-Net,6.56,60.66,0.6741,14.88
-landscapes,00000804_(3).jpg,DDColor-tiny,30.49,60.66,0.334,17.63
-landscapes,00000804_(3).jpg,Unsepia,32.29,60.66,0.3161,17.19
-landscapes,00000810.jpg,Original U-Net,26.05,55.83,0.1612,21.38
-landscapes,00000810.jpg,DDColor-tiny,32.64,55.83,0.0944,22.44
-landscapes,00000810.jpg,Unsepia,45.59,55.83,0.0362,24.73
-landscapes,00000837_(3).jpg,Original U-Net,14.75,64.84,0.0396,19.27
-landscapes,00000837_(3).jpg,DDColor-tiny,67.54,64.84,0.0042,27.16
-landscapes,00000837_(3).jpg,Unsepia,72.51,64.84,0.0087,23.16
-landscapes,00000855_(3).jpg,Original U-Net,46.22,51.74,0.0009,26.11
-landscapes,00000855_(3).jpg,DDColor-tiny,50.83,51.74,0.0001,30.15
-landscapes,00000855_(3).jpg,Unsepia,60.34,51.74,0.0002,28.33
-landscapes,00000884_(2).jpg,Original U-Net,24.97,68.11,0.2131,18.82
-landscapes,00000884_(2).jpg,DDColor-tiny,49.86,68.11,0.0412,21.45
-landscapes,00000884_(2).jpg,Unsepia,62.23,68.11,0.0707,21.9
-everyday,000000000139.jpg,Original U-Net,13.37,60.87,0.5584,16.95
-everyday,000000000139.jpg,DDColor-tiny,28.5,60.87,0.2601,20.2
-everyday,000000000139.jpg,Unsepia,30.33,60.87,0.1735,20.71
-everyday,000000011051.jpg,Original U-Net,18.83,52.02,0.4851,17.45
-everyday,000000011051.jpg,DDColor-tiny,67.47,52.02,0.0146,25.74
-everyday,000000011051.jpg,Unsepia,48.15,52.02,0.0031,27.78
-everyday,000000012576.jpg,Original U-Net,31.54,59.44,0.1726,21.17
-everyday,000000012576.jpg,DDColor-tiny,66.6,59.44,0.2906,18.42
-everyday,000000012576.jpg,Unsepia,65.37,59.44,0.1905,19.89
-everyday,000000017905.jpg,Original U-Net,20.31,36.73,0.0954,22.97
-everyday,000000017905.jpg,DDColor-tiny,26.22,36.73,0.0628,23.68
-everyday,000000017905.jpg,Unsepia,29.71,36.73,0.039,25.15
-everyday,000000022755.jpg,Original U-Net,14.32,33.06,0.026,24.47
-everyday,000000022755.jpg,DDColor-tiny,21.21,33.06,0.0451,23.33
-everyday,000000022755.jpg,Unsepia,10.88,33.06,0.0305,24.92
-everyday,000000032285.jpg,Original U-Net,31.26,26.29,0.3999,18.14
-everyday,000000032285.jpg,DDColor-tiny,19.55,26.29,0.0201,25.53
-everyday,000000032285.jpg,Unsepia,14.44,26.29,0.002,27.48
-everyday,000000034257.jpg,Original U-Net,10.19,58.0,0.2269,19.89
-everyday,000000034257.jpg,DDColor-tiny,46.44,58.0,0.1143,22.59
-everyday,000000034257.jpg,Unsepia,66.29,58.0,0.1469,21.28
-everyday,000000037751.jpg,Original U-Net,33.89,31.54,0.0016,28.9
-everyday,000000037751.jpg,DDColor-tiny,53.0,31.54,0.004,24.94
-everyday,000000037751.jpg,Unsepia,52.18,31.54,0.0042,25.96
-everyday,000000041888.jpg,Original U-Net,42.27,30.91,0.0402,23.84
-everyday,000000041888.jpg,DDColor-tiny,33.84,30.91,0.0091,26.99
-everyday,000000041888.jpg,Unsepia,33.93,30.91,0.0046,27.42
-everyday,000000053626.jpg,Original U-Net,29.62,48.64,0.0309,22.18
-everyday,000000053626.jpg,DDColor-tiny,38.88,48.64,0.0335,22.77
-everyday,000000053626.jpg,Unsepia,61.5,48.64,0.0287,21.57
-everyday,000000058029.jpg,Original U-Net,17.66,28.65,0.308,19.86
-everyday,000000058029.jpg,DDColor-tiny,26.72,28.65,0.0029,27.6
-everyday,000000058029.jpg,Unsepia,26.54,28.65,0.0013,27.92
-everyday,000000068833.jpg,Original U-Net,12.99,57.22,0.3179,18.23
-everyday,000000068833.jpg,DDColor-tiny,45.34,57.22,0.1041,22.14
-everyday,000000068833.jpg,Unsepia,38.6,57.22,0.0658,24.13
-everyday,000000078032.jpg,Original U-Net,32.72,44.22,0.0019,25.82
-everyday,000000078032.jpg,DDColor-tiny,45.78,44.22,0.0032,27.17
-everyday,000000078032.jpg,Unsepia,44.19,44.22,0.0034,27.42
-everyday,000000078843.jpg,Original U-Net,31.21,56.69,0.2214,21.28
-everyday,000000078843.jpg,DDColor-tiny,58.66,56.69,0.1537,21.09
-everyday,000000078843.jpg,Unsepia,48.01,56.69,0.0491,24.89
-everyday,000000085772.jpg,Original U-Net,28.48,41.02,0.0917,20.68
-everyday,000000085772.jpg,DDColor-tiny,53.04,41.02,0.0742,19.26
-everyday,000000085772.jpg,Unsepia,37.18,41.02,0.0673,22.45
-everyday,000000088040.jpg,Original U-Net,15.42,54.17,0.2503,18.95
-everyday,000000088040.jpg,DDColor-tiny,46.94,54.17,0.0875,22.73
-everyday,000000088040.jpg,Unsepia,45.19,54.17,0.088,23.24
-everyday,000000093717.jpg,Original U-Net,25.82,17.65,0.0301,26.63
-everyday,000000093717.jpg,DDColor-tiny,33.86,17.65,0.0192,26.26
-everyday,000000093717.jpg,Unsepia,27.15,17.65,0.0286,27.64
-everyday,000000096960.jpg,Original U-Net,14.34,91.33,0.7047,11.62
-everyday,000000096960.jpg,DDColor-tiny,61.37,91.33,0.3027,16.6
-everyday,000000096960.jpg,Unsepia,47.08,91.33,0.5267,13.92
-everyday,000000105264.jpg,Original U-Net,21.26,16.79,0.0051,28.59
-everyday,000000105264.jpg,DDColor-tiny,18.18,16.79,0.0037,28.39
-everyday,000000105264.jpg,Unsepia,20.18,16.79,0.0031,30.08
-everyday,000000112110.jpg,Original U-Net,30.85,20.91,0.0606,23.3
-everyday,000000112110.jpg,DDColor-tiny,21.53,20.91,0.0003,30.98
-everyday,000000112110.jpg,Unsepia,16.57,20.91,0.0002,32.82
-everyday,000000113720.jpg,Original U-Net,27.07,49.87,0.3535,18.36
-everyday,000000113720.jpg,DDColor-tiny,56.64,49.87,0.0513,23.24
-everyday,000000113720.jpg,Unsepia,50.29,49.87,0.025,25.82
-everyday,000000121031.jpg,Original U-Net,17.05,53.63,0.231,20.15
-everyday,000000121031.jpg,DDColor-tiny,35.07,53.63,0.15,20.99
-everyday,000000121031.jpg,Unsepia,32.29,53.63,0.1574,20.76
-everyday,000000127135.jpg,Original U-Net,16.55,40.48,0.0669,21.89
-everyday,000000127135.jpg,DDColor-tiny,30.27,40.48,0.0649,21.93
-everyday,000000127135.jpg,Unsepia,23.97,40.48,0.0497,22.67
-everyday,000000129113.jpg,Original U-Net,34.99,32.5,0.0381,23.85
-everyday,000000129113.jpg,DDColor-tiny,76.42,32.5,0.5168,17.92
-everyday,000000129113.jpg,Unsepia,69.5,32.5,0.3824,18.39
-everyday,000000134689.jpg,Original U-Net,19.42,38.54,0.0051,26.83
-everyday,000000134689.jpg,DDColor-tiny,43.07,38.54,0.0073,27.95
-everyday,000000134689.jpg,Unsepia,47.29,38.54,0.0081,28.58
-everyday,000000149406.jpg,Original U-Net,15.81,34.65,0.0385,24.13
-everyday,000000149406.jpg,DDColor-tiny,32.02,34.65,0.0567,23.16
-everyday,000000149406.jpg,Unsepia,28.29,34.65,0.0434,23.84
-everyday,000000154339.jpg,Original U-Net,5.77,79.93,0.5033,16.7
-everyday,000000154339.jpg,DDColor-tiny,90.62,79.93,0.5296,10.4
-everyday,000000154339.jpg,Unsepia,88.89,79.93,0.5279,10.48
-everyday,000000162366.jpg,Original U-Net,8.49,34.33,0.0567,24.49
-everyday,000000162366.jpg,DDColor-tiny,56.16,34.33,0.0803,23.43
-everyday,000000162366.jpg,Unsepia,49.89,34.33,0.0121,26.45
-everyday,000000169996.jpg,Original U-Net,29.51,23.36,0.0309,23.11
-everyday,000000169996.jpg,DDColor-tiny,26.67,23.36,0.0323,25.32
-everyday,000000169996.jpg,Unsepia,23.58,23.36,0.0299,25.76
-everyday,000000173830.jpg,Original U-Net,4.95,14.96,0.0084,32.1
-everyday,000000173830.jpg,DDColor-tiny,19.56,14.96,0.0131,29.89
-everyday,000000173830.jpg,Unsepia,16.22,14.96,0.0148,30.16
-everyday,000000177934.jpg,Original U-Net,22.07,34.54,0.0996,22.22
-everyday,000000177934.jpg,DDColor-tiny,30.05,34.54,0.0559,23.64
-everyday,000000177934.jpg,Unsepia,26.0,34.54,0.053,23.49
-everyday,000000180011.jpg,Original U-Net,11.65,28.13,0.0334,24.32
-everyday,000000180011.jpg,DDColor-tiny,30.61,28.13,0.0406,24.09
-everyday,000000180011.jpg,Unsepia,23.7,28.13,0.0323,24.36
-everyday,000000181666.jpg,Original U-Net,25.05,62.93,0.0836,21.23
-everyday,000000181666.jpg,DDColor-tiny,45.89,62.93,0.0069,25.92
-everyday,000000181666.jpg,Unsepia,53.95,62.93,0.0092,26.08
-everyday,000000186980.jpg,Original U-Net,11.79,52.31,0.2398,19.92
-everyday,000000186980.jpg,DDColor-tiny,61.39,52.31,0.0917,22.36
-everyday,000000186980.jpg,Unsepia,58.56,52.31,0.0587,23.54
-everyday,000000190853.jpg,Original U-Net,22.57,30.44,0.1065,23.3
-everyday,000000190853.jpg,DDColor-tiny,41.85,30.44,0.3549,19.01
-everyday,000000190853.jpg,Unsepia,36.47,30.44,0.0627,22.78
-everyday,000000196843.jpg,Original U-Net,20.3,78.23,0.2732,16.07
-everyday,000000196843.jpg,DDColor-tiny,78.01,78.23,0.2238,17.31
-everyday,000000196843.jpg,Unsepia,70.1,78.23,0.1819,17.87
-everyday,000000205514.jpg,Original U-Net,14.69,46.13,0.1985,19.98
-everyday,000000205514.jpg,DDColor-tiny,36.12,46.13,0.07,22.46
-everyday,000000205514.jpg,Unsepia,33.59,46.13,0.0484,23.38
-everyday,000000207844.jpg,Original U-Net,52.92,62.57,0.0729,21.62
-everyday,000000207844.jpg,DDColor-tiny,52.96,62.57,0.0681,23.6
-everyday,000000207844.jpg,Unsepia,64.72,62.57,0.0663,22.82
-everyday,000000226417.jpg,Original U-Net,15.21,19.62,0.0188,28.1
-everyday,000000226417.jpg,DDColor-tiny,21.09,19.62,0.0203,26.52
-everyday,000000226417.jpg,Unsepia,20.21,19.62,0.0198,27.07
-everyday,000000229659.jpg,Original U-Net,21.78,77.02,0.486,15.86
-everyday,000000229659.jpg,DDColor-tiny,42.18,77.02,0.2711,18.74
-everyday,000000229659.jpg,Unsepia,38.44,77.02,0.243,18.77
-everyday,000000235252.jpg,Original U-Net,40.79,29.84,0.0029,27.13
-everyday,000000235252.jpg,DDColor-tiny,31.64,29.84,0.0001,30.66
-everyday,000000235252.jpg,Unsepia,32.78,29.84,0.0001,31.39
-everyday,000000244019.jpg,Original U-Net,28.8,14.66,0.093,23.79
-everyday,000000244019.jpg,DDColor-tiny,19.57,14.66,0.0032,28.66
-everyday,000000244019.jpg,Unsepia,18.3,14.66,0.0028,28.47
-everyday,000000244750.jpg,Original U-Net,11.89,30.17,0.0493,25.25
-everyday,000000244750.jpg,DDColor-tiny,27.06,30.17,0.0337,26.32
-everyday,000000244750.jpg,Unsepia,25.81,30.17,0.0227,28.2
-everyday,000000256407.jpg,Original U-Net,30.6,76.17,0.9171,11.59
-everyday,000000256407.jpg,DDColor-tiny,37.71,76.17,0.7639,16.02
-everyday,000000256407.jpg,Unsepia,25.24,76.17,0.8074,15.54
-everyday,000000261097.jpg,Original U-Net,33.52,48.19,0.1161,21.91
-everyday,000000261097.jpg,DDColor-tiny,49.25,48.19,0.4166,17.36
-everyday,000000261097.jpg,Unsepia,52.48,48.19,0.3996,18.19
-everyday,000000266400.jpg,Original U-Net,16.26,25.15,0.0771,23.83
-everyday,000000266400.jpg,DDColor-tiny,28.36,25.15,0.0154,27.8
-everyday,000000266400.jpg,Unsepia,44.91,25.15,0.0636,25.13
-everyday,000000273232.jpg,Original U-Net,36.95,31.51,0.0111,25.04
-everyday,000000273232.jpg,DDColor-tiny,44.55,31.51,0.0117,23.42
-everyday,000000273232.jpg,Unsepia,49.77,31.51,0.0142,22.67
-everyday,000000286553.jpg,Original U-Net,15.6,61.18,0.2106,20.56
-everyday,000000286553.jpg,DDColor-tiny,63.47,61.18,0.23,19.9
-everyday,000000286553.jpg,Unsepia,50.42,61.18,0.1721,21.43
-everyday,000000288391.jpg,Original U-Net,11.29,38.21,0.4907,18.78
-everyday,000000288391.jpg,DDColor-tiny,26.53,38.21,0.0581,22.34
-everyday,000000288391.jpg,Unsepia,21.92,38.21,0.0422,23.56
-everyday,000000294162.jpg,Original U-Net,9.42,27.36,0.0145,25.71
-everyday,000000294162.jpg,DDColor-tiny,5.86,27.36,0.0083,24.77
-everyday,000000294162.jpg,Unsepia,3.58,27.36,0.007,25.88
-everyday,000000298396.jpg,Original U-Net,23.21,33.39,0.0084,26.79
-everyday,000000298396.jpg,DDColor-tiny,56.87,33.39,0.2664,19.12
-everyday,000000298396.jpg,Unsepia,42.1,33.39,0.0714,22.47
-everyday,000000307145.jpg,Original U-Net,20.78,47.46,0.5004,16.98
-everyday,000000307145.jpg,DDColor-tiny,30.78,47.46,0.0083,25.46
-everyday,000000307145.jpg,Unsepia,34.24,47.46,0.0242,23.82
-everyday,000000312192.jpg,Original U-Net,27.5,57.82,0.2673,20.58
-everyday,000000312192.jpg,DDColor-tiny,45.63,57.82,0.1797,20.46
-everyday,000000312192.jpg,Unsepia,41.59,57.82,0.1592,21.25
-everyday,000000314294.jpg,Original U-Net,15.55,23.48,0.0084,27.87
-everyday,000000314294.jpg,DDColor-tiny,28.36,23.48,0.0164,26.76
-everyday,000000314294.jpg,Unsepia,25.18,23.48,0.0104,27.53
-everyday,000000318908.jpg,Original U-Net,12.55,67.98,0.3817,17.63
-everyday,000000318908.jpg,DDColor-tiny,26.84,67.98,0.1334,19.65
-everyday,000000318908.jpg,Unsepia,28.35,67.98,0.117,20.24
-everyday,000000332455.jpg,Original U-Net,29.44,84.05,0.5204,14.88
-everyday,000000332455.jpg,DDColor-tiny,60.32,84.05,0.4454,17.78
-everyday,000000332455.jpg,Unsepia,57.32,84.05,0.4601,16.8
-everyday,000000338986.jpg,Original U-Net,31.57,51.34,0.0652,23.35
-everyday,000000338986.jpg,DDColor-tiny,60.07,51.34,0.0716,22.34
-everyday,000000338986.jpg,Unsepia,70.34,51.34,0.0617,20.71
-everyday,000000341094.jpg,Original U-Net,25.62,56.26,0.2643,18.07
-everyday,000000341094.jpg,DDColor-tiny,30.54,56.26,0.2226,18.27
-everyday,000000341094.jpg,Unsepia,28.17,56.26,0.1467,20.57
-everyday,000000350833.jpg,Original U-Net,12.87,22.71,0.0144,22.22
-everyday,000000350833.jpg,DDColor-tiny,35.44,22.71,0.002,26.12
-everyday,000000350833.jpg,Unsepia,34.7,22.71,0.0005,26.06
-everyday,000000358525.jpg,Original U-Net,14.26,64.13,0.2064,18.59
-everyday,000000358525.jpg,DDColor-tiny,44.32,64.13,0.1449,19.99
-everyday,000000358525.jpg,Unsepia,34.5,64.13,0.1221,20.52
-everyday,000000367569.jpg,Original U-Net,32.63,31.7,0.2283,19.61
-everyday,000000367569.jpg,DDColor-tiny,41.89,31.7,0.0232,25.04
-everyday,000000367569.jpg,Unsepia,43.44,31.7,0.0161,25.78
-everyday,000000370042.jpg,Original U-Net,27.28,34.95,0.0471,23.98
-everyday,000000370042.jpg,DDColor-tiny,29.75,34.95,0.0101,25.77
-everyday,000000370042.jpg,Unsepia,27.38,34.95,0.0192,25.26
-everyday,000000378873.jpg,Original U-Net,14.21,109.05,0.6123,12.91
-everyday,000000378873.jpg,DDColor-tiny,98.89,109.05,0.2589,18.37
-everyday,000000378873.jpg,Unsepia,102.13,109.05,0.2575,18.23
-everyday,000000387916.jpg,Original U-Net,31.36,27.19,0.0021,28.51
-everyday,000000387916.jpg,DDColor-tiny,37.63,27.19,0.0131,27.49
-everyday,000000387916.jpg,Unsepia,36.12,27.19,0.0103,28.91
-everyday,000000396274.jpg,Original U-Net,20.2,39.53,0.1227,21.22
-everyday,000000396274.jpg,DDColor-tiny,32.75,39.53,0.1137,21.59
-everyday,000000396274.jpg,Unsepia,37.34,39.53,0.0699,22.16
-everyday,000000398905.jpg,Original U-Net,32.7,40.42,0.0535,21.63
-everyday,000000398905.jpg,DDColor-tiny,36.89,40.42,0.151,20.87
-everyday,000000398905.jpg,Unsepia,20.15,40.42,0.1026,22.03
-everyday,000000411774.jpg,Original U-Net,31.72,42.14,0.1933,20.05
-everyday,000000411774.jpg,DDColor-tiny,29.12,42.14,0.0307,27.79
-everyday,000000411774.jpg,Unsepia,29.97,42.14,0.0405,26.63
-everyday,000000419379.jpg,Original U-Net,8.95,55.25,0.467,17.93
-everyday,000000419379.jpg,DDColor-tiny,59.66,55.25,0.1022,22.2
-everyday,000000419379.jpg,Unsepia,57.03,55.25,0.0733,23.66
-everyday,000000423506.jpg,Original U-Net,15.54,46.71,0.0939,21.71
-everyday,000000423506.jpg,DDColor-tiny,57.16,46.71,0.2348,21.43
-everyday,000000423506.jpg,Unsepia,46.12,46.71,0.1377,23.72
-everyday,000000425925.jpg,Original U-Net,19.2,50.81,0.0842,21.95
-everyday,000000425925.jpg,DDColor-tiny,29.99,50.81,0.0877,22.43
-everyday,000000425925.jpg,Unsepia,21.22,50.81,0.0805,22.47
-everyday,000000435208.jpg,Original U-Net,14.45,40.05,0.0931,22.36
-everyday,000000435208.jpg,DDColor-tiny,38.81,40.05,0.0768,23.3
-everyday,000000435208.jpg,Unsepia,41.45,40.05,0.0192,25.8
-everyday,000000445658.jpg,Original U-Net,12.93,50.04,0.3064,19.19
-everyday,000000445658.jpg,DDColor-tiny,55.54,50.04,0.0231,25.94
-everyday,000000445658.jpg,Unsepia,58.57,50.04,0.0161,25.02
-everyday,000000449661.jpg,Original U-Net,19.87,25.88,0.0228,23.06
-everyday,000000449661.jpg,DDColor-tiny,29.6,25.88,0.0259,23.0
-everyday,000000449661.jpg,Unsepia,27.16,25.88,0.072,22.79
-everyday,000000453584.jpg,Original U-Net,40.32,34.06,0.2411,20.48
-everyday,000000453584.jpg,DDColor-tiny,39.36,34.06,0.0824,24.27
-everyday,000000453584.jpg,Unsepia,35.64,34.06,0.0774,24.47
-everyday,000000458109.jpg,Original U-Net,13.62,21.24,0.0,27.58
-everyday,000000458109.jpg,DDColor-tiny,24.72,21.24,0.0094,25.41
-everyday,000000458109.jpg,Unsepia,20.89,21.24,0.0157,25.35
-everyday,000000462371.jpg,Original U-Net,12.02,27.74,0.0137,23.23
-everyday,000000462371.jpg,DDColor-tiny,29.96,27.74,0.1026,21.41
-everyday,000000462371.jpg,Unsepia,35.23,27.74,0.0108,24.28
-everyday,000000466835.jpg,Original U-Net,14.68,62.92,0.3986,16.74
-everyday,000000466835.jpg,DDColor-tiny,33.97,62.92,0.2794,18.3
-everyday,000000466835.jpg,Unsepia,47.6,62.92,0.1625,20.65
-everyday,000000476258.jpg,Original U-Net,22.86,42.22,0.2278,18.35
-everyday,000000476258.jpg,DDColor-tiny,59.97,42.22,0.2057,19.0
-everyday,000000476258.jpg,Unsepia,57.68,42.22,0.1532,19.71
-everyday,000000481159.jpg,Original U-Net,30.02,20.58,0.0935,22.96
-everyday,000000481159.jpg,DDColor-tiny,31.09,20.58,0.0598,24.39
-everyday,000000481159.jpg,Unsepia,16.75,20.58,0.0074,27.41
-everyday,000000493284.jpg,Original U-Net,18.76,21.86,0.0436,26.32
-everyday,000000493284.jpg,DDColor-tiny,25.58,21.86,0.0021,30.09
-everyday,000000493284.jpg,Unsepia,28.0,21.86,0.0027,30.03
-everyday,000000505638.jpg,Original U-Net,18.38,57.41,0.1033,20.3
-everyday,000000505638.jpg,DDColor-tiny,59.55,57.41,0.0815,22.84
-everyday,000000505638.jpg,Unsepia,58.15,57.41,0.1169,21.49
-everyday,000000512836.jpg,Original U-Net,12.63,38.1,0.0844,24.2
-everyday,000000512836.jpg,DDColor-tiny,14.87,38.1,0.0844,23.53
-everyday,000000512836.jpg,Unsepia,16.86,38.1,0.0859,23.68
-everyday,000000516601.jpg,Original U-Net,66.15,66.56,0.011,26.51
-everyday,000000516601.jpg,DDColor-tiny,56.11,66.56,0.0036,27.44
-everyday,000000516601.jpg,Unsepia,69.73,66.56,0.0045,27.45
-everyday,000000520301.jpg,Original U-Net,14.61,33.57,0.1151,23.48
-everyday,000000520301.jpg,DDColor-tiny,36.04,33.57,0.0294,25.81
-everyday,000000520301.jpg,Unsepia,35.9,33.57,0.0337,26.09
-everyday,000000523175.jpg,Original U-Net,15.39,74.23,0.5756,14.22
-everyday,000000523175.jpg,DDColor-tiny,69.73,74.23,0.0596,23.74
-everyday,000000523175.jpg,Unsepia,81.81,74.23,0.0088,24.78
-everyday,000000531771.jpg,Original U-Net,9.81,22.74,0.0136,27.88
-everyday,000000531771.jpg,DDColor-tiny,41.69,22.74,0.0764,22.34
-everyday,000000531771.jpg,Unsepia,37.08,22.74,0.0452,23.6
-everyday,000000540502.jpg,Original U-Net,23.71,80.06,0.7412,14.12
-everyday,000000540502.jpg,DDColor-tiny,40.44,80.06,0.283,18.42
-everyday,000000540502.jpg,Unsepia,39.29,80.06,0.2463,18.41
-everyday,000000542423.jpg,Original U-Net,30.86,33.36,0.0115,26.35
-everyday,000000542423.jpg,DDColor-tiny,34.24,33.36,0.0234,26.39
-everyday,000000542423.jpg,Unsepia,54.23,33.36,0.233,21.34
-everyday,000000549055.jpg,Original U-Net,38.53,25.12,0.3141,18.64
-everyday,000000549055.jpg,DDColor-tiny,25.07,25.12,0.0297,25.41
-everyday,000000549055.jpg,Unsepia,27.09,25.12,0.0242,26.03
-everyday,000000556498.jpg,Original U-Net,15.44,41.01,0.0302,24.64
-everyday,000000556498.jpg,DDColor-tiny,40.07,41.01,0.0259,25.56
-everyday,000000556498.jpg,Unsepia,31.95,41.01,0.0162,26.12
-everyday,000000562581.jpg,Original U-Net,56.79,34.58,0.5773,15.17
-everyday,000000562581.jpg,DDColor-tiny,33.07,34.58,0.3861,19.48
-everyday,000000562581.jpg,Unsepia,33.6,34.58,0.3711,19.27
-everyday,000000568439.jpg,Original U-Net,16.18,30.25,0.0403,24.53
-everyday,000000568439.jpg,DDColor-tiny,29.4,30.25,0.0394,25.35
-everyday,000000568439.jpg,Unsepia,22.59,30.25,0.0277,26.33
-everyday,000000573094.jpg,Original U-Net,20.46,38.75,0.0169,22.88
-everyday,000000573094.jpg,DDColor-tiny,45.11,38.75,0.0494,22.64
-everyday,000000573094.jpg,Unsepia,36.85,38.75,0.0407,24.56
-everyday,000000575372.jpg,Original U-Net,50.89,57.51,0.0023,25.82
-everyday,000000575372.jpg,DDColor-tiny,58.24,57.51,0.0082,29.51
-everyday,000000575372.jpg,Unsepia,62.22,57.51,0.0101,28.23
-everyday,000000579158.jpg,Original U-Net,17.94,34.16,0.0496,25.0
-everyday,000000579158.jpg,DDColor-tiny,17.31,34.16,0.0807,24.44
-everyday,000000579158.jpg,Unsepia,12.97,34.16,0.0848,24.28
+set,photo,condition,model,colorfulness,colorfulness_real,wrong_color,psnr
+landscapes,00000000.jpg,clean,Original U-Net,14.88,47.74,0.2374,19.37
+landscapes,00000000.jpg,clean,DDColor-tiny,47.9,47.74,0.1288,21.62
+landscapes,00000000.jpg,clean,Unsepia,38.01,47.74,0.0814,21.89
+landscapes,00000000.jpg,scratched,DDColor-tiny,54.57,47.74,0.9041,13.26
+landscapes,00000000.jpg,scratched,Unsepia before worn photos,45.84,47.74,0.6351,14.8
+landscapes,00000000.jpg,scratched,Unsepia,43.05,47.74,0.4479,17.5
+landscapes,00000002_(6).jpg,clean,Original U-Net,43.21,60.23,0.1179,22.06
+landscapes,00000002_(6).jpg,clean,DDColor-tiny,29.83,60.23,0.1847,20.63
+landscapes,00000002_(6).jpg,clean,Unsepia,40.52,60.23,0.1167,22.89
+landscapes,00000002_(6).jpg,scratched,DDColor-tiny,27.96,60.23,0.2197,19.08
+landscapes,00000002_(6).jpg,scratched,Unsepia before worn photos,27.12,60.23,0.1977,19.71
+landscapes,00000002_(6).jpg,scratched,Unsepia,33.4,60.23,0.1832,20.27
+landscapes,00000014_(7).jpg,clean,Original U-Net,23.49,45.78,0.0339,23.06
+landscapes,00000014_(7).jpg,clean,DDColor-tiny,43.68,45.78,0.0085,25.48
+landscapes,00000014_(7).jpg,clean,Unsepia,48.87,45.78,0.0274,25.47
+landscapes,00000014_(7).jpg,scratched,DDColor-tiny,49.34,45.78,0.0425,23.94
+landscapes,00000014_(7).jpg,scratched,Unsepia before worn photos,61.36,45.78,0.0887,21.76
+landscapes,00000014_(7).jpg,scratched,Unsepia,51.87,45.78,0.1014,22.93
+landscapes,00000017_(2).jpg,clean,Original U-Net,15.48,26.28,0.0077,25.25
+landscapes,00000017_(2).jpg,clean,DDColor-tiny,20.52,26.28,0.0121,22.93
+landscapes,00000017_(2).jpg,clean,Unsepia,18.41,26.28,0.0117,23.7
+landscapes,00000017_(2).jpg,scratched,DDColor-tiny,56.0,26.28,0.4489,14.86
+landscapes,00000017_(2).jpg,scratched,Unsepia before worn photos,49.71,26.28,0.2623,15.58
+landscapes,00000017_(2).jpg,scratched,Unsepia,42.69,26.28,0.4037,17.11
+landscapes,00000022_(4).jpg,clean,Original U-Net,32.2,62.62,0.138,21.45
+landscapes,00000022_(4).jpg,clean,DDColor-tiny,48.93,62.62,0.2977,18.84
+landscapes,00000022_(4).jpg,clean,Unsepia,42.79,62.62,0.1842,20.34
+landscapes,00000022_(4).jpg,scratched,DDColor-tiny,32.04,62.62,0.2509,19.84
+landscapes,00000022_(4).jpg,scratched,Unsepia before worn photos,22.48,62.62,0.3077,19.69
+landscapes,00000022_(4).jpg,scratched,Unsepia,34.65,62.62,0.271,19.8
+landscapes,00000027_(4).jpg,clean,Original U-Net,11.81,114.35,0.5231,14.3
+landscapes,00000027_(4).jpg,clean,DDColor-tiny,40.56,114.35,0.2806,16.27
+landscapes,00000027_(4).jpg,clean,Unsepia,23.49,114.35,0.4508,15.16
+landscapes,00000027_(4).jpg,scratched,DDColor-tiny,50.92,114.35,0.2863,16.98
+landscapes,00000027_(4).jpg,scratched,Unsepia before worn photos,57.13,114.35,0.2727,18.15
+landscapes,00000027_(4).jpg,scratched,Unsepia,52.61,114.35,0.2658,17.54
+landscapes,00000040_(6).jpg,clean,Original U-Net,19.02,43.21,0.1781,20.92
+landscapes,00000040_(6).jpg,clean,DDColor-tiny,32.54,43.21,0.1145,22.35
+landscapes,00000040_(6).jpg,clean,Unsepia,25.82,43.21,0.1198,22.23
+landscapes,00000040_(6).jpg,scratched,DDColor-tiny,16.61,43.21,0.1794,20.83
+landscapes,00000040_(6).jpg,scratched,Unsepia before worn photos,21.14,43.21,0.1185,22.39
+landscapes,00000040_(6).jpg,scratched,Unsepia,21.78,43.21,0.15,21.52
+landscapes,00000046_(6).jpg,clean,Original U-Net,12.97,62.7,0.0374,19.08
+landscapes,00000046_(6).jpg,clean,DDColor-tiny,48.86,62.7,0.069,22.43
+landscapes,00000046_(6).jpg,clean,Unsepia,42.26,62.7,0.0324,23.52
+landscapes,00000046_(6).jpg,scratched,DDColor-tiny,32.72,62.7,0.0363,21.77
+landscapes,00000046_(6).jpg,scratched,Unsepia before worn photos,27.96,62.7,0.0254,22.07
+landscapes,00000046_(6).jpg,scratched,Unsepia,42.05,62.7,0.0274,22.26
+landscapes,00000048_(5).jpg,clean,Original U-Net,27.89,65.89,0.0845,18.97
+landscapes,00000048_(5).jpg,clean,DDColor-tiny,29.81,65.89,0.2203,18.07
+landscapes,00000048_(5).jpg,clean,Unsepia,30.42,65.89,0.2261,18.02
+landscapes,00000048_(5).jpg,scratched,DDColor-tiny,33.49,65.89,0.0747,21.2
+landscapes,00000048_(5).jpg,scratched,Unsepia before worn photos,30.13,65.89,0.0829,18.62
+landscapes,00000048_(5).jpg,scratched,Unsepia,41.2,65.89,0.0698,21.77
+landscapes,00000051_(2).jpg,clean,Original U-Net,53.8,93.59,0.0627,21.8
+landscapes,00000051_(2).jpg,clean,DDColor-tiny,88.77,93.59,0.0942,21.99
+landscapes,00000051_(2).jpg,clean,Unsepia,75.28,93.59,0.0712,23.24
+landscapes,00000051_(2).jpg,scratched,DDColor-tiny,51.22,93.59,0.2214,18.03
+landscapes,00000051_(2).jpg,scratched,Unsepia before worn photos,62.68,93.59,0.2094,17.31
+landscapes,00000051_(2).jpg,scratched,Unsepia,62.98,93.59,0.2038,18.7
+landscapes,00000056_(4).jpg,clean,Original U-Net,9.42,22.97,0.0021,27.28
+landscapes,00000056_(4).jpg,clean,DDColor-tiny,19.94,22.97,0.0006,28.4
+landscapes,00000056_(4).jpg,clean,Unsepia,18.16,22.97,0.0005,29.99
+landscapes,00000056_(4).jpg,scratched,DDColor-tiny,24.77,22.97,0.0004,25.79
+landscapes,00000056_(4).jpg,scratched,Unsepia before worn photos,32.38,22.97,0.0003,23.53
+landscapes,00000056_(4).jpg,scratched,Unsepia,35.8,22.97,0.0004,24.37
+landscapes,00000060_(3).jpg,clean,Original U-Net,29.51,66.08,0.1416,21.35
+landscapes,00000060_(3).jpg,clean,DDColor-tiny,50.62,66.08,0.0799,23.25
+landscapes,00000060_(3).jpg,clean,Unsepia,55.73,66.08,0.1186,23.17
+landscapes,00000060_(3).jpg,scratched,DDColor-tiny,58.4,66.08,0.1346,20.71
+landscapes,00000060_(3).jpg,scratched,Unsepia before worn photos,51.4,66.08,0.0985,22.17
+landscapes,00000060_(3).jpg,scratched,Unsepia,57.13,66.08,0.127,21.08
+landscapes,00000076_(4).jpg,clean,Original U-Net,30.4,44.42,0.0407,24.94
+landscapes,00000076_(4).jpg,clean,DDColor-tiny,53.62,44.42,0.0465,23.43
+landscapes,00000076_(4).jpg,clean,Unsepia,49.7,44.42,0.0288,24.26
+landscapes,00000076_(4).jpg,scratched,DDColor-tiny,40.5,44.42,0.2,21.95
+landscapes,00000076_(4).jpg,scratched,Unsepia before worn photos,44.57,44.42,0.0525,23.74
+landscapes,00000076_(4).jpg,scratched,Unsepia,40.64,44.42,0.0486,24.01
+landscapes,00000078_(6).jpg,clean,Original U-Net,24.74,86.5,0.3732,17.85
+landscapes,00000078_(6).jpg,clean,DDColor-tiny,33.22,86.5,0.3587,17.23
+landscapes,00000078_(6).jpg,clean,Unsepia,47.92,86.5,0.2681,18.67
+landscapes,00000078_(6).jpg,scratched,DDColor-tiny,28.67,86.5,0.5281,15.46
+landscapes,00000078_(6).jpg,scratched,Unsepia before worn photos,28.95,86.5,0.4542,16.15
+landscapes,00000078_(6).jpg,scratched,Unsepia,28.07,86.5,0.4797,15.87
+landscapes,00000087_(6).jpg,clean,Original U-Net,23.52,38.63,0.0283,25.09
+landscapes,00000087_(6).jpg,clean,DDColor-tiny,37.43,38.63,0.0731,21.54
+landscapes,00000087_(6).jpg,clean,Unsepia,32.75,38.63,0.0376,24.24
+landscapes,00000087_(6).jpg,scratched,DDColor-tiny,48.85,38.63,0.1408,21.29
+landscapes,00000087_(6).jpg,scratched,Unsepia before worn photos,44.11,38.63,0.0194,25.15
+landscapes,00000087_(6).jpg,scratched,Unsepia,52.18,38.63,0.0286,23.55
+landscapes,00000093.jpg,clean,Original U-Net,44.58,53.83,0.098,20.82
+landscapes,00000093.jpg,clean,DDColor-tiny,43.85,53.83,0.0003,24.99
+landscapes,00000093.jpg,clean,Unsepia,62.78,53.83,0.0086,23.26
+landscapes,00000093.jpg,scratched,DDColor-tiny,37.42,53.83,0.0023,25.06
+landscapes,00000093.jpg,scratched,Unsepia before worn photos,46.28,53.83,0.0901,21.74
+landscapes,00000093.jpg,scratched,Unsepia,66.22,53.83,0.162,21.42
+landscapes,00000101_(3).jpg,clean,Original U-Net,14.42,45.12,0.0005,24.42
+landscapes,00000101_(3).jpg,clean,DDColor-tiny,51.84,45.12,0.0296,22.22
+landscapes,00000101_(3).jpg,clean,Unsepia,42.77,45.12,0.0109,29.63
+landscapes,00000101_(3).jpg,scratched,DDColor-tiny,29.57,45.12,0.1547,20.78
+landscapes,00000101_(3).jpg,scratched,Unsepia before worn photos,32.54,45.12,0.1346,21.75
+landscapes,00000101_(3).jpg,scratched,Unsepia,28.59,45.12,0.1076,23.19
+landscapes,00000102_(5).jpg,clean,Original U-Net,14.35,11.19,0.0,27.68
+landscapes,00000102_(5).jpg,clean,DDColor-tiny,43.13,11.19,0.0099,23.66
+landscapes,00000102_(5).jpg,clean,Unsepia,38.89,11.19,0.0018,24.51
+landscapes,00000102_(5).jpg,scratched,DDColor-tiny,29.51,11.19,0.0,26.02
+landscapes,00000102_(5).jpg,scratched,Unsepia before worn photos,38.36,11.19,0.0001,21.9
+landscapes,00000102_(5).jpg,scratched,Unsepia,48.36,11.19,0.0068,20.82
+landscapes,00000113_(4).jpg,clean,Original U-Net,16.62,40.12,0.183,20.44
+landscapes,00000113_(4).jpg,clean,DDColor-tiny,46.45,40.12,0.001,26.82
+landscapes,00000113_(4).jpg,clean,Unsepia,47.82,40.12,0.0001,28.94
+landscapes,00000113_(4).jpg,scratched,DDColor-tiny,39.03,40.12,0.6119,16.96
+landscapes,00000113_(4).jpg,scratched,Unsepia before worn photos,37.29,40.12,0.1367,21.15
+landscapes,00000113_(4).jpg,scratched,Unsepia,38.15,40.12,0.1071,22.11
+landscapes,00000115_(7).jpg,clean,Original U-Net,14.89,40.13,0.0048,24.08
+landscapes,00000115_(7).jpg,clean,DDColor-tiny,31.4,40.13,0.0009,27.94
+landscapes,00000115_(7).jpg,clean,Unsepia,28.33,40.13,0.0004,27.21
+landscapes,00000115_(7).jpg,scratched,DDColor-tiny,52.99,40.13,0.0071,22.15
+landscapes,00000115_(7).jpg,scratched,Unsepia before worn photos,44.98,40.13,0.0057,23.73
+landscapes,00000115_(7).jpg,scratched,Unsepia,46.01,40.13,0.0019,25.31
+landscapes,00000120_(2).jpg,clean,Original U-Net,30.59,86.31,0.0267,18.01
+landscapes,00000120_(2).jpg,clean,DDColor-tiny,39.16,86.31,0.0045,19.25
+landscapes,00000120_(2).jpg,clean,Unsepia,58.59,86.31,0.005,20.49
+landscapes,00000120_(2).jpg,scratched,DDColor-tiny,58.73,86.31,0.0244,20.41
+landscapes,00000120_(2).jpg,scratched,Unsepia before worn photos,89.01,86.31,0.0273,20.72
+landscapes,00000120_(2).jpg,scratched,Unsepia,79.27,86.31,0.0406,22.03
+landscapes,00000126_(3).jpg,clean,Original U-Net,18.48,53.87,0.0232,21.36
+landscapes,00000126_(3).jpg,clean,DDColor-tiny,29.17,53.87,0.0021,24.03
+landscapes,00000126_(3).jpg,clean,Unsepia,29.22,53.87,0.0007,23.46
+landscapes,00000126_(3).jpg,scratched,DDColor-tiny,43.89,53.87,0.1154,22.46
+landscapes,00000126_(3).jpg,scratched,Unsepia before worn photos,29.76,53.87,0.0998,21.78
+landscapes,00000126_(3).jpg,scratched,Unsepia,42.18,53.87,0.022,23.74
+landscapes,00000128_(2).jpg,clean,Original U-Net,22.62,32.48,0.001,26.09
+landscapes,00000128_(2).jpg,clean,DDColor-tiny,25.17,32.48,0.0016,28.59
+landscapes,00000128_(2).jpg,clean,Unsepia,36.77,32.48,0.0107,24.0
+landscapes,00000128_(2).jpg,scratched,DDColor-tiny,45.66,32.48,0.0293,23.62
+landscapes,00000128_(2).jpg,scratched,Unsepia before worn photos,46.87,32.48,0.0093,23.78
+landscapes,00000128_(2).jpg,scratched,Unsepia,52.08,32.48,0.0043,23.6
+landscapes,00000139_(2).jpg,clean,Original U-Net,22.91,51.68,0.0515,23.76
+landscapes,00000139_(2).jpg,clean,DDColor-tiny,57.48,51.68,0.0222,24.53
+landscapes,00000139_(2).jpg,clean,Unsepia,45.19,51.68,0.0277,26.11
+landscapes,00000139_(2).jpg,scratched,DDColor-tiny,62.03,51.68,0.0468,20.45
+landscapes,00000139_(2).jpg,scratched,Unsepia before worn photos,39.27,51.68,0.0257,24.2
+landscapes,00000139_(2).jpg,scratched,Unsepia,51.23,51.68,0.0198,24.6
+landscapes,00000147_(5).jpg,clean,Original U-Net,26.25,32.58,0.0278,23.6
+landscapes,00000147_(5).jpg,clean,DDColor-tiny,39.96,32.58,0.0166,25.43
+landscapes,00000147_(5).jpg,clean,Unsepia,37.36,32.58,0.0098,28.01
+landscapes,00000147_(5).jpg,scratched,DDColor-tiny,33.05,32.58,0.0753,22.05
+landscapes,00000147_(5).jpg,scratched,Unsepia before worn photos,34.4,32.58,0.0132,24.22
+landscapes,00000147_(5).jpg,scratched,Unsepia,34.04,32.58,0.0176,25.46
+landscapes,00000150_(2).jpg,clean,Original U-Net,23.59,42.2,0.0027,26.37
+landscapes,00000150_(2).jpg,clean,DDColor-tiny,37.22,42.2,0.0159,23.89
+landscapes,00000150_(2).jpg,clean,Unsepia,47.12,42.2,0.2601,19.17
+landscapes,00000150_(2).jpg,scratched,DDColor-tiny,42.14,42.2,0.3461,18.73
+landscapes,00000150_(2).jpg,scratched,Unsepia before worn photos,35.81,42.2,0.1643,21.21
+landscapes,00000150_(2).jpg,scratched,Unsepia,45.74,42.2,0.1435,21.11
+landscapes,00000160_(2).jpg,clean,Original U-Net,22.7,68.73,0.2227,18.33
+landscapes,00000160_(2).jpg,clean,DDColor-tiny,31.15,68.73,0.2106,18.3
+landscapes,00000160_(2).jpg,clean,Unsepia,32.33,68.73,0.057,19.75
+landscapes,00000160_(2).jpg,scratched,DDColor-tiny,41.61,68.73,0.0393,20.05
+landscapes,00000160_(2).jpg,scratched,Unsepia before worn photos,39.52,68.73,0.0378,19.93
+landscapes,00000160_(2).jpg,scratched,Unsepia,47.42,68.73,0.0417,20.39
+landscapes,00000168.jpg,clean,Original U-Net,30.05,38.06,0.0128,24.85
+landscapes,00000168.jpg,clean,DDColor-tiny,35.45,38.06,0.0049,26.32
+landscapes,00000168.jpg,clean,Unsepia,38.01,38.06,0.0118,26.59
+landscapes,00000168.jpg,scratched,DDColor-tiny,62.36,38.06,0.0094,21.23
+landscapes,00000168.jpg,scratched,Unsepia before worn photos,69.61,38.06,0.021,21.1
+landscapes,00000168.jpg,scratched,Unsepia,71.27,38.06,0.0276,20.86
+landscapes,00000172_(3).jpg,clean,Original U-Net,13.34,18.03,0.0006,27.18
+landscapes,00000172_(3).jpg,clean,DDColor-tiny,34.65,18.03,0.0169,25.32
+landscapes,00000172_(3).jpg,clean,Unsepia,30.38,18.03,0.0178,26.24
+landscapes,00000172_(3).jpg,scratched,DDColor-tiny,21.68,18.03,0.0005,28.72
+landscapes,00000172_(3).jpg,scratched,Unsepia before worn photos,30.07,18.03,0.0293,25.78
+landscapes,00000172_(3).jpg,scratched,Unsepia,25.55,18.03,0.0068,27.59
+landscapes,00000180_(3).jpg,clean,Original U-Net,29.91,47.37,0.0257,26.05
+landscapes,00000180_(3).jpg,clean,DDColor-tiny,29.31,47.37,0.0508,23.46
+landscapes,00000180_(3).jpg,clean,Unsepia,32.38,47.37,0.0518,23.34
+landscapes,00000180_(3).jpg,scratched,DDColor-tiny,42.96,47.37,0.3322,17.79
+landscapes,00000180_(3).jpg,scratched,Unsepia before worn photos,43.58,47.37,0.3291,17.54
+landscapes,00000180_(3).jpg,scratched,Unsepia,47.36,47.37,0.3296,18.14
+landscapes,00000189_(5).jpg,clean,Original U-Net,18.25,62.02,0.1401,19.93
+landscapes,00000189_(5).jpg,clean,DDColor-tiny,36.0,62.02,0.1126,21.76
+landscapes,00000189_(5).jpg,clean,Unsepia,32.34,62.02,0.1111,20.63
+landscapes,00000189_(5).jpg,scratched,DDColor-tiny,36.64,62.02,0.0838,21.95
+landscapes,00000189_(5).jpg,scratched,Unsepia before worn photos,36.48,62.02,0.0768,22.32
+landscapes,00000189_(5).jpg,scratched,Unsepia,39.96,62.02,0.0545,23.09
+landscapes,00000194_(2).jpg,clean,Original U-Net,14.55,25.23,0.0002,27.93
+landscapes,00000194_(2).jpg,clean,DDColor-tiny,24.37,25.23,0.0196,26.24
+landscapes,00000194_(2).jpg,clean,Unsepia,24.57,25.23,0.0161,27.29
+landscapes,00000194_(2).jpg,scratched,DDColor-tiny,30.53,25.23,0.029,22.21
+landscapes,00000194_(2).jpg,scratched,Unsepia before worn photos,34.22,25.23,0.0103,21.72
+landscapes,00000194_(2).jpg,scratched,Unsepia,41.54,25.23,0.0394,20.55
+landscapes,00000200_(6).jpg,clean,Original U-Net,31.98,64.23,0.0071,21.57
+landscapes,00000200_(6).jpg,clean,DDColor-tiny,29.28,64.23,0.0281,21.15
+landscapes,00000200_(6).jpg,clean,Unsepia,42.2,64.23,0.0001,25.21
+landscapes,00000200_(6).jpg,scratched,DDColor-tiny,30.42,64.23,0.0081,21.94
+landscapes,00000200_(6).jpg,scratched,Unsepia before worn photos,37.77,64.23,0.0043,22.48
+landscapes,00000200_(6).jpg,scratched,Unsepia,39.06,64.23,0.0029,22.6
+landscapes,00000206.jpg,clean,Original U-Net,10.67,18.41,0.0,33.61
+landscapes,00000206.jpg,clean,DDColor-tiny,27.55,18.41,0.0013,29.08
+landscapes,00000206.jpg,clean,Unsepia,24.83,18.41,0.0006,29.1
+landscapes,00000206.jpg,scratched,DDColor-tiny,40.38,18.41,0.0309,22.32
+landscapes,00000206.jpg,scratched,Unsepia before worn photos,27.34,18.41,0.0,25.11
+landscapes,00000206.jpg,scratched,Unsepia,28.93,18.41,0.0001,26.96
+landscapes,00000213_(5).jpg,clean,Original U-Net,16.44,53.77,0.0238,21.16
+landscapes,00000213_(5).jpg,clean,DDColor-tiny,43.4,53.77,0.0004,28.01
+landscapes,00000213_(5).jpg,clean,Unsepia,40.94,53.77,0.0009,28.98
+landscapes,00000213_(5).jpg,scratched,DDColor-tiny,63.6,53.77,0.0044,22.55
+landscapes,00000213_(5).jpg,scratched,Unsepia before worn photos,66.66,53.77,0.0024,22.28
+landscapes,00000213_(5).jpg,scratched,Unsepia,59.78,53.77,0.0017,25.54
+landscapes,00000221_(2).jpg,clean,Original U-Net,38.45,57.0,0.1289,19.06
+landscapes,00000221_(2).jpg,clean,DDColor-tiny,42.92,57.0,0.0071,25.11
+landscapes,00000221_(2).jpg,clean,Unsepia,61.85,57.0,0.0182,24.36
+landscapes,00000221_(2).jpg,scratched,DDColor-tiny,54.99,57.0,0.0216,25.96
+landscapes,00000221_(2).jpg,scratched,Unsepia before worn photos,71.61,57.0,0.0102,24.04
+landscapes,00000221_(2).jpg,scratched,Unsepia,72.9,57.0,0.0153,24.19
+landscapes,00000233_(4).jpg,clean,Original U-Net,52.9,41.39,0.0,23.45
+landscapes,00000233_(4).jpg,clean,DDColor-tiny,41.38,41.39,0.0,27.84
+landscapes,00000233_(4).jpg,clean,Unsepia,30.81,41.39,0.0,25.71
+landscapes,00000233_(4).jpg,scratched,DDColor-tiny,47.3,41.39,0.4598,15.11
+landscapes,00000233_(4).jpg,scratched,Unsepia before worn photos,50.03,41.39,0.4193,15.63
+landscapes,00000233_(4).jpg,scratched,Unsepia,57.96,41.39,0.3719,15.74
+landscapes,00000238_(6).jpg,clean,Original U-Net,55.38,46.0,0.0004,27.34
+landscapes,00000238_(6).jpg,clean,DDColor-tiny,48.68,46.0,0.0094,27.91
+landscapes,00000238_(6).jpg,clean,Unsepia,55.08,46.0,0.0006,28.38
+landscapes,00000238_(6).jpg,scratched,DDColor-tiny,42.19,46.0,0.1467,21.31
+landscapes,00000238_(6).jpg,scratched,Unsepia before worn photos,35.07,46.0,0.0492,24.05
+landscapes,00000238_(6).jpg,scratched,Unsepia,42.12,46.0,0.0361,24.07
+landscapes,00000251_(2).jpg,clean,Original U-Net,39.12,48.84,0.0004,25.29
+landscapes,00000251_(2).jpg,clean,DDColor-tiny,45.59,48.84,0.1131,22.58
+landscapes,00000251_(2).jpg,clean,Unsepia,52.61,48.84,0.0254,24.75
+landscapes,00000251_(2).jpg,scratched,DDColor-tiny,39.78,48.84,0.5996,18.38
+landscapes,00000251_(2).jpg,scratched,Unsepia before worn photos,30.91,48.84,0.1093,21.05
+landscapes,00000251_(2).jpg,scratched,Unsepia,40.66,48.84,0.1068,21.73
+landscapes,00000261_(3).jpg,clean,Original U-Net,22.85,55.72,0.0226,22.75
+landscapes,00000261_(3).jpg,clean,DDColor-tiny,45.97,55.72,0.0011,26.46
+landscapes,00000261_(3).jpg,clean,Unsepia,52.92,55.72,0.001,26.33
+landscapes,00000261_(3).jpg,scratched,DDColor-tiny,66.34,55.72,0.1508,19.78
+landscapes,00000261_(3).jpg,scratched,Unsepia before worn photos,77.63,55.72,0.0275,21.43
+landscapes,00000261_(3).jpg,scratched,Unsepia,65.77,55.72,0.0191,23.71
+landscapes,00000268.jpg,clean,Original U-Net,42.05,61.45,0.1146,22.28
+landscapes,00000268.jpg,clean,DDColor-tiny,49.75,61.45,0.0158,27.23
+landscapes,00000268.jpg,clean,Unsepia,60.46,61.45,0.0357,25.55
+landscapes,00000268.jpg,scratched,DDColor-tiny,46.92,61.45,0.0424,23.69
+landscapes,00000268.jpg,scratched,Unsepia before worn photos,47.87,61.45,0.0166,25.06
+landscapes,00000268.jpg,scratched,Unsepia,57.36,61.45,0.0257,25.07
+landscapes,00000274.jpg,clean,Original U-Net,31.85,61.81,0.0718,22.0
+landscapes,00000274.jpg,clean,DDColor-tiny,48.37,61.81,0.0363,22.99
+landscapes,00000274.jpg,clean,Unsepia,48.84,61.81,0.0519,22.05
+landscapes,00000274.jpg,scratched,DDColor-tiny,50.17,61.81,0.1798,18.19
+landscapes,00000274.jpg,scratched,Unsepia before worn photos,42.41,61.81,0.0769,23.17
+landscapes,00000274.jpg,scratched,Unsepia,44.65,61.81,0.0807,23.15
+landscapes,00000284.jpg,clean,Original U-Net,20.14,70.88,0.1703,19.88
+landscapes,00000284.jpg,clean,DDColor-tiny,64.73,70.88,0.1526,21.37
+landscapes,00000284.jpg,clean,Unsepia,71.9,70.88,0.0508,23.84
+landscapes,00000284.jpg,scratched,DDColor-tiny,79.09,70.88,0.1989,20.44
+landscapes,00000284.jpg,scratched,Unsepia before worn photos,93.53,70.88,0.1311,20.09
+landscapes,00000284.jpg,scratched,Unsepia,79.6,70.88,0.1269,21.95
+landscapes,00000291_(3).jpg,clean,Original U-Net,19.96,48.98,0.12,22.87
+landscapes,00000291_(3).jpg,clean,DDColor-tiny,38.76,48.98,0.1727,20.98
+landscapes,00000291_(3).jpg,clean,Unsepia,15.59,48.98,0.1493,21.65
+landscapes,00000291_(3).jpg,scratched,DDColor-tiny,11.81,48.98,0.2302,20.24
+landscapes,00000291_(3).jpg,scratched,Unsepia before worn photos,11.48,48.98,0.1788,21.61
+landscapes,00000291_(3).jpg,scratched,Unsepia,11.35,48.98,0.183,21.23
+landscapes,00000294_(6).jpg,clean,Original U-Net,24.86,55.9,0.2352,19.61
+landscapes,00000294_(6).jpg,clean,DDColor-tiny,43.27,55.9,0.1643,21.55
+landscapes,00000294_(6).jpg,clean,Unsepia,50.9,55.9,0.0968,22.89
+landscapes,00000294_(6).jpg,scratched,DDColor-tiny,36.66,55.9,0.1958,20.29
+landscapes,00000294_(6).jpg,scratched,Unsepia before worn photos,47.3,55.9,0.0843,22.57
+landscapes,00000294_(6).jpg,scratched,Unsepia,52.85,55.9,0.1164,21.71
+landscapes,00000317_(2).jpg,clean,Original U-Net,46.75,88.18,0.0004,21.66
+landscapes,00000317_(2).jpg,clean,DDColor-tiny,56.85,88.18,0.0793,19.54
+landscapes,00000317_(2).jpg,clean,Unsepia,88.23,88.18,0.2256,17.31
+landscapes,00000317_(2).jpg,scratched,DDColor-tiny,50.94,88.18,0.181,18.02
+landscapes,00000317_(2).jpg,scratched,Unsepia before worn photos,82.48,88.18,0.3084,15.17
+landscapes,00000317_(2).jpg,scratched,Unsepia,79.21,88.18,0.3005,16.1
+landscapes,00000320_(6).jpg,clean,Original U-Net,17.49,37.28,0.0445,25.59
+landscapes,00000320_(6).jpg,clean,DDColor-tiny,32.42,37.28,0.0131,25.73
+landscapes,00000320_(6).jpg,clean,Unsepia,25.6,37.28,0.0233,25.34
+landscapes,00000320_(6).jpg,scratched,DDColor-tiny,48.77,37.28,0.4595,17.4
+landscapes,00000320_(6).jpg,scratched,Unsepia before worn photos,59.58,37.28,0.3363,16.82
+landscapes,00000320_(6).jpg,scratched,Unsepia,48.04,37.28,0.2958,17.92
+landscapes,00000332_(3).jpg,clean,Original U-Net,62.25,60.37,0.0489,26.36
+landscapes,00000332_(3).jpg,clean,DDColor-tiny,49.04,60.37,0.0004,29.14
+landscapes,00000332_(3).jpg,clean,Unsepia,72.25,60.37,0.0014,27.96
+landscapes,00000332_(3).jpg,scratched,DDColor-tiny,28.47,60.37,0.2879,19.66
+landscapes,00000332_(3).jpg,scratched,Unsepia before worn photos,28.06,60.37,0.1876,19.9
+landscapes,00000332_(3).jpg,scratched,Unsepia,38.45,60.37,0.0203,23.79
+landscapes,00000340_(4).jpg,clean,Original U-Net,15.1,39.25,0.0091,23.52
+landscapes,00000340_(4).jpg,clean,DDColor-tiny,24.46,39.25,0.0027,25.76
+landscapes,00000340_(4).jpg,clean,Unsepia,33.04,39.25,0.002,28.8
+landscapes,00000340_(4).jpg,scratched,DDColor-tiny,42.87,39.25,0.0094,26.49
+landscapes,00000340_(4).jpg,scratched,Unsepia before worn photos,47.6,39.25,0.0036,25.2
+landscapes,00000340_(4).jpg,scratched,Unsepia,51.26,39.25,0.0059,25.23
+landscapes,00000344_(6).jpg,clean,Original U-Net,12.41,17.53,0.0,34.61
+landscapes,00000344_(6).jpg,clean,DDColor-tiny,19.42,17.53,0.0,32.43
+landscapes,00000344_(6).jpg,clean,Unsepia,22.26,17.53,0.0,33.56
+landscapes,00000344_(6).jpg,scratched,DDColor-tiny,29.99,17.53,0.0,22.46
+landscapes,00000344_(6).jpg,scratched,Unsepia before worn photos,32.19,17.53,0.0002,22.46
+landscapes,00000344_(6).jpg,scratched,Unsepia,38.46,17.53,0.0229,22.46
+landscapes,00000345_(4).jpg,clean,Original U-Net,7.28,55.71,0.0175,20.26
+landscapes,00000345_(4).jpg,clean,DDColor-tiny,58.61,55.71,0.0324,19.56
+landscapes,00000345_(4).jpg,clean,Unsepia,64.43,55.71,0.0188,20.13
+landscapes,00000345_(4).jpg,scratched,DDColor-tiny,52.83,55.71,0.1352,17.8
+landscapes,00000345_(4).jpg,scratched,Unsepia before worn photos,74.0,55.71,0.0483,17.77
+landscapes,00000345_(4).jpg,scratched,Unsepia,63.33,55.71,0.0599,18.61
+landscapes,00000360_(3).jpg,clean,Original U-Net,14.59,35.26,0.223,21.09
+landscapes,00000360_(3).jpg,clean,DDColor-tiny,29.46,35.26,0.1045,21.22
+landscapes,00000360_(3).jpg,clean,Unsepia,21.98,35.26,0.0792,22.45
+landscapes,00000360_(3).jpg,scratched,DDColor-tiny,41.26,35.26,0.0012,21.34
+landscapes,00000360_(3).jpg,scratched,Unsepia before worn photos,32.31,35.26,0.0739,22.52
+landscapes,00000360_(3).jpg,scratched,Unsepia,29.04,35.26,0.0589,22.97
+landscapes,00000372_(4).jpg,clean,Original U-Net,23.42,79.25,0.5667,14.63
+landscapes,00000372_(4).jpg,clean,DDColor-tiny,49.0,79.25,0.4482,15.86
+landscapes,00000372_(4).jpg,clean,Unsepia,47.74,79.25,0.3754,18.2
+landscapes,00000372_(4).jpg,scratched,DDColor-tiny,48.69,79.25,0.8335,10.77
+landscapes,00000372_(4).jpg,scratched,Unsepia before worn photos,33.51,79.25,0.5449,15.14
+landscapes,00000372_(4).jpg,scratched,Unsepia,44.9,79.25,0.6024,14.12
+landscapes,00000383.jpg,clean,Original U-Net,19.86,77.46,0.2166,19.07
+landscapes,00000383.jpg,clean,DDColor-tiny,53.32,77.46,0.1866,20.53
+landscapes,00000383.jpg,clean,Unsepia,47.63,77.46,0.1432,21.4
+landscapes,00000383.jpg,scratched,DDColor-tiny,43.84,77.46,0.3315,17.34
+landscapes,00000383.jpg,scratched,Unsepia before worn photos,52.5,77.46,0.2466,19.27
+landscapes,00000383.jpg,scratched,Unsepia,50.81,77.46,0.2244,19.65
+landscapes,00000386_(5).jpg,clean,Original U-Net,9.97,25.79,0.0047,23.33
+landscapes,00000386_(5).jpg,clean,DDColor-tiny,23.82,25.79,0.0679,21.7
+landscapes,00000386_(5).jpg,clean,Unsepia,34.49,25.79,0.0012,25.22
+landscapes,00000386_(5).jpg,scratched,DDColor-tiny,7.11,25.79,0.0083,23.58
+landscapes,00000386_(5).jpg,scratched,Unsepia before worn photos,10.59,25.79,0.0106,24.82
+landscapes,00000386_(5).jpg,scratched,Unsepia,29.19,25.79,0.0098,25.06
+landscapes,00000399.jpg,clean,Original U-Net,26.21,46.0,0.0547,23.97
+landscapes,00000399.jpg,clean,DDColor-tiny,37.34,46.0,0.0194,26.5
+landscapes,00000399.jpg,clean,Unsepia,43.56,46.0,0.0182,26.6
+landscapes,00000399.jpg,scratched,DDColor-tiny,47.48,46.0,0.1231,21.03
+landscapes,00000399.jpg,scratched,Unsepia before worn photos,47.47,46.0,0.0186,24.14
+landscapes,00000399.jpg,scratched,Unsepia,42.8,46.0,0.0224,24.98
+landscapes,00000403_(3).jpg,clean,Original U-Net,22.54,38.45,0.0234,26.7
+landscapes,00000403_(3).jpg,clean,DDColor-tiny,27.54,38.45,0.035,23.87
+landscapes,00000403_(3).jpg,clean,Unsepia,29.01,38.45,0.065,23.19
+landscapes,00000403_(3).jpg,scratched,DDColor-tiny,34.23,38.45,0.0899,19.9
+landscapes,00000403_(3).jpg,scratched,Unsepia before worn photos,30.06,38.45,0.0423,21.82
+landscapes,00000403_(3).jpg,scratched,Unsepia,35.19,38.45,0.0757,21.32
+landscapes,00000405_(4).jpg,clean,Original U-Net,13.45,37.72,0.126,21.67
+landscapes,00000405_(4).jpg,clean,DDColor-tiny,51.38,37.72,0.0886,20.63
+landscapes,00000405_(4).jpg,clean,Unsepia,41.64,37.72,0.044,23.03
+landscapes,00000405_(4).jpg,scratched,DDColor-tiny,48.63,37.72,0.0463,20.25
+landscapes,00000405_(4).jpg,scratched,Unsepia before worn photos,45.95,37.72,0.0358,21.05
+landscapes,00000405_(4).jpg,scratched,Unsepia,48.74,37.72,0.0536,21.07
+landscapes,00000417.jpg,clean,Original U-Net,19.14,13.08,0.0,30.22
+landscapes,00000417.jpg,clean,DDColor-tiny,60.82,13.08,0.2099,19.74
+landscapes,00000417.jpg,clean,Unsepia,38.25,13.08,0.0239,24.56
+landscapes,00000417.jpg,scratched,DDColor-tiny,61.87,13.08,0.0571,19.08
+landscapes,00000417.jpg,scratched,Unsepia before worn photos,40.04,13.08,0.0074,24.3
+landscapes,00000417.jpg,scratched,Unsepia,45.74,13.08,0.0752,21.7
+landscapes,00000424_(3).jpg,clean,Original U-Net,36.36,81.86,0.4256,18.53
+landscapes,00000424_(3).jpg,clean,DDColor-tiny,49.75,81.86,0.1744,20.03
+landscapes,00000424_(3).jpg,clean,Unsepia,53.78,81.86,0.1758,20.97
+landscapes,00000424_(3).jpg,scratched,DDColor-tiny,38.49,81.86,0.326,18.31
+landscapes,00000424_(3).jpg,scratched,Unsepia before worn photos,35.03,81.86,0.3782,18.05
+landscapes,00000424_(3).jpg,scratched,Unsepia,61.96,81.86,0.1627,21.39
+landscapes,00000433.jpg,clean,Original U-Net,31.01,37.12,0.0042,25.93
+landscapes,00000433.jpg,clean,DDColor-tiny,13.85,37.12,0.0057,24.65
+landscapes,00000433.jpg,clean,Unsepia,21.44,37.12,0.0103,24.9
+landscapes,00000433.jpg,scratched,DDColor-tiny,21.58,37.12,0.0156,23.77
+landscapes,00000433.jpg,scratched,Unsepia before worn photos,20.86,37.12,0.0098,24.29
+landscapes,00000433.jpg,scratched,Unsepia,23.1,37.12,0.0156,24.36
+landscapes,00000442_(5).jpg,clean,Original U-Net,59.34,37.3,0.0524,21.61
+landscapes,00000442_(5).jpg,clean,DDColor-tiny,54.28,37.3,0.1003,21.0
+landscapes,00000442_(5).jpg,clean,Unsepia,48.22,37.3,0.0177,24.89
+landscapes,00000442_(5).jpg,scratched,DDColor-tiny,58.29,37.3,0.0878,19.42
+landscapes,00000442_(5).jpg,scratched,Unsepia before worn photos,43.51,37.3,0.0187,25.41
+landscapes,00000442_(5).jpg,scratched,Unsepia,58.07,37.3,0.0641,20.01
+landscapes,00000453_(4).jpg,clean,Original U-Net,25.8,34.7,0.0265,24.69
+landscapes,00000453_(4).jpg,clean,DDColor-tiny,41.87,34.7,0.0027,27.36
+landscapes,00000453_(4).jpg,clean,Unsepia,33.41,34.7,0.004,29.16
+landscapes,00000453_(4).jpg,scratched,DDColor-tiny,43.12,34.7,0.0031,26.3
+landscapes,00000453_(4).jpg,scratched,Unsepia before worn photos,36.08,34.7,0.0033,27.51
+landscapes,00000453_(4).jpg,scratched,Unsepia,39.53,34.7,0.0025,27.41
+landscapes,00000455.jpg,clean,Original U-Net,37.57,52.37,0.0993,22.19
+landscapes,00000455.jpg,clean,DDColor-tiny,76.18,52.37,0.0605,22.87
+landscapes,00000455.jpg,clean,Unsepia,66.14,52.37,0.0684,22.17
+landscapes,00000455.jpg,scratched,DDColor-tiny,56.11,52.37,0.1963,21.07
+landscapes,00000455.jpg,scratched,Unsepia before worn photos,41.6,52.37,0.0273,23.16
+landscapes,00000455.jpg,scratched,Unsepia,50.87,52.37,0.0337,22.99
+landscapes,00000458.jpg,clean,Original U-Net,37.71,53.73,0.0047,27.77
+landscapes,00000458.jpg,clean,DDColor-tiny,77.13,53.73,0.0574,23.12
+landscapes,00000458.jpg,clean,Unsepia,63.92,53.73,0.0641,24.96
+landscapes,00000458.jpg,scratched,DDColor-tiny,63.87,53.73,0.067,20.76
+landscapes,00000458.jpg,scratched,Unsepia before worn photos,62.06,53.73,0.0575,21.76
+landscapes,00000458.jpg,scratched,Unsepia,72.18,53.73,0.0605,21.14
+landscapes,00000461_(4).jpg,clean,Original U-Net,18.66,38.76,0.0574,23.6
+landscapes,00000461_(4).jpg,clean,DDColor-tiny,52.14,38.76,0.1774,20.51
+landscapes,00000461_(4).jpg,clean,Unsepia,32.64,38.76,0.0664,23.68
+landscapes,00000461_(4).jpg,scratched,DDColor-tiny,55.2,38.76,0.2444,19.16
+landscapes,00000461_(4).jpg,scratched,Unsepia before worn photos,55.63,38.76,0.1009,20.66
+landscapes,00000461_(4).jpg,scratched,Unsepia,45.49,38.76,0.0935,21.68
+landscapes,00000471_(5).jpg,clean,Original U-Net,27.22,47.67,0.0153,25.31
+landscapes,00000471_(5).jpg,clean,DDColor-tiny,42.77,47.67,0.0092,26.21
+landscapes,00000471_(5).jpg,clean,Unsepia,50.25,47.67,0.0041,26.7
+landscapes,00000471_(5).jpg,scratched,DDColor-tiny,52.48,47.67,0.0824,22.32
+landscapes,00000471_(5).jpg,scratched,Unsepia before worn photos,57.54,47.67,0.0117,23.32
+landscapes,00000471_(5).jpg,scratched,Unsepia,46.21,47.67,0.0034,24.37
+landscapes,00000485_(5).jpg,clean,Original U-Net,21.46,37.81,0.0126,26.78
+landscapes,00000485_(5).jpg,clean,DDColor-tiny,39.99,37.81,0.0183,22.86
+landscapes,00000485_(5).jpg,clean,Unsepia,40.89,37.81,0.007,24.62
+landscapes,00000485_(5).jpg,scratched,DDColor-tiny,44.85,37.81,0.0547,20.0
+landscapes,00000485_(5).jpg,scratched,Unsepia before worn photos,52.29,37.81,0.0131,20.57
+landscapes,00000485_(5).jpg,scratched,Unsepia,48.83,37.81,0.0562,20.96
+landscapes,00000494_(2).jpg,clean,Original U-Net,31.28,33.19,0.0697,24.21
+landscapes,00000494_(2).jpg,clean,DDColor-tiny,41.79,33.19,0.0152,26.09
+landscapes,00000494_(2).jpg,clean,Unsepia,43.19,33.19,0.0168,25.75
+landscapes,00000494_(2).jpg,scratched,DDColor-tiny,61.1,33.19,0.3221,19.88
+landscapes,00000494_(2).jpg,scratched,Unsepia before worn photos,68.76,33.19,0.1687,19.42
+landscapes,00000494_(2).jpg,scratched,Unsepia,57.47,33.19,0.0758,20.46
+landscapes,00000497_(2).jpg,clean,Original U-Net,15.65,39.23,0.0539,24.33
+landscapes,00000497_(2).jpg,clean,DDColor-tiny,40.26,39.23,0.0336,24.14
+landscapes,00000497_(2).jpg,clean,Unsepia,49.0,39.23,0.0336,23.33
+landscapes,00000497_(2).jpg,scratched,DDColor-tiny,27.39,39.23,0.1479,19.03
+landscapes,00000497_(2).jpg,scratched,Unsepia before worn photos,52.72,39.23,0.4365,15.32
+landscapes,00000497_(2).jpg,scratched,Unsepia,60.0,39.23,0.1755,18.25
+landscapes,00000510_(3).jpg,clean,Original U-Net,10.3,13.72,0.0017,29.48
+landscapes,00000510_(3).jpg,clean,DDColor-tiny,26.91,13.72,0.0134,26.66
+landscapes,00000510_(3).jpg,clean,Unsepia,22.4,13.72,0.0033,27.51
+landscapes,00000510_(3).jpg,scratched,DDColor-tiny,40.88,13.72,0.2956,18.7
+landscapes,00000510_(3).jpg,scratched,Unsepia before worn photos,26.65,13.72,0.0001,24.21
+landscapes,00000510_(3).jpg,scratched,Unsepia,24.41,13.72,0.0041,24.14
+landscapes,00000519.jpg,clean,Original U-Net,38.25,35.47,0.0011,29.49
+landscapes,00000519.jpg,clean,DDColor-tiny,31.82,35.47,0.0069,27.39
+landscapes,00000519.jpg,clean,Unsepia,35.55,35.47,0.0044,28.7
+landscapes,00000519.jpg,scratched,DDColor-tiny,36.55,35.47,0.0021,25.44
+landscapes,00000519.jpg,scratched,Unsepia before worn photos,31.96,35.47,0.0025,25.41
+landscapes,00000519.jpg,scratched,Unsepia,50.18,35.47,0.0015,23.63
+landscapes,00000539_(3).jpg,clean,Original U-Net,21.65,41.61,0.0457,24.77
+landscapes,00000539_(3).jpg,clean,DDColor-tiny,35.33,41.61,0.0062,25.24
+landscapes,00000539_(3).jpg,clean,Unsepia,36.83,41.61,0.0045,25.51
+landscapes,00000539_(3).jpg,scratched,DDColor-tiny,43.75,41.61,0.4589,17.1
+landscapes,00000539_(3).jpg,scratched,Unsepia before worn photos,38.39,41.61,0.143,18.72
+landscapes,00000539_(3).jpg,scratched,Unsepia,41.8,41.61,0.0967,19.95
+landscapes,00000545_(3).jpg,clean,Original U-Net,37.42,81.55,0.1489,19.65
+landscapes,00000545_(3).jpg,clean,DDColor-tiny,56.96,81.55,0.0635,22.32
+landscapes,00000545_(3).jpg,clean,Unsepia,58.07,81.55,0.0445,23.53
+landscapes,00000545_(3).jpg,scratched,DDColor-tiny,39.5,81.55,0.1627,19.89
+landscapes,00000545_(3).jpg,scratched,Unsepia before worn photos,31.01,81.55,0.1832,19.5
+landscapes,00000545_(3).jpg,scratched,Unsepia,47.24,81.55,0.1132,20.82
+landscapes,00000555_(4).jpg,clean,Original U-Net,27.79,30.69,0.0634,24.14
+landscapes,00000555_(4).jpg,clean,DDColor-tiny,26.27,30.69,0.0381,25.94
+landscapes,00000555_(4).jpg,clean,Unsepia,29.43,30.69,0.0433,25.83
+landscapes,00000555_(4).jpg,scratched,DDColor-tiny,27.8,30.69,0.0349,24.84
+landscapes,00000555_(4).jpg,scratched,Unsepia before worn photos,31.7,30.69,0.03,26.94
+landscapes,00000555_(4).jpg,scratched,Unsepia,31.24,30.69,0.0451,24.49
+landscapes,00000567.jpg,clean,Original U-Net,21.72,43.98,0.0471,24.42
+landscapes,00000567.jpg,clean,DDColor-tiny,29.47,43.98,0.06,23.39
+landscapes,00000567.jpg,clean,Unsepia,32.87,43.98,0.0543,24.54
+landscapes,00000567.jpg,scratched,DDColor-tiny,54.18,43.98,0.3313,16.86
+landscapes,00000567.jpg,scratched,Unsepia before worn photos,35.15,43.98,0.1635,19.71
+landscapes,00000567.jpg,scratched,Unsepia,50.46,43.98,0.1825,19.0
+landscapes,00000573_(2).jpg,clean,Original U-Net,31.71,44.45,0.4933,16.79
+landscapes,00000573_(2).jpg,clean,DDColor-tiny,50.99,44.45,0.5222,17.19
+landscapes,00000573_(2).jpg,clean,Unsepia,50.98,44.45,0.3397,20.2
+landscapes,00000573_(2).jpg,scratched,DDColor-tiny,59.61,44.45,0.5654,14.2
+landscapes,00000573_(2).jpg,scratched,Unsepia before worn photos,51.85,44.45,0.3925,16.04
+landscapes,00000573_(2).jpg,scratched,Unsepia,47.5,44.45,0.5169,15.25
+landscapes,00000593_(2).jpg,clean,Original U-Net,8.54,12.65,0.0,32.98
+landscapes,00000593_(2).jpg,clean,DDColor-tiny,26.76,12.65,0.006,24.32
+landscapes,00000593_(2).jpg,clean,Unsepia,23.84,12.65,0.0,28.75
+landscapes,00000593_(2).jpg,scratched,DDColor-tiny,28.2,12.65,0.0057,21.43
+landscapes,00000593_(2).jpg,scratched,Unsepia before worn photos,33.97,12.65,0.0,22.97
+landscapes,00000593_(2).jpg,scratched,Unsepia,41.06,12.65,0.0008,21.03
+landscapes,00000621_(2).jpg,clean,Original U-Net,14.42,54.59,0.112,20.82
+landscapes,00000621_(2).jpg,clean,DDColor-tiny,39.16,54.59,0.111,20.96
+landscapes,00000621_(2).jpg,clean,Unsepia,40.44,54.59,0.1709,19.58
+landscapes,00000621_(2).jpg,scratched,DDColor-tiny,52.54,54.59,0.2375,17.41
+landscapes,00000621_(2).jpg,scratched,Unsepia before worn photos,43.68,54.59,0.1768,19.16
+landscapes,00000621_(2).jpg,scratched,Unsepia,47.62,54.59,0.1982,18.75
+landscapes,00000644_(3).jpg,clean,Original U-Net,35.53,39.74,0.0242,26.69
+landscapes,00000644_(3).jpg,clean,DDColor-tiny,53.27,39.74,0.0132,25.99
+landscapes,00000644_(3).jpg,clean,Unsepia,50.04,39.74,0.016,25.78
+landscapes,00000644_(3).jpg,scratched,DDColor-tiny,33.96,39.74,0.0278,25.88
+landscapes,00000644_(3).jpg,scratched,Unsepia before worn photos,40.34,39.74,0.0337,24.97
+landscapes,00000644_(3).jpg,scratched,Unsepia,42.93,39.74,0.037,24.89
+landscapes,00000667_(2).jpg,clean,Original U-Net,23.5,55.86,0.1194,20.52
+landscapes,00000667_(2).jpg,clean,DDColor-tiny,40.07,55.86,0.1799,19.19
+landscapes,00000667_(2).jpg,clean,Unsepia,40.71,55.86,0.1441,19.71
+landscapes,00000667_(2).jpg,scratched,DDColor-tiny,59.93,55.86,0.3064,16.3
+landscapes,00000667_(2).jpg,scratched,Unsepia before worn photos,44.44,55.86,0.2613,17.19
+landscapes,00000667_(2).jpg,scratched,Unsepia,48.51,55.86,0.3078,17.05
+landscapes,00000675_(3).jpg,clean,Original U-Net,29.36,59.78,0.1931,20.71
+landscapes,00000675_(3).jpg,clean,DDColor-tiny,63.96,59.78,0.1663,21.09
+landscapes,00000675_(3).jpg,clean,Unsepia,73.18,59.78,0.0496,22.62
+landscapes,00000675_(3).jpg,scratched,DDColor-tiny,50.48,59.78,0.1742,21.68
+landscapes,00000675_(3).jpg,scratched,Unsepia before worn photos,34.36,59.78,0.0714,22.15
+landscapes,00000675_(3).jpg,scratched,Unsepia,48.93,59.78,0.0369,23.18
+landscapes,00000683_(2).jpg,clean,Original U-Net,26.75,67.54,0.0796,21.01
+landscapes,00000683_(2).jpg,clean,DDColor-tiny,53.88,67.54,0.1438,19.29
+landscapes,00000683_(2).jpg,clean,Unsepia,51.31,67.54,0.1199,19.74
+landscapes,00000683_(2).jpg,scratched,DDColor-tiny,54.62,67.54,0.2718,17.5
+landscapes,00000683_(2).jpg,scratched,Unsepia before worn photos,69.54,67.54,0.1544,18.04
+landscapes,00000683_(2).jpg,scratched,Unsepia,59.52,67.54,0.1568,19.08
+landscapes,00000710.jpg,clean,Original U-Net,25.3,44.22,0.0001,26.25
+landscapes,00000710.jpg,clean,DDColor-tiny,35.93,44.22,0.0053,26.29
+landscapes,00000710.jpg,clean,Unsepia,39.39,44.22,0.0024,27.74
+landscapes,00000710.jpg,scratched,DDColor-tiny,35.13,44.22,0.0084,24.3
+landscapes,00000710.jpg,scratched,Unsepia before worn photos,31.13,44.22,0.0082,25.5
+landscapes,00000710.jpg,scratched,Unsepia,40.64,44.22,0.0081,26.81
+landscapes,00000735.jpg,clean,Original U-Net,25.82,38.61,0.0662,23.88
+landscapes,00000735.jpg,clean,DDColor-tiny,38.51,38.61,0.0286,23.98
+landscapes,00000735.jpg,clean,Unsepia,45.77,38.61,0.0257,24.4
+landscapes,00000735.jpg,scratched,DDColor-tiny,29.5,38.61,0.3317,18.78
+landscapes,00000735.jpg,scratched,Unsepia before worn photos,28.2,38.61,0.2486,20.0
+landscapes,00000735.jpg,scratched,Unsepia,35.0,38.61,0.2353,19.75
+landscapes,00000748_(3).jpg,clean,Original U-Net,16.33,41.56,0.0283,23.47
+landscapes,00000748_(3).jpg,clean,DDColor-tiny,32.01,41.56,0.0332,24.76
+landscapes,00000748_(3).jpg,clean,Unsepia,37.86,41.56,0.0109,26.82
+landscapes,00000748_(3).jpg,scratched,DDColor-tiny,29.65,41.56,0.2964,20.39
+landscapes,00000748_(3).jpg,scratched,Unsepia before worn photos,28.49,41.56,0.0972,22.15
+landscapes,00000748_(3).jpg,scratched,Unsepia,29.39,41.56,0.1144,22.02
+landscapes,00000760_(3).jpg,clean,Original U-Net,7.99,27.89,0.0681,25.0
+landscapes,00000760_(3).jpg,clean,DDColor-tiny,25.26,27.89,0.038,26.02
+landscapes,00000760_(3).jpg,clean,Unsepia,13.0,27.89,0.0383,26.16
+landscapes,00000760_(3).jpg,scratched,DDColor-tiny,8.92,27.89,0.0491,25.74
+landscapes,00000760_(3).jpg,scratched,Unsepia before worn photos,6.92,27.89,0.0539,25.52
+landscapes,00000760_(3).jpg,scratched,Unsepia,11.41,27.89,0.0474,25.76
+landscapes,00000765.jpg,clean,Original U-Net,37.82,47.9,0.0001,28.79
+landscapes,00000765.jpg,clean,DDColor-tiny,44.92,47.9,0.0027,28.72
+landscapes,00000765.jpg,clean,Unsepia,45.87,47.9,0.0021,29.18
+landscapes,00000765.jpg,scratched,DDColor-tiny,45.07,47.9,0.0117,24.02
+landscapes,00000765.jpg,scratched,Unsepia before worn photos,26.64,47.9,0.0073,25.32
+landscapes,00000765.jpg,scratched,Unsepia,43.33,47.9,0.0013,27.03
+landscapes,00000773_(2).jpg,clean,Original U-Net,23.77,19.47,0.115,21.24
+landscapes,00000773_(2).jpg,clean,DDColor-tiny,20.37,19.47,0.0052,22.2
+landscapes,00000773_(2).jpg,clean,Unsepia,19.88,19.47,0.003,22.35
+landscapes,00000773_(2).jpg,scratched,DDColor-tiny,37.66,19.47,0.5138,17.2
+landscapes,00000773_(2).jpg,scratched,Unsepia before worn photos,38.72,19.47,0.5096,17.1
+landscapes,00000773_(2).jpg,scratched,Unsepia,44.15,19.47,0.5741,16.63
+landscapes,00000787_(3).jpg,clean,Original U-Net,38.75,51.96,0.6414,16.5
+landscapes,00000787_(3).jpg,clean,DDColor-tiny,51.64,51.96,0.552,17.38
+landscapes,00000787_(3).jpg,clean,Unsepia,34.49,51.96,0.5909,16.81
+landscapes,00000787_(3).jpg,scratched,DDColor-tiny,26.71,51.96,0.8739,14.02
+landscapes,00000787_(3).jpg,scratched,Unsepia before worn photos,12.79,51.96,0.7919,15.69
+landscapes,00000787_(3).jpg,scratched,Unsepia,21.53,51.96,0.7892,15.48
+landscapes,00000804_(3).jpg,clean,Original U-Net,6.56,60.66,0.6741,14.88
+landscapes,00000804_(3).jpg,clean,DDColor-tiny,30.49,60.66,0.334,17.63
+landscapes,00000804_(3).jpg,clean,Unsepia,32.29,60.66,0.3161,17.19
+landscapes,00000804_(3).jpg,scratched,DDColor-tiny,32.08,60.66,0.2681,18.47
+landscapes,00000804_(3).jpg,scratched,Unsepia before worn photos,28.1,60.66,0.2969,17.87
+landscapes,00000804_(3).jpg,scratched,Unsepia,26.96,60.66,0.4945,16.21
+landscapes,00000810.jpg,clean,Original U-Net,26.05,55.83,0.1612,21.38
+landscapes,00000810.jpg,clean,DDColor-tiny,32.64,55.83,0.0944,22.44
+landscapes,00000810.jpg,clean,Unsepia,45.59,55.83,0.0362,24.73
+landscapes,00000810.jpg,scratched,DDColor-tiny,44.07,55.83,0.4444,18.23
+landscapes,00000810.jpg,scratched,Unsepia before worn photos,41.46,55.83,0.1944,19.71
+landscapes,00000810.jpg,scratched,Unsepia,42.94,55.83,0.1065,20.45
+landscapes,00000837_(3).jpg,clean,Original U-Net,14.75,64.84,0.0396,19.27
+landscapes,00000837_(3).jpg,clean,DDColor-tiny,67.54,64.84,0.0042,27.16
+landscapes,00000837_(3).jpg,clean,Unsepia,72.51,64.84,0.0087,23.16
+landscapes,00000837_(3).jpg,scratched,DDColor-tiny,68.17,64.84,0.0053,25.49
+landscapes,00000837_(3).jpg,scratched,Unsepia before worn photos,80.62,64.84,0.0082,23.4
+landscapes,00000837_(3).jpg,scratched,Unsepia,70.97,64.84,0.0074,25.15
+landscapes,00000855_(3).jpg,clean,Original U-Net,46.22,51.74,0.0009,26.11
+landscapes,00000855_(3).jpg,clean,DDColor-tiny,50.83,51.74,0.0001,30.15
+landscapes,00000855_(3).jpg,clean,Unsepia,60.34,51.74,0.0002,28.33
+landscapes,00000855_(3).jpg,scratched,DDColor-tiny,54.41,51.74,0.0021,24.8
+landscapes,00000855_(3).jpg,scratched,Unsepia before worn photos,62.98,51.74,0.0827,22.5
+landscapes,00000855_(3).jpg,scratched,Unsepia,65.04,51.74,0.0011,25.39
+landscapes,00000884_(2).jpg,clean,Original U-Net,24.97,68.11,0.2131,18.82
+landscapes,00000884_(2).jpg,clean,DDColor-tiny,49.86,68.11,0.0412,21.45
+landscapes,00000884_(2).jpg,clean,Unsepia,62.23,68.11,0.0707,21.9
+landscapes,00000884_(2).jpg,scratched,DDColor-tiny,41.95,68.11,0.2088,19.83
+landscapes,00000884_(2).jpg,scratched,Unsepia before worn photos,46.07,68.11,0.0869,21.91
+landscapes,00000884_(2).jpg,scratched,Unsepia,67.65,68.11,0.0193,26.62
+everyday,000000000139.jpg,clean,Original U-Net,13.37,60.87,0.5584,16.95
+everyday,000000000139.jpg,clean,DDColor-tiny,28.5,60.87,0.2601,20.2
+everyday,000000000139.jpg,clean,Unsepia,30.33,60.87,0.1735,20.71
+everyday,000000000139.jpg,scratched,DDColor-tiny,23.65,60.87,0.315,20.09
+everyday,000000000139.jpg,scratched,Unsepia before worn photos,17.18,60.87,0.3194,19.81
+everyday,000000000139.jpg,scratched,Unsepia,28.6,60.87,0.1345,21.5
+everyday,000000011051.jpg,clean,Original U-Net,18.83,52.02,0.4851,17.45
+everyday,000000011051.jpg,clean,DDColor-tiny,67.47,52.02,0.0146,25.74
+everyday,000000011051.jpg,clean,Unsepia,48.15,52.02,0.0031,27.78
+everyday,000000011051.jpg,scratched,DDColor-tiny,42.01,52.02,0.0765,23.09
+everyday,000000011051.jpg,scratched,Unsepia before worn photos,35.66,52.02,0.0838,23.31
+everyday,000000011051.jpg,scratched,Unsepia,45.34,52.02,0.014,26.82
+everyday,000000012576.jpg,clean,Original U-Net,31.54,59.44,0.1726,21.17
+everyday,000000012576.jpg,clean,DDColor-tiny,66.6,59.44,0.2906,18.42
+everyday,000000012576.jpg,clean,Unsepia,65.37,59.44,0.1905,19.89
+everyday,000000012576.jpg,scratched,DDColor-tiny,56.35,59.44,0.1682,19.91
+everyday,000000012576.jpg,scratched,Unsepia before worn photos,33.27,59.44,0.2765,19.49
+everyday,000000012576.jpg,scratched,Unsepia,49.12,59.44,0.1127,21.54
+everyday,000000017905.jpg,clean,Original U-Net,20.31,36.73,0.0954,22.97
+everyday,000000017905.jpg,clean,DDColor-tiny,26.22,36.73,0.0628,23.68
+everyday,000000017905.jpg,clean,Unsepia,29.71,36.73,0.039,25.15
+everyday,000000017905.jpg,scratched,DDColor-tiny,17.78,36.73,0.0659,24.17
+everyday,000000017905.jpg,scratched,Unsepia before worn photos,23.22,36.73,0.0321,25.58
+everyday,000000017905.jpg,scratched,Unsepia,28.89,36.73,0.0314,25.34
+everyday,000000022755.jpg,clean,Original U-Net,14.32,33.06,0.026,24.47
+everyday,000000022755.jpg,clean,DDColor-tiny,21.21,33.06,0.0451,23.33
+everyday,000000022755.jpg,clean,Unsepia,10.88,33.06,0.0305,24.92
+everyday,000000022755.jpg,scratched,DDColor-tiny,16.17,33.06,0.0237,23.96
+everyday,000000022755.jpg,scratched,Unsepia before worn photos,17.38,33.06,0.0233,24.84
+everyday,000000022755.jpg,scratched,Unsepia,18.8,33.06,0.0278,24.74
+everyday,000000032285.jpg,clean,Original U-Net,31.26,26.29,0.3999,18.14
+everyday,000000032285.jpg,clean,DDColor-tiny,19.55,26.29,0.0201,25.53
+everyday,000000032285.jpg,clean,Unsepia,14.44,26.29,0.002,27.48
+everyday,000000032285.jpg,scratched,DDColor-tiny,6.49,26.29,0.0399,23.47
+everyday,000000032285.jpg,scratched,Unsepia before worn photos,13.61,26.29,0.0013,27.07
+everyday,000000032285.jpg,scratched,Unsepia,20.32,26.29,0.0005,29.21
+everyday,000000034257.jpg,clean,Original U-Net,10.19,58.0,0.2269,19.89
+everyday,000000034257.jpg,clean,DDColor-tiny,46.44,58.0,0.1143,22.59
+everyday,000000034257.jpg,clean,Unsepia,66.29,58.0,0.1469,21.28
+everyday,000000034257.jpg,scratched,DDColor-tiny,51.23,58.0,0.1836,21.49
+everyday,000000034257.jpg,scratched,Unsepia before worn photos,39.78,58.0,0.1522,21.36
+everyday,000000034257.jpg,scratched,Unsepia,61.48,58.0,0.1929,19.78
+everyday,000000037751.jpg,clean,Original U-Net,33.89,31.54,0.0016,28.9
+everyday,000000037751.jpg,clean,DDColor-tiny,53.0,31.54,0.004,24.94
+everyday,000000037751.jpg,clean,Unsepia,52.18,31.54,0.0042,25.96
+everyday,000000037751.jpg,scratched,DDColor-tiny,38.75,31.54,0.0108,24.01
+everyday,000000037751.jpg,scratched,Unsepia before worn photos,33.81,31.54,0.0026,27.04
+everyday,000000037751.jpg,scratched,Unsepia,46.96,31.54,0.0083,22.83
+everyday,000000041888.jpg,clean,Original U-Net,42.27,30.91,0.0402,23.84
+everyday,000000041888.jpg,clean,DDColor-tiny,33.84,30.91,0.0091,26.99
+everyday,000000041888.jpg,clean,Unsepia,33.93,30.91,0.0046,27.42
+everyday,000000041888.jpg,scratched,DDColor-tiny,31.98,30.91,0.0005,25.25
+everyday,000000041888.jpg,scratched,Unsepia before worn photos,35.08,30.91,0.0065,25.56
+everyday,000000041888.jpg,scratched,Unsepia,45.97,30.91,0.1948,21.95
+everyday,000000053626.jpg,clean,Original U-Net,29.62,48.64,0.0309,22.18
+everyday,000000053626.jpg,clean,DDColor-tiny,38.88,48.64,0.0335,22.77
+everyday,000000053626.jpg,clean,Unsepia,61.5,48.64,0.0287,21.57
+everyday,000000053626.jpg,scratched,DDColor-tiny,32.87,48.64,0.0296,22.25
+everyday,000000053626.jpg,scratched,Unsepia before worn photos,45.81,48.64,0.0275,23.34
+everyday,000000053626.jpg,scratched,Unsepia,44.99,48.64,0.0291,22.89
+everyday,000000058029.jpg,clean,Original U-Net,17.66,28.65,0.308,19.86
+everyday,000000058029.jpg,clean,DDColor-tiny,26.72,28.65,0.0029,27.6
+everyday,000000058029.jpg,clean,Unsepia,26.54,28.65,0.0013,27.92
+everyday,000000058029.jpg,scratched,DDColor-tiny,24.1,28.65,0.0097,25.79
+everyday,000000058029.jpg,scratched,Unsepia before worn photos,17.26,28.65,0.0007,27.22
+everyday,000000058029.jpg,scratched,Unsepia,21.43,28.65,0.0008,28.47
+everyday,000000068833.jpg,clean,Original U-Net,12.99,57.22,0.3179,18.23
+everyday,000000068833.jpg,clean,DDColor-tiny,45.34,57.22,0.1041,22.14
+everyday,000000068833.jpg,clean,Unsepia,38.6,57.22,0.0658,24.13
+everyday,000000068833.jpg,scratched,DDColor-tiny,35.93,57.22,0.172,21.39
+everyday,000000068833.jpg,scratched,Unsepia before worn photos,28.9,57.22,0.1632,21.47
+everyday,000000068833.jpg,scratched,Unsepia,26.23,57.22,0.1647,21.4
+everyday,000000078032.jpg,clean,Original U-Net,32.72,44.22,0.0019,25.82
+everyday,000000078032.jpg,clean,DDColor-tiny,45.78,44.22,0.0032,27.17
+everyday,000000078032.jpg,clean,Unsepia,44.19,44.22,0.0034,27.42
+everyday,000000078032.jpg,scratched,DDColor-tiny,39.81,44.22,0.0029,26.33
+everyday,000000078032.jpg,scratched,Unsepia before worn photos,42.96,44.22,0.0077,26.26
+everyday,000000078032.jpg,scratched,Unsepia,46.7,44.22,0.0024,27.34
+everyday,000000078843.jpg,clean,Original U-Net,31.21,56.69,0.2214,21.28
+everyday,000000078843.jpg,clean,DDColor-tiny,58.66,56.69,0.1537,21.09
+everyday,000000078843.jpg,clean,Unsepia,48.01,56.69,0.0491,24.89
+everyday,000000078843.jpg,scratched,DDColor-tiny,39.35,56.69,0.1695,21.31
+everyday,000000078843.jpg,scratched,Unsepia before worn photos,37.44,56.69,0.1087,22.25
+everyday,000000078843.jpg,scratched,Unsepia,46.97,56.69,0.1003,23.0
+everyday,000000085772.jpg,clean,Original U-Net,28.48,41.02,0.0917,20.68
+everyday,000000085772.jpg,clean,DDColor-tiny,53.04,41.02,0.0742,19.26
+everyday,000000085772.jpg,clean,Unsepia,37.18,41.02,0.0673,22.45
+everyday,000000085772.jpg,scratched,DDColor-tiny,4.97,41.02,0.064,23.15
+everyday,000000085772.jpg,scratched,Unsepia before worn photos,26.28,41.02,0.0653,22.01
+everyday,000000085772.jpg,scratched,Unsepia,30.32,41.02,0.0736,22.16
+everyday,000000088040.jpg,clean,Original U-Net,15.42,54.17,0.2503,18.95
+everyday,000000088040.jpg,clean,DDColor-tiny,46.94,54.17,0.0875,22.73
+everyday,000000088040.jpg,clean,Unsepia,45.19,54.17,0.088,23.24
+everyday,000000088040.jpg,scratched,DDColor-tiny,45.52,54.17,0.1262,21.55
+everyday,000000088040.jpg,scratched,Unsepia before worn photos,48.62,54.17,0.114,22.22
+everyday,000000088040.jpg,scratched,Unsepia,45.1,54.17,0.0753,23.32
+everyday,000000093717.jpg,clean,Original U-Net,25.82,17.65,0.0301,26.63
+everyday,000000093717.jpg,clean,DDColor-tiny,33.86,17.65,0.0192,26.26
+everyday,000000093717.jpg,clean,Unsepia,27.15,17.65,0.0286,27.64
+everyday,000000093717.jpg,scratched,DDColor-tiny,31.78,17.65,0.0145,26.12
+everyday,000000093717.jpg,scratched,Unsepia before worn photos,25.85,17.65,0.0032,27.59
+everyday,000000093717.jpg,scratched,Unsepia,33.96,17.65,0.0198,25.81
+everyday,000000096960.jpg,clean,Original U-Net,14.34,91.33,0.7047,11.62
+everyday,000000096960.jpg,clean,DDColor-tiny,61.37,91.33,0.3027,16.6
+everyday,000000096960.jpg,clean,Unsepia,47.08,91.33,0.5267,13.92
+everyday,000000096960.jpg,scratched,DDColor-tiny,29.04,91.33,0.7808,11.23
+everyday,000000096960.jpg,scratched,Unsepia before worn photos,32.72,91.33,0.6065,13.11
+everyday,000000096960.jpg,scratched,Unsepia,37.83,91.33,0.4079,13.86
+everyday,000000105264.jpg,clean,Original U-Net,21.26,16.79,0.0051,28.59
+everyday,000000105264.jpg,clean,DDColor-tiny,18.18,16.79,0.0037,28.39
+everyday,000000105264.jpg,clean,Unsepia,20.18,16.79,0.0031,30.08
+everyday,000000105264.jpg,scratched,DDColor-tiny,18.95,16.79,0.004,26.82
+everyday,000000105264.jpg,scratched,Unsepia before worn photos,18.54,16.79,0.0023,29.95
+everyday,000000105264.jpg,scratched,Unsepia,20.89,16.79,0.0034,27.44
+everyday,000000112110.jpg,clean,Original U-Net,30.85,20.91,0.0606,23.3
+everyday,000000112110.jpg,clean,DDColor-tiny,21.53,20.91,0.0003,30.98
+everyday,000000112110.jpg,clean,Unsepia,16.57,20.91,0.0002,32.82
+everyday,000000112110.jpg,scratched,DDColor-tiny,1.85,20.91,0.0003,28.56
+everyday,000000112110.jpg,scratched,Unsepia before worn photos,6.75,20.91,0.0002,29.53
+everyday,000000112110.jpg,scratched,Unsepia,10.15,20.91,0.0001,30.88
+everyday,000000113720.jpg,clean,Original U-Net,27.07,49.87,0.3535,18.36
+everyday,000000113720.jpg,clean,DDColor-tiny,56.64,49.87,0.0513,23.24
+everyday,000000113720.jpg,clean,Unsepia,50.29,49.87,0.025,25.82
+everyday,000000113720.jpg,scratched,DDColor-tiny,58.71,49.87,0.1065,22.18
+everyday,000000113720.jpg,scratched,Unsepia before worn photos,50.66,49.87,0.0395,23.94
+everyday,000000113720.jpg,scratched,Unsepia,47.78,49.87,0.0298,25.06
+everyday,000000121031.jpg,clean,Original U-Net,17.05,53.63,0.231,20.15
+everyday,000000121031.jpg,clean,DDColor-tiny,35.07,53.63,0.15,20.99
+everyday,000000121031.jpg,clean,Unsepia,32.29,53.63,0.1574,20.76
+everyday,000000121031.jpg,scratched,DDColor-tiny,33.38,53.63,0.0696,22.22
+everyday,000000121031.jpg,scratched,Unsepia before worn photos,38.95,53.63,0.0485,22.69
+everyday,000000121031.jpg,scratched,Unsepia,38.67,53.63,0.0749,22.42
+everyday,000000127135.jpg,clean,Original U-Net,16.55,40.48,0.0669,21.89
+everyday,000000127135.jpg,clean,DDColor-tiny,30.27,40.48,0.0649,21.93
+everyday,000000127135.jpg,clean,Unsepia,23.97,40.48,0.0497,22.67
+everyday,000000127135.jpg,scratched,DDColor-tiny,23.6,40.48,0.0627,22.65
+everyday,000000127135.jpg,scratched,Unsepia before worn photos,25.87,40.48,0.0522,22.88
+everyday,000000127135.jpg,scratched,Unsepia,26.59,40.48,0.05,22.75
+everyday,000000129113.jpg,clean,Original U-Net,34.99,32.5,0.0381,23.85
+everyday,000000129113.jpg,clean,DDColor-tiny,76.42,32.5,0.5168,17.92
+everyday,000000129113.jpg,clean,Unsepia,69.5,32.5,0.3824,18.39
+everyday,000000129113.jpg,scratched,DDColor-tiny,61.58,32.5,0.2857,19.4
+everyday,000000129113.jpg,scratched,Unsepia before worn photos,49.61,32.5,0.0744,22.05
+everyday,000000129113.jpg,scratched,Unsepia,51.55,32.5,0.0716,22.41
+everyday,000000134689.jpg,clean,Original U-Net,19.42,38.54,0.0051,26.83
+everyday,000000134689.jpg,clean,DDColor-tiny,43.07,38.54,0.0073,27.95
+everyday,000000134689.jpg,clean,Unsepia,47.29,38.54,0.0081,28.58
+everyday,000000134689.jpg,scratched,DDColor-tiny,51.61,38.54,0.0099,24.05
+everyday,000000134689.jpg,scratched,Unsepia before worn photos,48.35,38.54,0.0037,26.48
+everyday,000000134689.jpg,scratched,Unsepia,44.26,38.54,0.0068,27.25
+everyday,000000149406.jpg,clean,Original U-Net,15.81,34.65,0.0385,24.13
+everyday,000000149406.jpg,clean,DDColor-tiny,32.02,34.65,0.0567,23.16
+everyday,000000149406.jpg,clean,Unsepia,28.29,34.65,0.0434,23.84
+everyday,000000149406.jpg,scratched,DDColor-tiny,46.31,34.65,0.1796,19.91
+everyday,000000149406.jpg,scratched,Unsepia before worn photos,28.7,34.65,0.0817,22.78
+everyday,000000149406.jpg,scratched,Unsepia,27.45,34.65,0.0723,23.05
+everyday,000000154339.jpg,clean,Original U-Net,5.77,79.93,0.5033,16.7
+everyday,000000154339.jpg,clean,DDColor-tiny,90.62,79.93,0.5296,10.4
+everyday,000000154339.jpg,clean,Unsepia,88.89,79.93,0.5279,10.48
+everyday,000000154339.jpg,scratched,DDColor-tiny,36.28,79.93,0.5271,14.15
+everyday,000000154339.jpg,scratched,Unsepia before worn photos,35.44,79.93,0.5354,14.55
+everyday,000000154339.jpg,scratched,Unsepia,42.73,79.93,0.5423,14.15
+everyday,000000162366.jpg,clean,Original U-Net,8.49,34.33,0.0567,24.49
+everyday,000000162366.jpg,clean,DDColor-tiny,56.16,34.33,0.0803,23.43
+everyday,000000162366.jpg,clean,Unsepia,49.89,34.33,0.0121,26.45
+everyday,000000162366.jpg,scratched,DDColor-tiny,26.38,34.33,0.0028,29.88
+everyday,000000162366.jpg,scratched,Unsepia before worn photos,34.05,34.33,0.0035,31.41
+everyday,000000162366.jpg,scratched,Unsepia,32.98,34.33,0.0046,30.7
+everyday,000000169996.jpg,clean,Original U-Net,29.51,23.36,0.0309,23.11
+everyday,000000169996.jpg,clean,DDColor-tiny,26.67,23.36,0.0323,25.32
+everyday,000000169996.jpg,clean,Unsepia,23.58,23.36,0.0299,25.76
+everyday,000000169996.jpg,scratched,DDColor-tiny,18.13,23.36,0.0197,27.01
+everyday,000000169996.jpg,scratched,Unsepia before worn photos,20.76,23.36,0.05,24.74
+everyday,000000169996.jpg,scratched,Unsepia,17.14,23.36,0.0233,26.7
+everyday,000000173830.jpg,clean,Original U-Net,4.95,14.96,0.0084,32.1
+everyday,000000173830.jpg,clean,DDColor-tiny,19.56,14.96,0.0131,29.89
+everyday,000000173830.jpg,clean,Unsepia,16.22,14.96,0.0148,30.16
+everyday,000000173830.jpg,scratched,DDColor-tiny,29.88,14.96,0.1672,21.17
+everyday,000000173830.jpg,scratched,Unsepia before worn photos,32.04,14.96,0.248,20.7
+everyday,000000173830.jpg,scratched,Unsepia,37.43,14.96,0.1794,20.85
+everyday,000000177934.jpg,clean,Original U-Net,22.07,34.54,0.0996,22.22
+everyday,000000177934.jpg,clean,DDColor-tiny,30.05,34.54,0.0559,23.64
+everyday,000000177934.jpg,clean,Unsepia,26.0,34.54,0.053,23.49
+everyday,000000177934.jpg,scratched,DDColor-tiny,27.84,34.54,0.0504,23.54
+everyday,000000177934.jpg,scratched,Unsepia before worn photos,26.43,34.54,0.0649,23.1
+everyday,000000177934.jpg,scratched,Unsepia,24.78,34.54,0.0497,24.0
+everyday,000000180011.jpg,clean,Original U-Net,11.65,28.13,0.0334,24.32
+everyday,000000180011.jpg,clean,DDColor-tiny,30.61,28.13,0.0406,24.09
+everyday,000000180011.jpg,clean,Unsepia,23.7,28.13,0.0323,24.36
+everyday,000000180011.jpg,scratched,DDColor-tiny,22.49,28.13,0.0797,23.04
+everyday,000000180011.jpg,scratched,Unsepia before worn photos,24.98,28.13,0.0977,22.52
+everyday,000000180011.jpg,scratched,Unsepia,24.25,28.13,0.0601,23.7
+everyday,000000181666.jpg,clean,Original U-Net,25.05,62.93,0.0836,21.23
+everyday,000000181666.jpg,clean,DDColor-tiny,45.89,62.93,0.0069,25.92
+everyday,000000181666.jpg,clean,Unsepia,53.95,62.93,0.0092,26.08
+everyday,000000181666.jpg,scratched,DDColor-tiny,53.4,62.93,0.0904,23.12
+everyday,000000181666.jpg,scratched,Unsepia before worn photos,58.74,62.93,0.0627,23.94
+everyday,000000181666.jpg,scratched,Unsepia,57.26,62.93,0.0132,25.27
+everyday,000000186980.jpg,clean,Original U-Net,11.79,52.31,0.2398,19.92
+everyday,000000186980.jpg,clean,DDColor-tiny,61.39,52.31,0.0917,22.36
+everyday,000000186980.jpg,clean,Unsepia,58.56,52.31,0.0587,23.54
+everyday,000000186980.jpg,scratched,DDColor-tiny,58.56,52.31,0.1656,21.1
+everyday,000000186980.jpg,scratched,Unsepia before worn photos,44.67,52.31,0.0465,23.29
+everyday,000000186980.jpg,scratched,Unsepia,51.36,52.31,0.0499,23.89
+everyday,000000190853.jpg,clean,Original U-Net,22.57,30.44,0.1065,23.3
+everyday,000000190853.jpg,clean,DDColor-tiny,41.85,30.44,0.3549,19.01
+everyday,000000190853.jpg,clean,Unsepia,36.47,30.44,0.0627,22.78
+everyday,000000190853.jpg,scratched,DDColor-tiny,46.5,30.44,0.2305,19.32
+everyday,000000190853.jpg,scratched,Unsepia before worn photos,34.57,30.44,0.087,21.35
+everyday,000000190853.jpg,scratched,Unsepia,47.01,30.44,0.228,19.45
+everyday,000000196843.jpg,clean,Original U-Net,20.3,78.23,0.2732,16.07
+everyday,000000196843.jpg,clean,DDColor-tiny,78.01,78.23,0.2238,17.31
+everyday,000000196843.jpg,clean,Unsepia,70.1,78.23,0.1819,17.87
+everyday,000000196843.jpg,scratched,DDColor-tiny,36.76,78.23,0.3077,17.2
+everyday,000000196843.jpg,scratched,Unsepia before worn photos,26.63,78.23,0.2729,17.14
+everyday,000000196843.jpg,scratched,Unsepia,39.71,78.23,0.2639,17.17
+everyday,000000205514.jpg,clean,Original U-Net,14.69,46.13,0.1985,19.98
+everyday,000000205514.jpg,clean,DDColor-tiny,36.12,46.13,0.07,22.46
+everyday,000000205514.jpg,clean,Unsepia,33.59,46.13,0.0484,23.38
+everyday,000000205514.jpg,scratched,DDColor-tiny,35.54,46.13,0.1121,20.4
+everyday,000000205514.jpg,scratched,Unsepia before worn photos,34.3,46.13,0.097,20.77
+everyday,000000205514.jpg,scratched,Unsepia,30.04,46.13,0.0634,22.47
+everyday,000000207844.jpg,clean,Original U-Net,52.92,62.57,0.0729,21.62
+everyday,000000207844.jpg,clean,DDColor-tiny,52.96,62.57,0.0681,23.6
+everyday,000000207844.jpg,clean,Unsepia,64.72,62.57,0.0663,22.82
+everyday,000000207844.jpg,scratched,DDColor-tiny,45.63,62.57,0.0867,22.24
+everyday,000000207844.jpg,scratched,Unsepia before worn photos,52.48,62.57,0.0974,22.26
+everyday,000000207844.jpg,scratched,Unsepia,57.62,62.57,0.0858,22.52
+everyday,000000226417.jpg,clean,Original U-Net,15.21,19.62,0.0188,28.1
+everyday,000000226417.jpg,clean,DDColor-tiny,21.09,19.62,0.0203,26.52
+everyday,000000226417.jpg,clean,Unsepia,20.21,19.62,0.0198,27.07
+everyday,000000226417.jpg,scratched,DDColor-tiny,15.15,19.62,0.016,27.95
+everyday,000000226417.jpg,scratched,Unsepia before worn photos,11.89,19.62,0.0189,28.97
+everyday,000000226417.jpg,scratched,Unsepia,14.52,19.62,0.0202,28.39
+everyday,000000229659.jpg,clean,Original U-Net,21.78,77.02,0.486,15.86
+everyday,000000229659.jpg,clean,DDColor-tiny,42.18,77.02,0.2711,18.74
+everyday,000000229659.jpg,clean,Unsepia,38.44,77.02,0.243,18.77
+everyday,000000229659.jpg,scratched,DDColor-tiny,32.56,77.02,0.3167,18.54
+everyday,000000229659.jpg,scratched,Unsepia before worn photos,27.74,77.02,0.2949,18.67
+everyday,000000229659.jpg,scratched,Unsepia,30.79,77.02,0.2985,18.47
+everyday,000000235252.jpg,clean,Original U-Net,40.79,29.84,0.0029,27.13
+everyday,000000235252.jpg,clean,DDColor-tiny,31.64,29.84,0.0001,30.66
+everyday,000000235252.jpg,clean,Unsepia,32.78,29.84,0.0001,31.39
+everyday,000000235252.jpg,scratched,DDColor-tiny,57.41,29.84,0.0058,20.93
+everyday,000000235252.jpg,scratched,Unsepia before worn photos,61.07,29.84,0.0052,21.39
+everyday,000000235252.jpg,scratched,Unsepia,62.62,29.84,0.0372,20.67
+everyday,000000244019.jpg,clean,Original U-Net,28.8,14.66,0.093,23.79
+everyday,000000244019.jpg,clean,DDColor-tiny,19.57,14.66,0.0032,28.66
+everyday,000000244019.jpg,clean,Unsepia,18.3,14.66,0.0028,28.47
+everyday,000000244019.jpg,scratched,DDColor-tiny,19.54,14.66,0.0033,28.0
+everyday,000000244019.jpg,scratched,Unsepia before worn photos,21.6,14.66,0.007,25.69
+everyday,000000244019.jpg,scratched,Unsepia,24.65,14.66,0.0588,24.4
+everyday,000000244750.jpg,clean,Original U-Net,11.89,30.17,0.0493,25.25
+everyday,000000244750.jpg,clean,DDColor-tiny,27.06,30.17,0.0337,26.32
+everyday,000000244750.jpg,clean,Unsepia,25.81,30.17,0.0227,28.2
+everyday,000000244750.jpg,scratched,DDColor-tiny,23.62,30.17,0.0474,23.99
+everyday,000000244750.jpg,scratched,Unsepia before worn photos,19.3,30.17,0.0223,26.43
+everyday,000000244750.jpg,scratched,Unsepia,25.95,30.17,0.0285,25.1
+everyday,000000256407.jpg,clean,Original U-Net,30.6,76.17,0.9171,11.59
+everyday,000000256407.jpg,clean,DDColor-tiny,37.71,76.17,0.7639,16.02
+everyday,000000256407.jpg,clean,Unsepia,25.24,76.17,0.8074,15.54
+everyday,000000256407.jpg,scratched,DDColor-tiny,17.5,76.17,0.8361,13.16
+everyday,000000256407.jpg,scratched,Unsepia before worn photos,23.19,76.17,0.8231,13.01
+everyday,000000256407.jpg,scratched,Unsepia,21.77,76.17,0.8131,12.99
+everyday,000000261097.jpg,clean,Original U-Net,33.52,48.19,0.1161,21.91
+everyday,000000261097.jpg,clean,DDColor-tiny,49.25,48.19,0.4166,17.36
+everyday,000000261097.jpg,clean,Unsepia,52.48,48.19,0.3996,18.19
+everyday,000000261097.jpg,scratched,DDColor-tiny,39.71,48.19,0.4501,18.03
+everyday,000000261097.jpg,scratched,Unsepia before worn photos,37.36,48.19,0.4207,18.39
+everyday,000000261097.jpg,scratched,Unsepia,42.49,48.19,0.4276,18.68
+everyday,000000266400.jpg,clean,Original U-Net,16.26,25.15,0.0771,23.83
+everyday,000000266400.jpg,clean,DDColor-tiny,28.36,25.15,0.0154,27.8
+everyday,000000266400.jpg,clean,Unsepia,44.91,25.15,0.0636,25.13
+everyday,000000266400.jpg,scratched,DDColor-tiny,29.84,25.15,0.0403,24.0
+everyday,000000266400.jpg,scratched,Unsepia before worn photos,24.4,25.15,0.0194,25.37
+everyday,000000266400.jpg,scratched,Unsepia,21.5,25.15,0.0451,25.51
+everyday,000000273232.jpg,clean,Original U-Net,36.95,31.51,0.0111,25.04
+everyday,000000273232.jpg,clean,DDColor-tiny,44.55,31.51,0.0117,23.42
+everyday,000000273232.jpg,clean,Unsepia,49.77,31.51,0.0142,22.67
+everyday,000000273232.jpg,scratched,DDColor-tiny,35.88,31.51,0.0208,21.34
+everyday,000000273232.jpg,scratched,Unsepia before worn photos,41.27,31.51,0.0163,21.94
+everyday,000000273232.jpg,scratched,Unsepia,54.31,31.51,0.0181,20.76
+everyday,000000286553.jpg,clean,Original U-Net,15.6,61.18,0.2106,20.56
+everyday,000000286553.jpg,clean,DDColor-tiny,63.47,61.18,0.23,19.9
+everyday,000000286553.jpg,clean,Unsepia,50.42,61.18,0.1721,21.43
+everyday,000000286553.jpg,scratched,DDColor-tiny,42.87,61.18,0.1978,20.35
+everyday,000000286553.jpg,scratched,Unsepia before worn photos,32.8,61.18,0.165,21.01
+everyday,000000286553.jpg,scratched,Unsepia,38.12,61.18,0.1875,20.93
+everyday,000000288391.jpg,clean,Original U-Net,11.29,38.21,0.4907,18.78
+everyday,000000288391.jpg,clean,DDColor-tiny,26.53,38.21,0.0581,22.34
+everyday,000000288391.jpg,clean,Unsepia,21.92,38.21,0.0422,23.56
+everyday,000000288391.jpg,scratched,DDColor-tiny,26.99,38.21,0.1377,19.52
+everyday,000000288391.jpg,scratched,Unsepia before worn photos,28.56,38.21,0.0653,20.18
+everyday,000000288391.jpg,scratched,Unsepia,33.24,38.21,0.3111,18.15
+everyday,000000294162.jpg,clean,Original U-Net,9.42,27.36,0.0145,25.71
+everyday,000000294162.jpg,clean,DDColor-tiny,5.86,27.36,0.0083,24.77
+everyday,000000294162.jpg,clean,Unsepia,3.58,27.36,0.007,25.88
+everyday,000000294162.jpg,scratched,DDColor-tiny,20.27,27.36,0.0185,25.77
+everyday,000000294162.jpg,scratched,Unsepia before worn photos,23.92,27.36,0.028,26.36
+everyday,000000294162.jpg,scratched,Unsepia,20.6,27.36,0.021,25.35
+everyday,000000298396.jpg,clean,Original U-Net,23.21,33.39,0.0084,26.79
+everyday,000000298396.jpg,clean,DDColor-tiny,56.87,33.39,0.2664,19.12
+everyday,000000298396.jpg,clean,Unsepia,42.1,33.39,0.0714,22.47
+everyday,000000298396.jpg,scratched,DDColor-tiny,38.9,33.39,0.1485,20.87
+everyday,000000298396.jpg,scratched,Unsepia before worn photos,30.35,33.39,0.0371,22.93
+everyday,000000298396.jpg,scratched,Unsepia,31.63,33.39,0.0299,23.88
+everyday,000000307145.jpg,clean,Original U-Net,20.78,47.46,0.5004,16.98
+everyday,000000307145.jpg,clean,DDColor-tiny,30.78,47.46,0.0083,25.46
+everyday,000000307145.jpg,clean,Unsepia,34.24,47.46,0.0242,23.82
+everyday,000000307145.jpg,scratched,DDColor-tiny,62.05,47.46,0.2162,20.86
+everyday,000000307145.jpg,scratched,Unsepia before worn photos,34.02,47.46,0.2138,20.76
+everyday,000000307145.jpg,scratched,Unsepia,38.71,47.46,0.1758,19.48
+everyday,000000312192.jpg,clean,Original U-Net,27.5,57.82,0.2673,20.58
+everyday,000000312192.jpg,clean,DDColor-tiny,45.63,57.82,0.1797,20.46
+everyday,000000312192.jpg,clean,Unsepia,41.59,57.82,0.1592,21.25
+everyday,000000312192.jpg,scratched,DDColor-tiny,14.49,57.82,0.3887,18.71
+everyday,000000312192.jpg,scratched,Unsepia before worn photos,19.63,57.82,0.5174,17.42
+everyday,000000312192.jpg,scratched,Unsepia,28.05,57.82,0.1749,20.85
+everyday,000000314294.jpg,clean,Original U-Net,15.55,23.48,0.0084,27.87
+everyday,000000314294.jpg,clean,DDColor-tiny,28.36,23.48,0.0164,26.76
+everyday,000000314294.jpg,clean,Unsepia,25.18,23.48,0.0104,27.53
+everyday,000000314294.jpg,scratched,DDColor-tiny,25.62,23.48,0.0053,26.79
+everyday,000000314294.jpg,scratched,Unsepia before worn photos,28.08,23.48,0.0069,26.16
+everyday,000000314294.jpg,scratched,Unsepia,28.76,23.48,0.0099,26.23
+everyday,000000318908.jpg,clean,Original U-Net,12.55,67.98,0.3817,17.63
+everyday,000000318908.jpg,clean,DDColor-tiny,26.84,67.98,0.1334,19.65
+everyday,000000318908.jpg,clean,Unsepia,28.35,67.98,0.117,20.24
+everyday,000000318908.jpg,scratched,DDColor-tiny,2.68,67.98,0.4598,16.91
+everyday,000000318908.jpg,scratched,Unsepia before worn photos,12.4,67.98,0.3797,17.54
+everyday,000000318908.jpg,scratched,Unsepia,15.3,67.98,0.3752,17.79
+everyday,000000332455.jpg,clean,Original U-Net,29.44,84.05,0.5204,14.88
+everyday,000000332455.jpg,clean,DDColor-tiny,60.32,84.05,0.4454,17.78
+everyday,000000332455.jpg,clean,Unsepia,57.32,84.05,0.4601,16.8
+everyday,000000332455.jpg,scratched,DDColor-tiny,1.62,84.05,0.505,15.64
+everyday,000000332455.jpg,scratched,Unsepia before worn photos,13.95,84.05,0.4977,15.61
+everyday,000000332455.jpg,scratched,Unsepia,16.83,84.05,0.5013,15.67
+everyday,000000338986.jpg,clean,Original U-Net,31.57,51.34,0.0652,23.35
+everyday,000000338986.jpg,clean,DDColor-tiny,60.07,51.34,0.0716,22.34
+everyday,000000338986.jpg,clean,Unsepia,70.34,51.34,0.0617,20.71
+everyday,000000338986.jpg,scratched,DDColor-tiny,45.97,51.34,0.1279,19.65
+everyday,000000338986.jpg,scratched,Unsepia before worn photos,47.53,51.34,0.0991,20.86
+everyday,000000338986.jpg,scratched,Unsepia,44.18,51.34,0.0854,21.13
+everyday,000000341094.jpg,clean,Original U-Net,25.62,56.26,0.2643,18.07
+everyday,000000341094.jpg,clean,DDColor-tiny,30.54,56.26,0.2226,18.27
+everyday,000000341094.jpg,clean,Unsepia,28.17,56.26,0.1467,20.57
+everyday,000000341094.jpg,scratched,DDColor-tiny,28.72,56.26,0.2432,19.32
+everyday,000000341094.jpg,scratched,Unsepia before worn photos,22.69,56.26,0.2098,19.89
+everyday,000000341094.jpg,scratched,Unsepia,27.85,56.26,0.2252,18.74
+everyday,000000350833.jpg,clean,Original U-Net,12.87,22.71,0.0144,22.22
+everyday,000000350833.jpg,clean,DDColor-tiny,35.44,22.71,0.002,26.12
+everyday,000000350833.jpg,clean,Unsepia,34.7,22.71,0.0005,26.06
+everyday,000000350833.jpg,scratched,DDColor-tiny,14.78,22.71,0.0036,25.89
+everyday,000000350833.jpg,scratched,Unsepia before worn photos,14.22,22.71,0.0013,27.88
+everyday,000000350833.jpg,scratched,Unsepia,22.42,22.71,0.0,29.15
+everyday,000000358525.jpg,clean,Original U-Net,14.26,64.13,0.2064,18.59
+everyday,000000358525.jpg,clean,DDColor-tiny,44.32,64.13,0.1449,19.99
+everyday,000000358525.jpg,clean,Unsepia,34.5,64.13,0.1221,20.52
+everyday,000000358525.jpg,scratched,DDColor-tiny,37.76,64.13,0.1507,18.23
+everyday,000000358525.jpg,scratched,Unsepia before worn photos,30.68,64.13,0.2079,18.42
+everyday,000000358525.jpg,scratched,Unsepia,35.04,64.13,0.1459,18.92
+everyday,000000367569.jpg,clean,Original U-Net,32.63,31.7,0.2283,19.61
+everyday,000000367569.jpg,clean,DDColor-tiny,41.89,31.7,0.0232,25.04
+everyday,000000367569.jpg,clean,Unsepia,43.44,31.7,0.0161,25.78
+everyday,000000367569.jpg,scratched,DDColor-tiny,61.92,31.7,0.3329,19.28
+everyday,000000367569.jpg,scratched,Unsepia before worn photos,40.56,31.7,0.0232,24.57
+everyday,000000367569.jpg,scratched,Unsepia,40.78,31.7,0.018,25.33
+everyday,000000370042.jpg,clean,Original U-Net,27.28,34.95,0.0471,23.98
+everyday,000000370042.jpg,clean,DDColor-tiny,29.75,34.95,0.0101,25.77
+everyday,000000370042.jpg,clean,Unsepia,27.38,34.95,0.0192,25.26
+everyday,000000370042.jpg,scratched,DDColor-tiny,29.19,34.95,0.0089,25.08
+everyday,000000370042.jpg,scratched,Unsepia before worn photos,26.4,34.95,0.0497,24.37
+everyday,000000370042.jpg,scratched,Unsepia,27.74,34.95,0.0305,24.48
+everyday,000000378873.jpg,clean,Original U-Net,14.21,109.05,0.6123,12.91
+everyday,000000378873.jpg,clean,DDColor-tiny,98.89,109.05,0.2589,18.37
+everyday,000000378873.jpg,clean,Unsepia,102.13,109.05,0.2575,18.23
+everyday,000000378873.jpg,scratched,DDColor-tiny,68.72,109.05,0.3674,16.95
+everyday,000000378873.jpg,scratched,Unsepia before worn photos,62.65,109.05,0.3998,16.38
+everyday,000000378873.jpg,scratched,Unsepia,77.54,109.05,0.2623,18.14
+everyday,000000387916.jpg,clean,Original U-Net,31.36,27.19,0.0021,28.51
+everyday,000000387916.jpg,clean,DDColor-tiny,37.63,27.19,0.0131,27.49
+everyday,000000387916.jpg,clean,Unsepia,36.12,27.19,0.0103,28.91
+everyday,000000387916.jpg,scratched,DDColor-tiny,32.21,27.19,0.0141,27.45
+everyday,000000387916.jpg,scratched,Unsepia before worn photos,32.87,27.19,0.0144,28.16
+everyday,000000387916.jpg,scratched,Unsepia,39.74,27.19,0.0113,27.8
+everyday,000000396274.jpg,clean,Original U-Net,20.2,39.53,0.1227,21.22
+everyday,000000396274.jpg,clean,DDColor-tiny,32.75,39.53,0.1137,21.59
+everyday,000000396274.jpg,clean,Unsepia,37.34,39.53,0.0699,22.16
+everyday,000000396274.jpg,scratched,DDColor-tiny,16.07,39.53,0.1852,20.36
+everyday,000000396274.jpg,scratched,Unsepia before worn photos,13.2,39.53,0.086,22.56
+everyday,000000396274.jpg,scratched,Unsepia,17.85,39.53,0.0966,22.33
+everyday,000000398905.jpg,clean,Original U-Net,32.7,40.42,0.0535,21.63
+everyday,000000398905.jpg,clean,DDColor-tiny,36.89,40.42,0.151,20.87
+everyday,000000398905.jpg,clean,Unsepia,20.15,40.42,0.1026,22.03
+everyday,000000398905.jpg,scratched,DDColor-tiny,25.76,40.42,0.0617,22.4
+everyday,000000398905.jpg,scratched,Unsepia before worn photos,22.12,40.42,0.1174,21.77
+everyday,000000398905.jpg,scratched,Unsepia,28.02,40.42,0.1019,21.45
+everyday,000000411774.jpg,clean,Original U-Net,31.72,42.14,0.1933,20.05
+everyday,000000411774.jpg,clean,DDColor-tiny,29.12,42.14,0.0307,27.79
+everyday,000000411774.jpg,clean,Unsepia,29.97,42.14,0.0405,26.63
+everyday,000000411774.jpg,scratched,DDColor-tiny,21.95,42.14,0.0475,26.52
+everyday,000000411774.jpg,scratched,Unsepia before worn photos,23.21,42.14,0.0341,27.22
+everyday,000000411774.jpg,scratched,Unsepia,26.19,42.14,0.0276,28.08
+everyday,000000419379.jpg,clean,Original U-Net,8.95,55.25,0.467,17.93
+everyday,000000419379.jpg,clean,DDColor-tiny,59.66,55.25,0.1022,22.2
+everyday,000000419379.jpg,clean,Unsepia,57.03,55.25,0.0733,23.66
+everyday,000000419379.jpg,scratched,DDColor-tiny,26.82,55.25,0.1264,21.57
+everyday,000000419379.jpg,scratched,Unsepia before worn photos,26.97,55.25,0.4001,18.46
+everyday,000000419379.jpg,scratched,Unsepia,22.47,55.25,0.1073,21.68
+everyday,000000423506.jpg,clean,Original U-Net,15.54,46.71,0.0939,21.71
+everyday,000000423506.jpg,clean,DDColor-tiny,57.16,46.71,0.2348,21.43
+everyday,000000423506.jpg,clean,Unsepia,46.12,46.71,0.1377,23.72
+everyday,000000423506.jpg,scratched,DDColor-tiny,40.34,46.71,0.2779,21.35
+everyday,000000423506.jpg,scratched,Unsepia before worn photos,39.77,46.71,0.2727,21.47
+everyday,000000423506.jpg,scratched,Unsepia,45.07,46.71,0.2077,22.8
+everyday,000000425925.jpg,clean,Original U-Net,19.2,50.81,0.0842,21.95
+everyday,000000425925.jpg,clean,DDColor-tiny,29.99,50.81,0.0877,22.43
+everyday,000000425925.jpg,clean,Unsepia,21.22,50.81,0.0805,22.47
+everyday,000000425925.jpg,scratched,DDColor-tiny,31.0,50.81,0.0868,21.06
+everyday,000000425925.jpg,scratched,Unsepia before worn photos,29.95,50.81,0.0786,21.77
+everyday,000000425925.jpg,scratched,Unsepia,44.84,50.81,0.0935,22.09
+everyday,000000435208.jpg,clean,Original U-Net,14.45,40.05,0.0931,22.36
+everyday,000000435208.jpg,clean,DDColor-tiny,38.81,40.05,0.0768,23.3
+everyday,000000435208.jpg,clean,Unsepia,41.45,40.05,0.0192,25.8
+everyday,000000435208.jpg,scratched,DDColor-tiny,30.72,40.05,0.0568,24.07
+everyday,000000435208.jpg,scratched,Unsepia before worn photos,28.85,40.05,0.0393,25.47
+everyday,000000435208.jpg,scratched,Unsepia,33.07,40.05,0.0346,25.84
+everyday,000000445658.jpg,clean,Original U-Net,12.93,50.04,0.3064,19.19
+everyday,000000445658.jpg,clean,DDColor-tiny,55.54,50.04,0.0231,25.94
+everyday,000000445658.jpg,clean,Unsepia,58.57,50.04,0.0161,25.02
+everyday,000000445658.jpg,scratched,DDColor-tiny,23.74,50.04,0.0678,22.63
+everyday,000000445658.jpg,scratched,Unsepia before worn photos,19.54,50.04,0.0802,21.96
+everyday,000000445658.jpg,scratched,Unsepia,27.51,50.04,0.0559,23.03
+everyday,000000449661.jpg,clean,Original U-Net,19.87,25.88,0.0228,23.06
+everyday,000000449661.jpg,clean,DDColor-tiny,29.6,25.88,0.0259,23.0
+everyday,000000449661.jpg,clean,Unsepia,27.16,25.88,0.072,22.79
+everyday,000000449661.jpg,scratched,DDColor-tiny,34.04,25.88,0.072,21.69
+everyday,000000449661.jpg,scratched,Unsepia before worn photos,16.94,25.88,0.0049,25.37
+everyday,000000449661.jpg,scratched,Unsepia,20.58,25.88,0.0153,24.36
+everyday,000000453584.jpg,clean,Original U-Net,40.32,34.06,0.2411,20.48
+everyday,000000453584.jpg,clean,DDColor-tiny,39.36,34.06,0.0824,24.27
+everyday,000000453584.jpg,clean,Unsepia,35.64,34.06,0.0774,24.47
+everyday,000000453584.jpg,scratched,DDColor-tiny,37.08,34.06,0.0687,24.79
+everyday,000000453584.jpg,scratched,Unsepia before worn photos,30.95,34.06,0.0293,25.9
+everyday,000000453584.jpg,scratched,Unsepia,33.28,34.06,0.0735,24.14
+everyday,000000458109.jpg,clean,Original U-Net,13.62,21.24,0.0,27.58
+everyday,000000458109.jpg,clean,DDColor-tiny,24.72,21.24,0.0094,25.41
+everyday,000000458109.jpg,clean,Unsepia,20.89,21.24,0.0157,25.35
+everyday,000000458109.jpg,scratched,DDColor-tiny,32.08,21.24,0.0756,22.41
+everyday,000000458109.jpg,scratched,Unsepia before worn photos,27.33,21.24,0.0379,23.2
+everyday,000000458109.jpg,scratched,Unsepia,19.54,21.24,0.0113,26.3
+everyday,000000462371.jpg,clean,Original U-Net,12.02,27.74,0.0137,23.23
+everyday,000000462371.jpg,clean,DDColor-tiny,29.96,27.74,0.1026,21.41
+everyday,000000462371.jpg,clean,Unsepia,35.23,27.74,0.0108,24.28
+everyday,000000462371.jpg,scratched,DDColor-tiny,21.01,27.74,0.0072,24.3
+everyday,000000462371.jpg,scratched,Unsepia before worn photos,20.6,27.74,0.0,25.14
+everyday,000000462371.jpg,scratched,Unsepia,35.5,27.74,0.0071,25.5
+everyday,000000466835.jpg,clean,Original U-Net,14.68,62.92,0.3986,16.74
+everyday,000000466835.jpg,clean,DDColor-tiny,33.97,62.92,0.2794,18.3
+everyday,000000466835.jpg,clean,Unsepia,47.6,62.92,0.1625,20.65
+everyday,000000466835.jpg,scratched,DDColor-tiny,25.71,62.92,0.3198,18.01
+everyday,000000466835.jpg,scratched,Unsepia before worn photos,35.67,62.92,0.2435,19.0
+everyday,000000466835.jpg,scratched,Unsepia,41.12,62.92,0.2236,19.75
+everyday,000000476258.jpg,clean,Original U-Net,22.86,42.22,0.2278,18.35
+everyday,000000476258.jpg,clean,DDColor-tiny,59.97,42.22,0.2057,19.0
+everyday,000000476258.jpg,clean,Unsepia,57.68,42.22,0.1532,19.71
+everyday,000000476258.jpg,scratched,DDColor-tiny,29.31,42.22,0.0624,20.97
+everyday,000000476258.jpg,scratched,Unsepia before worn photos,30.43,42.22,0.0291,22.19
+everyday,000000476258.jpg,scratched,Unsepia,26.37,42.22,0.0504,20.83
+everyday,000000481159.jpg,clean,Original U-Net,30.02,20.58,0.0935,22.96
+everyday,000000481159.jpg,clean,DDColor-tiny,31.09,20.58,0.0598,24.39
+everyday,000000481159.jpg,clean,Unsepia,16.75,20.58,0.0074,27.41
+everyday,000000481159.jpg,scratched,DDColor-tiny,22.15,20.58,0.0288,24.92
+everyday,000000481159.jpg,scratched,Unsepia before worn photos,21.05,20.58,0.0174,25.77
+everyday,000000481159.jpg,scratched,Unsepia,16.98,20.58,0.0145,26.76
+everyday,000000493284.jpg,clean,Original U-Net,18.76,21.86,0.0436,26.32
+everyday,000000493284.jpg,clean,DDColor-tiny,25.58,21.86,0.0021,30.09
+everyday,000000493284.jpg,clean,Unsepia,28.0,21.86,0.0027,30.03
+everyday,000000493284.jpg,scratched,DDColor-tiny,26.31,21.86,0.0361,23.9
+everyday,000000493284.jpg,scratched,Unsepia before worn photos,28.2,21.86,0.038,24.02
+everyday,000000493284.jpg,scratched,Unsepia,27.24,21.86,0.0288,24.69
+everyday,000000505638.jpg,clean,Original U-Net,18.38,57.41,0.1033,20.3
+everyday,000000505638.jpg,clean,DDColor-tiny,59.55,57.41,0.0815,22.84
+everyday,000000505638.jpg,clean,Unsepia,58.15,57.41,0.1169,21.49
+everyday,000000505638.jpg,scratched,DDColor-tiny,36.06,57.41,0.1096,21.02
+everyday,000000505638.jpg,scratched,Unsepia before worn photos,37.96,57.41,0.1092,21.93
+everyday,000000505638.jpg,scratched,Unsepia,46.23,57.41,0.1299,21.66
+everyday,000000512836.jpg,clean,Original U-Net,12.63,38.1,0.0844,24.2
+everyday,000000512836.jpg,clean,DDColor-tiny,14.87,38.1,0.0844,23.53
+everyday,000000512836.jpg,clean,Unsepia,16.86,38.1,0.0859,23.68
+everyday,000000512836.jpg,scratched,DDColor-tiny,35.32,38.1,0.2204,20.27
+everyday,000000512836.jpg,scratched,Unsepia before worn photos,35.69,38.1,0.4484,19.41
+everyday,000000512836.jpg,scratched,Unsepia,40.87,38.1,0.4981,18.91
+everyday,000000516601.jpg,clean,Original U-Net,66.15,66.56,0.011,26.51
+everyday,000000516601.jpg,clean,DDColor-tiny,56.11,66.56,0.0036,27.44
+everyday,000000516601.jpg,clean,Unsepia,69.73,66.56,0.0045,27.45
+everyday,000000516601.jpg,scratched,DDColor-tiny,56.56,66.56,0.0153,23.95
+everyday,000000516601.jpg,scratched,Unsepia before worn photos,61.89,66.56,0.0402,22.16
+everyday,000000516601.jpg,scratched,Unsepia,68.52,66.56,0.011,25.85
+everyday,000000520301.jpg,clean,Original U-Net,14.61,33.57,0.1151,23.48
+everyday,000000520301.jpg,clean,DDColor-tiny,36.04,33.57,0.0294,25.81
+everyday,000000520301.jpg,clean,Unsepia,35.9,33.57,0.0337,26.09
+everyday,000000520301.jpg,scratched,DDColor-tiny,27.43,33.57,0.0227,24.8
+everyday,000000520301.jpg,scratched,Unsepia before worn photos,23.28,33.57,0.0216,25.47
+everyday,000000520301.jpg,scratched,Unsepia,31.86,33.57,0.0822,23.53
+everyday,000000523175.jpg,clean,Original U-Net,15.39,74.23,0.5756,14.22
+everyday,000000523175.jpg,clean,DDColor-tiny,69.73,74.23,0.0596,23.74
+everyday,000000523175.jpg,clean,Unsepia,81.81,74.23,0.0088,24.78
+everyday,000000523175.jpg,scratched,DDColor-tiny,62.31,74.23,0.1985,20.45
+everyday,000000523175.jpg,scratched,Unsepia before worn photos,63.84,74.23,0.1353,21.14
+everyday,000000523175.jpg,scratched,Unsepia,71.85,74.23,0.0739,22.91
+everyday,000000531771.jpg,clean,Original U-Net,9.81,22.74,0.0136,27.88
+everyday,000000531771.jpg,clean,DDColor-tiny,41.69,22.74,0.0764,22.34
+everyday,000000531771.jpg,clean,Unsepia,37.08,22.74,0.0452,23.6
+everyday,000000531771.jpg,scratched,DDColor-tiny,5.72,22.74,0.0128,27.55
+everyday,000000531771.jpg,scratched,Unsepia before worn photos,16.38,22.74,0.0159,26.58
+everyday,000000531771.jpg,scratched,Unsepia,23.34,22.74,0.015,26.18
+everyday,000000540502.jpg,clean,Original U-Net,23.71,80.06,0.7412,14.12
+everyday,000000540502.jpg,clean,DDColor-tiny,40.44,80.06,0.283,18.42
+everyday,000000540502.jpg,clean,Unsepia,39.29,80.06,0.2463,18.41
+everyday,000000540502.jpg,scratched,DDColor-tiny,46.7,80.06,0.4029,17.87
+everyday,000000540502.jpg,scratched,Unsepia before worn photos,32.99,80.06,0.3855,18.32
+everyday,000000540502.jpg,scratched,Unsepia,31.13,80.06,0.328,18.49
+everyday,000000542423.jpg,clean,Original U-Net,30.86,33.36,0.0115,26.35
+everyday,000000542423.jpg,clean,DDColor-tiny,34.24,33.36,0.0234,26.39
+everyday,000000542423.jpg,clean,Unsepia,54.23,33.36,0.233,21.34
+everyday,000000542423.jpg,scratched,DDColor-tiny,20.92,33.36,0.0371,24.24
+everyday,000000542423.jpg,scratched,Unsepia before worn photos,21.19,33.36,0.0592,24.36
+everyday,000000542423.jpg,scratched,Unsepia,30.71,33.36,0.1011,24.27
+everyday,000000549055.jpg,clean,Original U-Net,38.53,25.12,0.3141,18.64
+everyday,000000549055.jpg,clean,DDColor-tiny,25.07,25.12,0.0297,25.41
+everyday,000000549055.jpg,clean,Unsepia,27.09,25.12,0.0242,26.03
+everyday,000000549055.jpg,scratched,DDColor-tiny,34.75,25.12,0.0535,22.51
+everyday,000000549055.jpg,scratched,Unsepia before worn photos,43.48,25.12,0.0288,21.7
+everyday,000000549055.jpg,scratched,Unsepia,42.14,25.12,0.0342,21.92
+everyday,000000556498.jpg,clean,Original U-Net,15.44,41.01,0.0302,24.64
+everyday,000000556498.jpg,clean,DDColor-tiny,40.07,41.01,0.0259,25.56
+everyday,000000556498.jpg,clean,Unsepia,31.95,41.01,0.0162,26.12
+everyday,000000556498.jpg,scratched,DDColor-tiny,43.35,41.01,0.0778,22.7
+everyday,000000556498.jpg,scratched,Unsepia before worn photos,39.84,41.01,0.0296,24.01
+everyday,000000556498.jpg,scratched,Unsepia,37.17,41.01,0.0273,24.67
+everyday,000000562581.jpg,clean,Original U-Net,56.79,34.58,0.5773,15.17
+everyday,000000562581.jpg,clean,DDColor-tiny,33.07,34.58,0.3861,19.48
+everyday,000000562581.jpg,clean,Unsepia,33.6,34.58,0.3711,19.27
+everyday,000000562581.jpg,scratched,DDColor-tiny,12.86,34.58,0.0652,23.56
+everyday,000000562581.jpg,scratched,Unsepia before worn photos,15.75,34.58,0.0203,22.86
+everyday,000000562581.jpg,scratched,Unsepia,21.22,34.58,0.0654,22.74
+everyday,000000568439.jpg,clean,Original U-Net,16.18,30.25,0.0403,24.53
+everyday,000000568439.jpg,clean,DDColor-tiny,29.4,30.25,0.0394,25.35
+everyday,000000568439.jpg,clean,Unsepia,22.59,30.25,0.0277,26.33
+everyday,000000568439.jpg,scratched,DDColor-tiny,26.03,30.25,0.0393,24.66
+everyday,000000568439.jpg,scratched,Unsepia before worn photos,21.5,30.25,0.0295,26.0
+everyday,000000568439.jpg,scratched,Unsepia,21.92,30.25,0.0315,25.49
+everyday,000000573094.jpg,clean,Original U-Net,20.46,38.75,0.0169,22.88
+everyday,000000573094.jpg,clean,DDColor-tiny,45.11,38.75,0.0494,22.64
+everyday,000000573094.jpg,clean,Unsepia,36.85,38.75,0.0407,24.56
+everyday,000000573094.jpg,scratched,DDColor-tiny,19.07,38.75,0.0254,23.39
+everyday,000000573094.jpg,scratched,Unsepia before worn photos,16.35,38.75,0.0275,22.75
+everyday,000000573094.jpg,scratched,Unsepia,27.42,38.75,0.0382,24.72
+everyday,000000575372.jpg,clean,Original U-Net,50.89,57.51,0.0023,25.82
+everyday,000000575372.jpg,clean,DDColor-tiny,58.24,57.51,0.0082,29.51
+everyday,000000575372.jpg,clean,Unsepia,62.22,57.51,0.0101,28.23
+everyday,000000575372.jpg,scratched,DDColor-tiny,53.43,57.51,0.0126,26.79
+everyday,000000575372.jpg,scratched,Unsepia before worn photos,49.65,57.51,0.018,24.99
+everyday,000000575372.jpg,scratched,Unsepia,52.91,57.51,0.0092,27.96
+everyday,000000579158.jpg,clean,Original U-Net,17.94,34.16,0.0496,25.0
+everyday,000000579158.jpg,clean,DDColor-tiny,17.31,34.16,0.0807,24.44
+everyday,000000579158.jpg,clean,Unsepia,12.97,34.16,0.0848,24.28
+everyday,000000579158.jpg,scratched,DDColor-tiny,22.24,34.16,0.1022,23.25
+everyday,000000579158.jpg,scratched,Unsepia before worn photos,23.68,34.16,0.165,22.04
+everyday,000000579158.jpg,scratched,Unsepia,15.06,34.16,0.1,23.76
