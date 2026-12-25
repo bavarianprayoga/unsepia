@@ -1,10 +1,10 @@
 import * as ort from 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort.webgpu.bundle.min.mjs';
 
 // Made by training/export_onnx.py. Bump the version when model.onnx changes, or returning visitors keep the old one.
-const MODEL_URL = 'model.onnx?v=2';
+const MODEL_URL = 'model.onnx?v=3';
 const MODEL_BYTES = 56426331; // progress only: GitHub Pages compresses the file, so content-length is too small
 const SIZE = 512; // fixed model input
-const VIVID = 1.2; // the fine-tuned model is more accurate but a little pale, this brings the color back
+const VIVID = 1.1; // the fine-tuned model is more accurate but a little pale, this brings the color back
 
 ort.env.logLevel = 'error';
 
