@@ -33,14 +33,14 @@ This started as a deep learning course project: a ResNet-18 U-Net trained on 4,3
 
 | | Original U-Net | DDColor-tiny | Unsepia |
 |---|---|---|---|
-| **Landscapes:** colorfulness compared with the real photos | 53% | 85% | **87%** |
+| **Landscapes:** colorfulness compared with the real photos | 53% | 86% | **87%** |
 | Pixels with a clearly wrong color | 9.7% | 8.0% | **6.7%** |
-| PSNR | 23.1 dB | 23.5 dB | **24.1 dB** |
+| PSNR | 23.1 dB | 23.4 dB | **24.1 dB** |
 | **Everyday photos:** colorfulness compared with the real photos | 52% | **94%** | 91% |
-| Pixels with a clearly wrong color | 18.1% | 11.0% | **9.4%** |
-| PSNR | 21.8 dB | 23.3 dB | **23.9 dB** |
+| Pixels with a clearly wrong color | 18.1% | 11.0% | **9.3%** |
+| PSNR | 21.8 dB | 23.2 dB | **23.9 dB** |
 
-Scored on 95 photos from the original project's landscape dataset and 95 from COCO val2017. Neither dataset was used for the fine-tuning, but LHQ wasn't checked for copies of the same landscapes. The U-Net has an advantage on the landscapes, because it was trained on most of that dataset.
+Scored on 95 photos from the original project's landscape dataset and 95 from COCO val2017. Neither dataset was used for the fine-tuning, but LHQ wasn't checked for copies of the same landscapes. The U-Net has an advantage on the landscapes, because it was trained on most of that dataset. `training/score.py` repeats the comparison, and `training/scores.csv` has the scores of every photo.
 
 The original app, notebook and weights are kept under the [`v1` tag](https://github.com/bavarianprayoga/unsepia/tree/v1).
 
